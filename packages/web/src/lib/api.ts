@@ -83,6 +83,17 @@ function saveProgress(progress: ReturnType<typeof getStoredProgress>) {
 }
 
 export const api = {
+  async lookupHanzi(text: string): Promise<Partial<Card> | null> {
+    try {
+      const res = await authFetch(`${BASE_URL}/cards/lookup?text=${encodeURIComponent(text)}`);
+      if (!res.ok) return null;
+      const data = await res.json();
+      return data.card || null;
+    } catch {
+      return null;
+    }
+  },
+
   async getCards(params?: { hsk_level?: HSKLevel; search?: string }): Promise<Card[]> {
     try {
       const query = new URLSearchParams();

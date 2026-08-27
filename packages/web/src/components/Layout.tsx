@@ -16,7 +16,7 @@ export const Layout: React.FC<LayoutProps> = ({
   children,
 }) => {
   return (
-    <div className="relative min-h-screen flex flex-col bg-temple-paper-50 dark:bg-temple-night-950 text-temple-paper-900 dark:text-temple-night-50 transition-colors duration-300 overflow-x-hidden">
+    <div className="relative min-h-screen flex flex-col bg-temple-paper-50 dark:bg-temple-night-950 text-temple-paper-900 dark:text-temple-night-50 transition-colors duration-300 overflow-x-clip">
       {/* Temple Atmospheric Elements (Grounded bottom terrain, Day/Night sky backdrop, Swaying lanterns, Upper clouds, Falling petals) */}
       <TempleAtmosphere />
 

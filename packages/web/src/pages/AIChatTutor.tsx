@@ -3,7 +3,6 @@ import { Card, HSK_LEVELS, HSKLevel } from '@mao/shared';
 import { api } from '../lib/api';
 import { MaoMascot } from '../components/MaoMascot';
 import { AudioButton } from '../components/AudioButton';
-import { HanziTooltip } from '../components/HanziTooltip';
 import { useApp } from '../context/AppContext';
 import {
   Send,
@@ -56,61 +55,7 @@ const QUICK_PROMPTS = [
   },
 ];
 
-// Markdown & Chinese Hanzi Tokenizer Parser
-const MarkdownWithHanziHover: React.FC<{ content: string; targetLang?: 'en' | 'id' }> = ({
-  content,
-}) => {
-  // Strip any raw markdown headings to enforce no-heading policy
-  const cleanContent = content.replace(/^#{1,6}\s+(.*)$/gm, '**$1**');
-
-  const lines = cleanContent.split('\n');
-
-  return (
-    <div className="space-y-2 leading-relaxed text-sm sm:text-base">
-      {lines.map((line, lineIdx) => {
-        if (!line.trim()) return <div key={lineIdx} className="h-1.5" />;
-
-        // Check if blockquote
-        const isBlockquote = line.startsWith('>');
-        const textContent = isBlockquote ? line.replace(/^>\s*/, '') : line;
-
-        // Split line into Chinese and Non-Chinese segments
-        const regex = /([\u4e00-\u9fa5]{1,6})/g;
-        const parts = textContent.split(regex);
-
-        const renderedLine = parts.map((part, partIdx) => {
-          if (/^[\u4e00-\u9fa5]{1,6}$/.test(part)) {
-            return (
-              <HanziTooltip
-                key={partIdx}
-                text={part}
-                className="text-temple-red-700 dark:text-temple-red-400 font-bold"
-              >
-                {part}
-              </HanziTooltip>
-            );
-          }
-
-          // Render inline text segments
-          return <span key={partIdx}>{part}</span>;
-        });
-
-        if (isBlockquote) {
-          return (
-            <blockquote
-              key={lineIdx}
-              className="pl-3 border-l-2 border-temple-gold-500/60 my-1 italic text-temple-paper-700 dark:text-temple-night-300 bg-temple-gold-500/5 py-1 rounded-r-lg"
-            >
-              {renderedLine}
-            </blockquote>
-          );
-        }
-
-        return <div key={lineIdx}>{renderedLine}</div>;
-      })}
-    </div>
-  );
-};
+import { MarkdownMessage } from '../components/MarkdownMessage';
 
 export const AIChatTutor: React.FC<AIChatTutorProps> = ({
   initialCard = null,
@@ -353,12 +298,9 @@ export const AIChatTutor: React.FC<AIChatTutorProps> = ({
                     : 'bg-gradient-to-r from-temple-red-600 to-temple-red-700 text-white rounded-tr-sm shadow-temple-md shadow-temple-red-600/20'
                 }`}
               >
-                {/* Message Content with Hanzi Hover Tooltips */}
+                {/* Message Content with Markdown & Hanzi Hover Tooltips */}
                 {isAssistant ? (
-                  <MarkdownWithHanziHover
-                    content={msg.content}
-                    targetLang={settings.targetLanguage}
-                  />
+                  <MarkdownMessage content={msg.content} />
                 ) : (
                   <div className="whitespace-pre-wrap leading-relaxed">
                     {msg.content}

@@ -165,6 +165,92 @@ export const cardsRoutes = new Elysia({ prefix: '/api/cards' })
     }
   )
   .get(
+    '/lookup',
+    async ({ query }) => {
+      const text = query.text?.trim();
+      if (!text) return { card: null };
+
+      try {
+        if (!(await isDbHealthy())) throw new Error('DB offline');
+
+        // 1. Exact match by character
+        let [match] = await db
+          .select()
+          .from(cards)
+          .where(eq(cards.character, text))
+          .limit(1);
+
+        // 2. If not exact, look for word containing the character ordered by lowest HSK level
+        if (!match) {
+          const searchPattern = `%${text}%`;
+          [match] = await db
+            .select()
+            .from(cards)
+            .where(ilike(cards.character, searchPattern))
+            .orderBy(asc(cards.hsk_level))
+            .limit(1);
+        }
+
+        if (match) {
+          return {
+            card: {
+              id: match.id,
+              hsk_level: match.hsk_level,
+              character: match.character,
+              pinyin: match.pinyin,
+              pinyin_clean: match.pinyin_clean,
+              meaning_en: match.meaning_en,
+              meaning_id: match.meaning_id,
+              category: match.category,
+            },
+          };
+        }
+      } catch {
+        // DB fallback
+      }
+
+      const seedList = loadLocalSeedCards();
+      const exact = seedList.find((c) => c.character === text);
+      if (exact) {
+        return {
+          card: {
+            id: exact.id,
+            hsk_level: exact.hsk_level,
+            character: exact.character,
+            pinyin: exact.pinyin,
+            pinyin_clean: exact.pinyin_clean,
+            meaning_en: exact.meaning_en,
+            meaning_id: exact.meaning_id,
+            category: exact.category,
+          },
+        };
+      }
+
+      const partial = seedList.find((c) => c.character.includes(text));
+      if (partial) {
+        return {
+          card: {
+            id: partial.id,
+            hsk_level: partial.hsk_level,
+            character: partial.character,
+            pinyin: partial.pinyin,
+            pinyin_clean: partial.pinyin_clean,
+            meaning_en: partial.meaning_en,
+            meaning_id: partial.meaning_id,
+            category: partial.category,
+          },
+        };
+      }
+
+      return { card: null };
+    },
+    {
+      query: t.Object({
+        text: t.String(),
+      }),
+    }
+  )
+  .get(
     '/:id',
     async ({ params, set }) => {
       const id = parseInt(params.id, 10);

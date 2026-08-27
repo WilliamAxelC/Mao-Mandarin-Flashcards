@@ -11,8 +11,6 @@ import {
   ChevronDown,
   ChevronUp,
   RotateCw,
-  ZoomIn,
-  ZoomOut,
 } from 'lucide-react';
 
 interface FlashCardProps {
@@ -31,7 +29,6 @@ export const FlashCard: React.FC<FlashCardProps> = ({
   const { settings, showPinyin: globalShowPinyin } = useApp();
   const [localPinyinOverride, setLocalPinyinOverride] = useState<boolean | null>(null);
   const [showGrammarDrawer, setShowGrammarDrawer] = useState<boolean>(false);
-  const [fontSizeLevel, setFontSizeLevel] = useState<'normal' | 'large' | 'xlarge'>('large');
 
   // Reset local card drawer and override state when card changes
   useEffect(() => {
@@ -46,11 +43,12 @@ export const FlashCard: React.FC<FlashCardProps> = ({
   const secondaryMeaning = targetLang === 'id' ? card.meaning_en : card.meaning_id;
   const secondaryLangLabel = targetLang === 'id' ? 'EN' : 'ID';
 
-  const hanziSizeClasses = {
-    normal: 'text-6xl sm:text-7xl',
-    large: 'text-7xl sm:text-8xl',
-    xlarge: 'text-8xl sm:text-9xl',
+  const hanziSizeClasses: Record<string, string> = {
+    standard: 'text-7xl sm:text-8xl',
+    large: 'text-8xl sm:text-9xl',
+    huge: 'text-9xl sm:text-[10.5rem]',
   };
+  const activeHanziSize = settings.hanziSize || 'large';
 
   const isCNFront = direction === 'cn_to_target';
 
@@ -107,23 +105,6 @@ export const FlashCard: React.FC<FlashCardProps> = ({
             </div>
 
             <div className="flex items-center gap-1.5" onClick={(e) => e.stopPropagation()}>
-              {/* Hanzi Size Adjustment */}
-              {isCNFront && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setFontSizeLevel(prev =>
-                      prev === 'normal' ? 'large' : prev === 'large' ? 'xlarge' : 'normal'
-                    );
-                  }}
-                  className="min-w-[38px] min-h-[38px] flex items-center justify-center text-temple-paper-600 hover:text-temple-gold-600 dark:text-temple-night-400 dark:hover:text-temple-gold-400 rounded-xl hover:bg-temple-paper-200/50 dark:hover:bg-temple-night-800 transition-colors focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none"
-                  title="Adjust Character Size"
-                  aria-label="Adjust Character Font Size"
-                >
-                  {fontSizeLevel === 'xlarge' ? <ZoomOut size={16} /> : <ZoomIn size={16} />}
-                </button>
-              )}
-
               {/* Pinyin Toggle */}
               {isCNFront && (
                 <button
@@ -149,7 +130,7 @@ export const FlashCard: React.FC<FlashCardProps> = ({
               <div className="space-y-3 sm:space-y-4" onClick={(e) => e.stopPropagation()}>
                 <div
                   className={`font-chinese font-black text-temple-paper-950 dark:text-temple-night-50 tracking-wider transition-all duration-200 ${
-                    hanziSizeClasses[fontSizeLevel]
+                    hanziSizeClasses[activeHanziSize]
                   }`}
                 >
                   {card.character}

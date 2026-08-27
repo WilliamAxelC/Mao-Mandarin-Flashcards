@@ -413,49 +413,73 @@ export const Settings: React.FC = () => {
                 <span>Mandarin Hanzi Font Size · 汉字字号调节</span>
               </label>
               <span className="text-[11px] font-mono text-temple-gold-700 dark:text-temple-gold-400 font-bold">
-                {hanziSize === 'standard' ? 'Standard (100%)' : hanziSize === 'huge' ? 'Extra Large (135%)' : 'Large (115% - Recommended)'}
+                {hanziSize === 'standard' ? 'Standard (100%)' : hanziSize === 'huge' ? 'Extra Large (140%)' : 'Large (118% - Recommended)'}
               </span>
             </div>
 
-            <div className="grid grid-cols-3 gap-2">
+            <div className="grid grid-cols-3 gap-2 sm:gap-3">
               <button
                 type="button"
-                onClick={() => setHanziSize('standard')}
-                className={`py-2.5 px-3 rounded-xl text-xs font-semibold border-2 transition-all flex flex-col items-center gap-0.5 ${
+                onClick={() => {
+                  setHanziSize('standard');
+                  updateSettings({ hanziSize: 'standard' });
+                }}
+                className={`py-3 px-3 rounded-2xl text-xs font-semibold border-2 transition-all flex flex-col items-center gap-1 active:scale-95 ${
                   hanziSize === 'standard'
-                    ? 'border-temple-red-500 bg-temple-red-500/10 text-temple-red-700 dark:text-temple-red-300 font-bold'
+                    ? 'border-temple-red-500 bg-temple-red-500/10 text-temple-red-700 dark:text-temple-red-300 font-bold shadow-sm'
                     : 'border-temple-paper-200 dark:border-temple-night-700 hover:border-temple-gold-400'
                 }`}
               >
-                <span className="font-chinese text-base">标准 (100%)</span>
+                <span className="font-chinese text-base font-bold">标准 (100%)</span>
                 <span className="text-[10px] opacity-75">Standard</span>
               </button>
 
               <button
                 type="button"
-                onClick={() => setHanziSize('large')}
-                className={`py-2.5 px-3 rounded-xl text-xs font-semibold border-2 transition-all flex flex-col items-center gap-0.5 ${
+                onClick={() => {
+                  setHanziSize('large');
+                  updateSettings({ hanziSize: 'large' });
+                }}
+                className={`py-3 px-3 rounded-2xl text-xs font-semibold border-2 transition-all flex flex-col items-center gap-1 active:scale-95 ${
                   hanziSize === 'large'
-                    ? 'border-temple-red-500 bg-temple-red-500/10 text-temple-red-700 dark:text-temple-red-300 font-bold'
+                    ? 'border-temple-red-500 bg-temple-red-500/10 text-temple-red-700 dark:text-temple-red-300 font-bold shadow-sm'
                     : 'border-temple-paper-200 dark:border-temple-night-700 hover:border-temple-gold-400'
                 }`}
               >
-                <span className="font-chinese text-lg font-bold">大号 (115%)</span>
+                <span className="font-chinese text-xl font-bold">大号 (118%)</span>
                 <span className="text-[10px] opacity-75">Large (Default)</span>
               </button>
 
               <button
                 type="button"
-                onClick={() => setHanziSize('huge')}
-                className={`py-2.5 px-3 rounded-xl text-xs font-semibold border-2 transition-all flex flex-col items-center gap-0.5 ${
+                onClick={() => {
+                  setHanziSize('huge');
+                  updateSettings({ hanziSize: 'huge' });
+                }}
+                className={`py-3 px-3 rounded-2xl text-xs font-semibold border-2 transition-all flex flex-col items-center gap-1 active:scale-95 ${
                   hanziSize === 'huge'
-                    ? 'border-temple-red-500 bg-temple-red-500/10 text-temple-red-700 dark:text-temple-red-300 font-bold'
+                    ? 'border-temple-red-500 bg-temple-red-500/10 text-temple-red-700 dark:text-temple-red-300 font-bold shadow-sm'
                     : 'border-temple-paper-200 dark:border-temple-night-700 hover:border-temple-gold-400'
                 }`}
               >
-                <span className="font-chinese text-xl font-black">特大 (135%)</span>
+                <span className="font-chinese text-2xl font-black">特大 (140%)</span>
                 <span className="text-[10px] opacity-75">Extra Large</span>
               </button>
+            </div>
+
+            {/* Live Interactive Hanzi Preview Box */}
+            <div className="p-4 rounded-2xl bg-temple-paper-50 dark:bg-temple-night-800/80 border border-temple-paper-200 dark:border-temple-night-700 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+              <div>
+                <span className="text-[11px] font-semibold text-temple-paper-500 dark:text-temple-night-400">
+                  Live Sanctuary Preview:
+                </span>
+                <div className="text-xs text-temple-paper-600 dark:text-temple-night-300">
+                  “温故而知新，可以为师矣。”
+                </div>
+              </div>
+              <div className="font-chinese font-black text-2xl sm:text-3xl text-temple-paper-950 dark:text-temple-night-50 tracking-wider">
+                猫 · 汉语研习
+              </div>
             </div>
           </div>
         </div>

@@ -100,31 +100,30 @@ export const HanziTooltip: React.FC<HanziTooltipProps> = ({
 
     setLoading(true);
     try {
-      const cards = await api.getCards({ search: text });
-      if (cards && cards.length > 0) {
-        const exactMatch = cards.find((c) => c.character === text) || cards[0];
+      const match = await api.lookupHanzi(text);
+      if (match && (match.pinyin || match.meaning_en || match.meaning_id)) {
         const result = {
-          pinyin: exactMatch.pinyin,
-          meaning_en: exactMatch.meaning_en,
-          meaning_id: exactMatch.meaning_id,
-          hsk_level: exactMatch.hsk_level,
+          pinyin: match.pinyin || '',
+          meaning_en: match.meaning_en || '',
+          meaning_id: match.meaning_id || '',
+          hsk_level: match.hsk_level,
         };
         hanziDictionaryCache.set(text, result);
         setData(result);
       } else {
-        const fallback = {
-          pinyin: 'Hànyǔ',
-          meaning_en: 'Chinese character / word',
-          meaning_id: 'Karakter / kosakata Mandarin',
+        const result = {
+          pinyin: '',
+          meaning_en: '',
+          meaning_id: '',
         };
-        hanziDictionaryCache.set(text, fallback);
-        setData(fallback);
+        hanziDictionaryCache.set(text, result);
+        setData(result);
       }
     } catch {
       setData({
-        pinyin: 'Hànyǔ',
-        meaning_en: 'Chinese character',
-        meaning_id: 'Karakter Mandarin',
+        pinyin: '',
+        meaning_en: '',
+        meaning_id: '',
       });
     } finally {
       setLoading(false);
@@ -260,11 +259,15 @@ export const HanziTooltip: React.FC<HanziTooltipProps> = ({
                   {renderColoredPinyin(data.pinyin)}
                 </div>
               )}
-              {primaryMeaning && (
+              {primaryMeaning ? (
                 <div className="text-xs font-semibold text-temple-paper-900 dark:text-temple-night-100 line-clamp-2">
                   {primaryMeaning}
                 </div>
-              )}
+              ) : !data.pinyin ? (
+                <div className="text-[11px] text-temple-paper-500 dark:text-temple-night-400 italic">
+                  Mandarin character · Click audio to listen
+                </div>
+              ) : null}
               {secondaryMeaning && secondaryMeaning !== primaryMeaning && (
                 <div className="text-[10px] text-temple-paper-500 dark:text-temple-night-400 italic line-clamp-1">
                   {targetLang === 'id' ? 'EN: ' : 'ID: '}
