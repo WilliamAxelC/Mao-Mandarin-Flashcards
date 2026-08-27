@@ -7,7 +7,14 @@
     "meaning_id": "tante / bibi",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“阿姨”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"āyí\" zhè ge cí.",
+        "en": "I learned the word \"阿姨\" (aunt) today.",
+        "id": "Hari ini saya mempelajari kata \"阿姨\" (tante / bibi)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -18,7 +25,14 @@
     "meaning_id": "ah",
     "category": "Particle",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“啊”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"a\" zhè ge cí.",
+        "en": "I learned the word \"啊\" (ah) today.",
+        "id": "Hari ini saya mempelajari kata \"啊\" (ah)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -29,7 +43,14 @@
     "meaning_id": "pendek / singkat",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“矮”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"ǎi\" zhè ge cí.",
+        "en": "I learned the word \"矮\" (short) today.",
+        "id": "Hari ini saya mempelajari kata \"矮\" (pendek / singkat)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -40,7 +61,14 @@
     "meaning_id": "hobi / kegemaran",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“爱好”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"àihào\" zhè ge cí.",
+        "en": "I learned the word \"爱好\" (hobby) today.",
+        "id": "Hari ini saya mempelajari kata \"爱好\" (hobi / kegemaran)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -51,7 +79,14 @@
     "meaning_id": "be tenang / sunyi",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“安静”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"ānjìng\" zhè ge cí.",
+        "en": "I learned the word \"安静\" (Be quiet) today.",
+        "id": "Hari ini saya mempelajari kata \"安静\" (be tenang / sunyi)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -62,7 +97,14 @@
     "meaning_id": "kata bantu bilangan untuk benda bergagang atau dipegang tangan (payung, kursi, pisau, kunci, genggaman)",
     "category": "Measure Word",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“把”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bǎ\" zhè ge cí.",
+        "en": "I learned the word \"把\" (measure word for objects with a handle or held in hand (chairs, umbrellas, knives, swords, keys, bunches)) today.",
+        "id": "Hari ini saya mempelajari kata \"把\" (kata bantu bilangan untuk benda bergagang atau dipegang tangan (payung, kursi, pisau, kunci, genggaman))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -73,7 +115,14 @@
     "meaning_id": "kelas, giliran kerja (kata bantu bilangan untuk jadwal penerbangan, perjalanan kereta/bus, mis. 这班飞机 penerbangan ini)",
     "category": "Measure Word",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“班”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bān\" zhè ge cí.",
+        "en": "I learned the word \"班\" (class, shift (measure word for scheduled transport runs, flights, train runs, e.g. 这班飞机 this flight)) today.",
+        "id": "Hari ini saya mempelajari kata \"班\" (kelas, giliran kerja (kata bantu bilangan untuk jadwal penerbangan, perjalanan kereta/bus, mis. 这班飞机 penerbangan ini))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -84,7 +133,14 @@
     "meaning_id": "move",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“搬”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bān\" zhè ge cí.",
+        "en": "I learned the word \"搬\" (move) today.",
+        "id": "Hari ini saya mempelajari kata \"搬\" (move)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -95,7 +151,14 @@
     "meaning_id": "half",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“半”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bàn\" zhè ge cí.",
+        "en": "I learned the word \"半\" (half) today.",
+        "id": "Hari ini saya mempelajari kata \"半\" (half)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -103,10 +166,17 @@
     "pinyin": "bànfǎ",
     "pinyin_clean": "banfa",
     "meaning_en": "Way",
-    "meaning_id": "way",
+    "meaning_id": "Way",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“办法”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bànfǎ\" zhè ge cí.",
+        "en": "I learned the word \"办法\" (Way) today.",
+        "id": "Hari ini saya mempelajari kata \"办法\" (Way)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -117,7 +187,14 @@
     "meaning_id": "kantor",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“办公室”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bàngōngshì\" zhè ge cí.",
+        "en": "I learned the word \"办公室\" (Office) today.",
+        "id": "Hari ini saya mempelajari kata \"办公室\" (kantor)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -125,10 +202,17 @@
     "pinyin": "bāngmáng",
     "pinyin_clean": "bangmang",
     "meaning_en": "Help",
-    "meaning_id": "help",
+    "meaning_id": "Help",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“帮忙”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bāngmáng\" zhè ge cí.",
+        "en": "I learned the word \"帮忙\" (Help) today.",
+        "id": "Hari ini saya mempelajari kata \"帮忙\" (Help)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -139,7 +223,14 @@
     "meaning_id": "tas, bungkus (kata bantu bilangan untuk kemasan, bungkusan, kantong, mis. 一包茶 sebungkus teh)",
     "category": "Measure Word",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“包”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bāo\" zhè ge cí.",
+        "en": "I learned the word \"包\" (bag, packet (measure word for packets, bags, sacks, e.g. 一包茶 a packet of tea, 一包烟 a pack of cigarettes)) today.",
+        "id": "Hari ini saya mempelajari kata \"包\" (tas, bungkus (kata bantu bilangan untuk kemasan, bungkusan, kantong, mis. 一包茶 sebungkus teh))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -150,7 +241,14 @@
     "meaning_id": "penuh / kenyang",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“饱”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bǎo\" zhè ge cí.",
+        "en": "I learned the word \"饱\" (full) today.",
+        "id": "Hari ini saya mempelajari kata \"饱\" (penuh / kenyang)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -161,7 +259,14 @@
     "meaning_id": "north",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“北方”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"běifāng\" zhè ge cí.",
+        "en": "I learned the word \"北方\" (north) today.",
+        "id": "Hari ini saya mempelajari kata \"北方\" (north)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -172,7 +277,14 @@
     "meaning_id": "menutupi / sampul / penutup",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“被”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bèi\" zhè ge cí.",
+        "en": "I learned the word \"被\" (cover) today.",
+        "id": "Hari ini saya mempelajari kata \"被\" (menutupi / sampul / penutup)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -183,7 +295,14 @@
     "meaning_id": "nose",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“鼻子”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bízi\" zhè ge cí.",
+        "en": "I learned the word \"鼻子\" (nose) today.",
+        "id": "Hari ini saya mempelajari kata \"鼻子\" (nose)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -194,7 +313,14 @@
     "meaning_id": "membandingkan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“比较”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bǐjiào\" zhè ge cí.",
+        "en": "I learned the word \"比较\" (compare) today.",
+        "id": "Hari ini saya mempelajari kata \"比较\" (membandingkan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -202,10 +328,17 @@
     "pinyin": "bǐsài",
     "pinyin_clean": "bisai",
     "meaning_en": "Match",
-    "meaning_id": "match",
+    "meaning_id": "Match",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“比赛”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bǐsài\" zhè ge cí.",
+        "en": "I learned the word \"比赛\" (Match) today.",
+        "id": "Hari ini saya mempelajari kata \"比赛\" (Match)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -216,7 +349,14 @@
     "meaning_id": "notebook",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“笔记本”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bǐjìběn\" zhè ge cí.",
+        "en": "I learned the word \"笔记本\" (notebook) today.",
+        "id": "Hari ini saya mempelajari kata \"笔记本\" (notebook)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -224,10 +364,17 @@
     "pinyin": "bìxū",
     "pinyin_clean": "bixu",
     "meaning_en": "Must",
-    "meaning_id": "must",
+    "meaning_id": "Must",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“必须”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bìxū\" zhè ge cí.",
+        "en": "I learned the word \"必须\" (Must) today.",
+        "id": "Hari ini saya mempelajari kata \"必须\" (Must)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -238,7 +385,14 @@
     "meaning_id": "mengubah / berganti / uang kembalian",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“变化”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"biànhuà\" zhè ge cí.",
+        "en": "I learned the word \"变化\" (change) today.",
+        "id": "Hari ini saya mempelajari kata \"变化\" (mengubah / berganti / uang kembalian)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -246,10 +400,17 @@
     "pinyin": "biéren",
     "pinyin_clean": "bieren",
     "meaning_en": "Others",
-    "meaning_id": "others",
+    "meaning_id": "Others",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“别人”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"biéren\" zhè ge cí.",
+        "en": "I learned the word \"别人\" (Others) today.",
+        "id": "Hari ini saya mempelajari kata \"别人\" (Others)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -257,10 +418,17 @@
     "pinyin": "bīngxiāng",
     "pinyin_clean": "bingxiang",
     "meaning_en": "Refrigerator",
-    "meaning_id": "refrigerator",
+    "meaning_id": "Refrigerator",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“冰箱”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"bīngxiāng\" zhè ge cí.",
+        "en": "I learned the word \"冰箱\" (Refrigerator) today.",
+        "id": "Hari ini saya mempelajari kata \"冰箱\" (Refrigerator)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -271,7 +439,14 @@
     "meaning_id": "menu",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“菜单”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"càidān\" zhè ge cí.",
+        "en": "I learned the word \"菜单\" (menu) today.",
+        "id": "Hari ini saya mempelajari kata \"菜单\" (menu)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -282,7 +457,14 @@
     "meaning_id": "participate in",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“参加”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"cānjiā\" zhè ge cí.",
+        "en": "I learned the word \"参加\" (participate in) today.",
+        "id": "Hari ini saya mempelajari kata \"参加\" (participate in)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -293,7 +475,14 @@
     "meaning_id": "grass",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“草”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"cǎo\" zhè ge cí.",
+        "en": "I learned the word \"草\" (grass) today.",
+        "id": "Hari ini saya mempelajari kata \"草\" (grass)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -304,7 +493,14 @@
     "meaning_id": "kata bantu bilangan untuk lantai gedung, lapisan, tingkatan (mis. 三层楼 lantai 3, 一层奶油 selapis krim)",
     "category": "Measure Word",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“层”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"céng\" zhè ge cí.",
+        "en": "I learned the word \"层\" (measure word for storeys/floors of a building, layers, tiers, strata (e.g. 三层楼 3rd floor, 一层奶油 a layer of cream)) today.",
+        "id": "Hari ini saya mempelajari kata \"层\" (kata bantu bilangan untuk lantai gedung, lapisan, tingkatan (mis. 三层楼 lantai 3, 一层奶油 selapis krim))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -315,7 +511,14 @@
     "meaning_id": "buruk / jelek / jahat",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“差”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"chà\" zhè ge cí.",
+        "en": "I learned the word \"差\" (bad) today.",
+        "id": "Hari ini saya mempelajari kata \"差\" (buruk / jelek / jahat)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -326,7 +529,14 @@
     "meaning_id": "supermarket / pasar swalayan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“超市”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"chāoshì\" zhè ge cí.",
+        "en": "I learned the word \"超市\" (Supermarket) today.",
+        "id": "Hari ini saya mempelajari kata \"超市\" (supermarket / pasar swalayan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -337,7 +547,14 @@
     "meaning_id": "shirt",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“衬衫”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"chènshān\" zhè ge cí.",
+        "en": "I learned the word \"衬衫\" (shirt) today.",
+        "id": "Hari ini saya mempelajari kata \"衬衫\" (shirt)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -348,7 +565,14 @@
     "meaning_id": "prestasi / pencapaian",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“成绩”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"chéngjì\" zhè ge cí.",
+        "en": "I learned the word \"成绩\" (achievement) today.",
+        "id": "Hari ini saya mempelajari kata \"成绩\" (prestasi / pencapaian)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -359,7 +583,14 @@
     "meaning_id": "kota",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“城市”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"chéngshì\" zhè ge cí.",
+        "en": "I learned the word \"城市\" (City) today.",
+        "id": "Hari ini saya mempelajari kata \"城市\" (kota)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -367,10 +598,17 @@
     "pinyin": "chídào",
     "pinyin_clean": "chidao",
     "meaning_en": "Late",
-    "meaning_id": "late",
+    "meaning_id": "Late",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“迟到”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"chídào\" zhè ge cí.",
+        "en": "I learned the word \"迟到\" (Late) today.",
+        "id": "Hari ini saya mempelajari kata \"迟到\" (Late)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -381,7 +619,14 @@
     "meaning_id": "kecuali / selain / selain itu / di samping itu",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“除了”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"chúle\" zhè ge cí.",
+        "en": "I learned the word \"除了\" (except, besides) today.",
+        "id": "Hari ini saya mempelajari kata \"除了\" (kecuali / selain / selain itu / di samping itu)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -389,10 +634,17 @@
     "pinyin": "chuán",
     "pinyin_clean": "chuan",
     "meaning_en": "ship",
-    "meaning_id": "ship",
+    "meaning_id": "kapal besar / perahu",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“船”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"chuán\" zhè ge cí.",
+        "en": "I learned the word \"船\" (ship) today.",
+        "id": "Hari ini saya mempelajari kata \"船\" (kapal besar / perahu)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -403,7 +655,14 @@
     "meaning_id": "musim semi",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“春”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"chūn\" zhè ge cí.",
+        "en": "I learned the word \"春\" (spring) today.",
+        "id": "Hari ini saya mempelajari kata \"春\" (musim semi)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -411,10 +670,17 @@
     "pinyin": "cídiǎn",
     "pinyin_clean": "cidian",
     "meaning_en": "Dictionaries",
-    "meaning_id": "dictionaries",
+    "meaning_id": "Dictionaries",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“词典”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"cídiǎn\" zhè ge cí.",
+        "en": "I learned the word \"词典\" (Dictionaries) today.",
+        "id": "Hari ini saya mempelajari kata \"词典\" (Dictionaries)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -425,7 +691,14 @@
     "meaning_id": "pandai / cerdik",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“聪明”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"cōngming\" zhè ge cí.",
+        "en": "I learned the word \"聪明\" (clever) today.",
+        "id": "Hari ini saya mempelajari kata \"聪明\" (pandai / cerdik)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -436,7 +709,14 @@
     "meaning_id": "bersih",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“打扫”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dǎsǎo\" zhè ge cí.",
+        "en": "I learned the word \"打扫\" (Clean) today.",
+        "id": "Hari ini saya mempelajari kata \"打扫\" (bersih)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -444,10 +724,17 @@
     "pinyin": "dǎsuàn",
     "pinyin_clean": "dasuan",
     "meaning_en": "Plan",
-    "meaning_id": "plan",
+    "meaning_id": "Plan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“打算”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dǎsuàn\" zhè ge cí.",
+        "en": "I learned the word \"打算\" (Plan) today.",
+        "id": "Hari ini saya mempelajari kata \"打算\" (Plan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -458,7 +745,14 @@
     "meaning_id": "sabuk / ikat pinggang",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“带”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dài\" zhè ge cí.",
+        "en": "I learned the word \"带\" (belt) today.",
+        "id": "Hari ini saya mempelajari kata \"带\" (sabuk / ikat pinggang)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -466,10 +760,17 @@
     "pinyin": "dānxīn",
     "pinyin_clean": "danxin",
     "meaning_en": "Worry",
-    "meaning_id": "worry",
+    "meaning_id": "Worry",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“担心”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dānxīn\" zhè ge cí.",
+        "en": "I learned the word \"担心\" (Worry) today.",
+        "id": "Hari ini saya mempelajari kata \"担心\" (Worry)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -480,7 +781,14 @@
     "meaning_id": "kue",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“蛋糕”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dàngāo\" zhè ge cí.",
+        "en": "I learned the word \"蛋糕\" (Cake) today.",
+        "id": "Hari ini saya mempelajari kata \"蛋糕\" (kue)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -491,7 +799,14 @@
     "meaning_id": "of kursus / jalur / mata kuliah",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“当然”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dāngrán\" zhè ge cí.",
+        "en": "I learned the word \"当然\" (Of course) today.",
+        "id": "Hari ini saya mempelajari kata \"当然\" (of kursus / jalur / mata kuliah)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -502,7 +817,14 @@
     "meaning_id": "adverbial structural particle (-ly)",
     "category": "Particle",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“地”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"de\" zhè ge cí.",
+        "en": "I learned the word \"地\" (adverbial structural particle (-ly)) today.",
+        "id": "Hari ini saya mempelajari kata \"地\" (adverbial structural particle (-ly))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -513,7 +835,14 @@
     "meaning_id": "lamp",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“灯”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dēng\" zhè ge cí.",
+        "en": "I learned the word \"灯\" (lamp) today.",
+        "id": "Hari ini saya mempelajari kata \"灯\" (lamp)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -524,7 +853,14 @@
     "meaning_id": "local",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“地方”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dìfang\" zhè ge cí.",
+        "en": "I learned the word \"地方\" (local) today.",
+        "id": "Hari ini saya mempelajari kata \"地方\" (local)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -535,7 +871,14 @@
     "meaning_id": "metro",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“地铁”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dìtiě\" zhè ge cí.",
+        "en": "I learned the word \"地铁\" (metro) today.",
+        "id": "Hari ini saya mempelajari kata \"地铁\" (metro)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -543,10 +886,17 @@
     "pinyin": "dìtú",
     "pinyin_clean": "ditu",
     "meaning_en": "Map",
-    "meaning_id": "map",
+    "meaning_id": "Map",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“地图”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dìtú\" zhè ge cí.",
+        "en": "I learned the word \"地图\" (Map) today.",
+        "id": "Hari ini saya mempelajari kata \"地图\" (Map)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -554,10 +904,17 @@
     "pinyin": "diàntī",
     "pinyin_clean": "dianti",
     "meaning_en": "Elevator.",
-    "meaning_id": "elevator.",
+    "meaning_id": "Elevator.",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“电梯”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"diàntī\" zhè ge cí.",
+        "en": "I learned the word \"电梯\" (Elevator.) today.",
+        "id": "Hari ini saya mempelajari kata \"电梯\" (Elevator.)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -565,10 +922,17 @@
     "pinyin": "diànzǐyóujiàn",
     "pinyin_clean": "dianziyoujian",
     "meaning_en": "E-mail",
-    "meaning_id": "e-mail",
+    "meaning_id": "E-mail",
     "category": "Idiom / Chengyu",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“电子邮件”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"diànzǐyóujiàn\" zhè ge cí.",
+        "en": "I learned the word \"电子邮件\" (E-mail) today.",
+        "id": "Hari ini saya mempelajari kata \"电子邮件\" (E-mail)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -579,7 +943,14 @@
     "meaning_id": "timur",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“东”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dōng\" zhè ge cí.",
+        "en": "I learned the word \"东\" (east) today.",
+        "id": "Hari ini saya mempelajari kata \"东\" (timur)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -590,7 +961,14 @@
     "meaning_id": "musim dingin",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“冬”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dōng\" zhè ge cí.",
+        "en": "I learned the word \"冬\" (winter) today.",
+        "id": "Hari ini saya mempelajari kata \"冬\" (musim dingin)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -601,7 +979,14 @@
     "meaning_id": "hewan / binatang",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“动物”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"dòngwù\" zhè ge cí.",
+        "en": "I learned the word \"动物\" (Animal) today.",
+        "id": "Hari ini saya mempelajari kata \"动物\" (hewan / binatang)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -612,7 +997,14 @@
     "meaning_id": "pendek / singkat",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“短”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"duǎn\" zhè ge cí.",
+        "en": "I learned the word \"短\" (short) today.",
+        "id": "Hari ini saya mempelajari kata \"短\" (pendek / singkat)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -623,7 +1015,14 @@
     "meaning_id": "kata bantu bilangan untuk bagian teks, paragraf, rentang waktu, segmen jarak, atau penggalan kisah",
     "category": "Measure Word",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“段”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"duàn\" zhè ge cí.",
+        "en": "I learned the word \"段\" (measure word for sections, paragraphs of text, periods of time, segments of distance, or stories) today.",
+        "id": "Hari ini saya mempelajari kata \"段\" (kata bantu bilangan untuk bagian teks, paragraf, rentang waktu, segmen jarak, atau penggalan kisah)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -634,7 +1033,14 @@
     "meaning_id": "physical berolahraga / latihan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“锻炼”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"duànliàn\" zhè ge cí.",
+        "en": "I learned the word \"锻炼\" (Physical exercise) today.",
+        "id": "Hari ini saya mempelajari kata \"锻炼\" (physical berolahraga / latihan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -645,7 +1051,14 @@
     "meaning_id": "such",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“多么”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"duōme\" zhè ge cí.",
+        "en": "I learned the word \"多么\" (such) today.",
+        "id": "Hari ini saya mempelajari kata \"多么\" (such)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -656,7 +1069,14 @@
     "meaning_id": "hungry",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“饿”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"è\" zhè ge cí.",
+        "en": "I learned the word \"饿\" (hungry) today.",
+        "id": "Hari ini saya mempelajari kata \"饿\" (hungry)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -667,7 +1087,14 @@
     "meaning_id": "not only…but also…",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“不但……而且……”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"búdàn...érqiě…\" zhè ge cí.",
+        "en": "I learned the word \"不但……而且……\" (not only…but also…) today.",
+        "id": "Hari ini saya mempelajari kata \"不但……而且……\" (not only…but also…)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -675,10 +1102,17 @@
     "pinyin": "ěrduo",
     "pinyin_clean": "erduo",
     "meaning_en": "Ears",
-    "meaning_id": "ears",
+    "meaning_id": "Ears",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“耳朵”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"ěrduo\" zhè ge cí.",
+        "en": "I learned the word \"耳朵\" (Ears) today.",
+        "id": "Hari ini saya mempelajari kata \"耳朵\" (Ears)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -689,7 +1123,14 @@
     "meaning_id": "send out",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“发”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"fā\" zhè ge cí.",
+        "en": "I learned the word \"发\" (send out) today.",
+        "id": "Hari ini saya mempelajari kata \"发\" (send out)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -700,7 +1141,14 @@
     "meaning_id": "have a demam",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“发烧”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"fāshāo\" zhè ge cí.",
+        "en": "I learned the word \"发烧\" (Have a fever) today.",
+        "id": "Hari ini saya mempelajari kata \"发烧\" (have a demam)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -711,7 +1159,14 @@
     "meaning_id": "menemukan / mendapati",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“发现”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"fāxiàn\" zhè ge cí.",
+        "en": "I learned the word \"发现\" (find, discover) today.",
+        "id": "Hari ini saya mempelajari kata \"发现\" (menemukan / mendapati)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -722,7 +1177,14 @@
     "meaning_id": "praktis / nyaman / memudahkan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“方便”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"fāngbiàn\" zhè ge cí.",
+        "en": "I learned the word \"方便\" (convenient) today.",
+        "id": "Hari ini saya mempelajari kata \"方便\" (praktis / nyaman / memudahkan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -733,7 +1195,14 @@
     "meaning_id": "discharge",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“放”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"fàng\" zhè ge cí.",
+        "en": "I learned the word \"放\" (discharge) today.",
+        "id": "Hari ini saya mempelajari kata \"放\" (discharge)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -741,10 +1210,17 @@
     "pinyin": "fàngxīn",
     "pinyin_clean": "fangxin",
     "meaning_en": "Don't worry",
-    "meaning_id": "don't worry",
+    "meaning_id": "Don't worry",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“放心”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"fàngxīn\" zhè ge cí.",
+        "en": "I learned the word \"放心\" (Don't worry) today.",
+        "id": "Hari ini saya mempelajari kata \"放心\" (Don't worry)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -755,7 +1231,14 @@
     "meaning_id": "minute",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“分”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"fēn\" zhè ge cí.",
+        "en": "I learned the word \"分\" (minute) today.",
+        "id": "Hari ini saya mempelajari kata \"分\" (minute)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -766,7 +1249,14 @@
     "meaning_id": "nearby",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“附近”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"fùjìn\" zhè ge cí.",
+        "en": "I learned the word \"附近\" (nearby) today.",
+        "id": "Hari ini saya mempelajari kata \"附近\" (nearby)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -774,10 +1264,17 @@
     "pinyin": "fùxí",
     "pinyin_clean": "fuxi",
     "meaning_en": "Review",
-    "meaning_id": "review",
+    "meaning_id": "Review",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“复习”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"fùxí\" zhè ge cí.",
+        "en": "I learned the word \"复习\" (Review) today.",
+        "id": "Hari ini saya mempelajari kata \"复习\" (Review)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -788,7 +1285,14 @@
     "meaning_id": "bersih",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“干净”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"gānjìng\" zhè ge cí.",
+        "en": "I learned the word \"干净\" (clean) today.",
+        "id": "Hari ini saya mempelajari kata \"干净\" (bersih)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -799,7 +1303,14 @@
     "meaning_id": "be intretested in",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“感兴趣”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"gǎnxìngqù\" zhè ge cí.",
+        "en": "I learned the word \"感兴趣\" (be intretested in) today.",
+        "id": "Hari ini saya mempelajari kata \"感兴趣\" (be intretested in)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -810,7 +1321,14 @@
     "meaning_id": "get a dingin / flu",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“感冒”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"gǎnmào\" zhè ge cí.",
+        "en": "I learned the word \"感冒\" (get a cold) today.",
+        "id": "Hari ini saya mempelajari kata \"感冒\" (get a dingin / flu)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -821,7 +1339,14 @@
     "meaning_id": "just",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“刚才”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"gāngcái\" zhè ge cí.",
+        "en": "I learned the word \"刚才\" (just) today.",
+        "id": "Hari ini saya mempelajari kata \"刚才\" (just)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -832,7 +1357,14 @@
     "meaning_id": "height",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“个子”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"gèzi\" zhè ge cí.",
+        "en": "I learned the word \"个子\" (height) today.",
+        "id": "Hari ini saya mempelajari kata \"个子\" (height)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -843,7 +1375,14 @@
     "meaning_id": "with",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“跟”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"gēn\" zhè ge cí.",
+        "en": "I learned the word \"跟\" (with) today.",
+        "id": "Hari ini saya mempelajari kata \"跟\" (with)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -872,7 +1411,14 @@
     "meaning_id": "more",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“更”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"gèng\" zhè ge cí.",
+        "en": "I learned the word \"更\" (more) today.",
+        "id": "Hari ini saya mempelajari kata \"更\" (more)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -880,10 +1426,17 @@
     "pinyin": "gōngjīn",
     "pinyin_clean": "gongjin",
     "meaning_en": "Kg.",
-    "meaning_id": "kg.",
+    "meaning_id": "Kg.",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“公斤”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"gōngjīn\" zhè ge cí.",
+        "en": "I learned the word \"公斤\" (Kg.) today.",
+        "id": "Hari ini saya mempelajari kata \"公斤\" (Kg.)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -894,7 +1447,14 @@
     "meaning_id": "taman",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“公园”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"gōngyuán\" zhè ge cí.",
+        "en": "I learned the word \"公园\" (Park) today.",
+        "id": "Hari ini saya mempelajari kata \"公园\" (taman)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -902,10 +1462,17 @@
     "pinyin": "gùshi",
     "pinyin_clean": "gushi",
     "meaning_en": "Story",
-    "meaning_id": "story",
+    "meaning_id": "Story",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“故事”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"gùshi\" zhè ge cí.",
+        "en": "I learned the word \"故事\" (Story) today.",
+        "id": "Hari ini saya mempelajari kata \"故事\" (Story)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -913,10 +1480,17 @@
     "pinyin": "guāfēng",
     "pinyin_clean": "guafeng",
     "meaning_en": "Windy",
-    "meaning_id": "windy",
+    "meaning_id": "Windy",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“刮风”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"guāfēng\" zhè ge cí.",
+        "en": "I learned the word \"刮风\" (Windy) today.",
+        "id": "Hari ini saya mempelajari kata \"刮风\" (Windy)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -927,7 +1501,14 @@
     "meaning_id": "shut",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“关”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"guān\" zhè ge cí.",
+        "en": "I learned the word \"关\" (shut) today.",
+        "id": "Hari ini saya mempelajari kata \"关\" (shut)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -938,7 +1519,14 @@
     "meaning_id": "relationship",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“关系”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"guānxì\" zhè ge cí.",
+        "en": "I learned the word \"关系\" (relationship) today.",
+        "id": "Hari ini saya mempelajari kata \"关系\" (relationship)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -949,7 +1537,14 @@
     "meaning_id": "peduli / merawat / perhatian untuk / demi / karena",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“关心”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"guānxīn\" zhè ge cí.",
+        "en": "I learned the word \"关心\" (Care for) today.",
+        "id": "Hari ini saya mempelajari kata \"关心\" (peduli / merawat / perhatian untuk / demi / karena)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -960,7 +1555,14 @@
     "meaning_id": "about",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“关于”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"guānyú\" zhè ge cí.",
+        "en": "I learned the word \"关于\" (about) today.",
+        "id": "Hari ini saya mempelajari kata \"关于\" (about)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -971,7 +1573,14 @@
     "meaning_id": "negara",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“国家”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"guójiā\" zhè ge cí.",
+        "en": "I learned the word \"国家\" (Country) today.",
+        "id": "Hari ini saya mempelajari kata \"国家\" (negara)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -982,7 +1591,14 @@
     "meaning_id": "masa lalu times",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“过去”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"guòqù\" zhè ge cí.",
+        "en": "I learned the word \"过去\" (Past times) today.",
+        "id": "Hari ini saya mempelajari kata \"过去\" (masa lalu times)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -990,10 +1606,17 @@
     "pinyin": "guò",
     "pinyin_clean": "guo",
     "meaning_en": "pass",
-    "meaning_id": "pass",
+    "meaning_id": "pernah (partikel aspek pengalaman)",
     "category": "Particle",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“过”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"guò\" zhè ge cí.",
+        "en": "I learned the word \"过\" (pass) today.",
+        "id": "Hari ini saya mempelajari kata \"过\" (pernah (partikel aspek pengalaman))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1004,7 +1627,14 @@
     "meaning_id": "still",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“还是”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"háishì\" zhè ge cí.",
+        "en": "I learned the word \"还是\" (still) today.",
+        "id": "Hari ini saya mempelajari kata \"还是\" (still)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1015,7 +1645,14 @@
     "meaning_id": "takut / ketakutan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“害怕”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"hàipà\" zhè ge cí.",
+        "en": "I learned the word \"害怕\" (Fear) today.",
+        "id": "Hari ini saya mempelajari kata \"害怕\" (takut / ketakutan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1026,7 +1663,14 @@
     "meaning_id": "papan tulis hitam",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“黑板”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"hēibǎn\" zhè ge cí.",
+        "en": "I learned the word \"黑板\" (blackboard) today.",
+        "id": "Hari ini saya mempelajari kata \"黑板\" (papan tulis hitam)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1037,7 +1681,14 @@
     "meaning_id": "later",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“后来”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"hòulái\" zhè ge cí.",
+        "en": "I learned the word \"后来\" (later) today.",
+        "id": "Hari ini saya mempelajari kata \"后来\" (later)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1048,7 +1699,14 @@
     "meaning_id": "passport",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“护照”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"hùzhào\" zhè ge cí.",
+        "en": "I learned the word \"护照\" (passport) today.",
+        "id": "Hari ini saya mempelajari kata \"护照\" (passport)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1059,7 +1717,14 @@
     "meaning_id": "spend",
     "category": "Verb",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“花”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"huā\" zhè ge cí.",
+        "en": "I learned the word \"花\" (spend) today.",
+        "id": "Hari ini saya mempelajari kata \"花\" (spend)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1070,7 +1735,14 @@
     "meaning_id": "bunga",
     "category": "Noun",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“花”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"huā\" zhè ge cí.",
+        "en": "I learned the word \"花\" (flower) today.",
+        "id": "Hari ini saya mempelajari kata \"花\" (bunga)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1081,7 +1753,14 @@
     "meaning_id": "painting",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“画”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"huà\" zhè ge cí.",
+        "en": "I learned the word \"画\" (painting) today.",
+        "id": "Hari ini saya mempelajari kata \"画\" (painting)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1092,7 +1771,14 @@
     "meaning_id": "buruk / jelek / jahat",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“坏”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"huài\" zhè ge cí.",
+        "en": "I learned the word \"坏\" (bad) today.",
+        "id": "Hari ini saya mempelajari kata \"坏\" (buruk / jelek / jahat)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1100,10 +1786,17 @@
     "pinyin": "huānyíng",
     "pinyin_clean": "huanying",
     "meaning_en": "Welcome",
-    "meaning_id": "welcome",
+    "meaning_id": "Welcome",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“欢迎”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"huānyíng\" zhè ge cí.",
+        "en": "I learned the word \"欢迎\" (Welcome) today.",
+        "id": "Hari ini saya mempelajari kata \"欢迎\" (Welcome)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1111,10 +1804,17 @@
     "pinyin": "huán",
     "pinyin_clean": "huan",
     "meaning_en": "Return",
-    "meaning_id": "return",
+    "meaning_id": "masih; juga; lagi",
     "category": "Verb",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“还”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"huán\" zhè ge cí.",
+        "en": "I learned the word \"还\" (Return) today.",
+        "id": "Hari ini saya mempelajari kata \"还\" (masih; juga; lagi)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1143,7 +1843,14 @@
     "meaning_id": "mengubah / berganti / uang kembalian",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“换”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"huàn\" zhè ge cí.",
+        "en": "I learned the word \"换\" (change) today.",
+        "id": "Hari ini saya mempelajari kata \"换\" (mengubah / berganti / uang kembalian)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1151,10 +1858,17 @@
     "pinyin": "huánghé",
     "pinyin_clean": "huanghe",
     "meaning_en": "Yellow River",
-    "meaning_id": "yellow river",
+    "meaning_id": "Yellow River",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“黄河”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"huánghé\" zhè ge cí.",
+        "en": "I learned the word \"黄河\" (Yellow River) today.",
+        "id": "Hari ini saya mempelajari kata \"黄河\" (Yellow River)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1165,7 +1879,14 @@
     "meaning_id": "jawaban",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“回答”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"huídá\" zhè ge cí.",
+        "en": "I learned the word \"回答\" (Answer) today.",
+        "id": "Hari ini saya mempelajari kata \"回答\" (jawaban)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1173,10 +1894,17 @@
     "pinyin": "huìyì",
     "pinyin_clean": "huiyi",
     "meaning_en": "Meeting",
-    "meaning_id": "meeting",
+    "meaning_id": "Meeting",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“会议”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"huìyì\" zhè ge cí.",
+        "en": "I learned the word \"会议\" (Meeting) today.",
+        "id": "Hari ini saya mempelajari kata \"会议\" (Meeting)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1187,7 +1915,14 @@
     "meaning_id": "perhaps",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“或者”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"huòzhě\" zhè ge cí.",
+        "en": "I learned the word \"或者\" (perhaps) today.",
+        "id": "Hari ini saya mempelajari kata \"或者\" (perhaps)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1198,7 +1933,14 @@
     "meaning_id": "hampir",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“几乎”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jīhū\" zhè ge cí.",
+        "en": "I learned the word \"几乎\" (almost) today.",
+        "id": "Hari ini saya mempelajari kata \"几乎\" (hampir)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1206,10 +1948,17 @@
     "pinyin": "jīhuì",
     "pinyin_clean": "jihui",
     "meaning_en": "Opportunity",
-    "meaning_id": "opportunity",
+    "meaning_id": "Opportunity",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“机会”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jīhuì\" zhè ge cí.",
+        "en": "I learned the word \"机会\" (Opportunity) today.",
+        "id": "Hari ini saya mempelajari kata \"机会\" (Opportunity)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1220,7 +1969,14 @@
     "meaning_id": "sangat / amat sangat",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“极”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jí\" zhè ge cí.",
+        "en": "I learned the word \"极\" (extremely) today.",
+        "id": "Hari ini saya mempelajari kata \"极\" (sangat / amat sangat)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1231,7 +1987,14 @@
     "meaning_id": "remember",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“记得”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jìde\" zhè ge cí.",
+        "en": "I learned the word \"记得\" (remember) today.",
+        "id": "Hari ini saya mempelajari kata \"记得\" (remember)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1242,7 +2005,14 @@
     "meaning_id": "musim",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“季节”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jìjié\" zhè ge cí.",
+        "en": "I learned the word \"季节\" (Season) today.",
+        "id": "Hari ini saya mempelajari kata \"季节\" (musim)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1253,7 +2023,14 @@
     "meaning_id": "inspect",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“检查”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiǎnchá\" zhè ge cí.",
+        "en": "I learned the word \"检查\" (inspect) today.",
+        "id": "Hari ini saya mempelajari kata \"检查\" (inspect)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1264,7 +2041,14 @@
     "meaning_id": "sederhana / mudah",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“简单”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiǎndān\" zhè ge cí.",
+        "en": "I learned the word \"简单\" (simple) today.",
+        "id": "Hari ini saya mempelajari kata \"简单\" (sederhana / mudah)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1272,10 +2056,17 @@
     "pinyin": "jiànkāng",
     "pinyin_clean": "jiankang",
     "meaning_en": "Healthy",
-    "meaning_id": "healthy",
+    "meaning_id": "Healthy",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“健康”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiànkāng\" zhè ge cí.",
+        "en": "I learned the word \"健康\" (Healthy) today.",
+        "id": "Hari ini saya mempelajari kata \"健康\" (Healthy)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1286,7 +2077,14 @@
     "meaning_id": "meet",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“见面”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiànmiàn\" zhè ge cí.",
+        "en": "I learned the word \"见面\" (meet) today.",
+        "id": "Hari ini saya mempelajari kata \"见面\" (meet)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1297,7 +2095,14 @@
     "meaning_id": "speak",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“讲”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiǎng\" zhè ge cí.",
+        "en": "I learned the word \"讲\" (speak) today.",
+        "id": "Hari ini saya mempelajari kata \"讲\" (speak)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1308,7 +2113,14 @@
     "meaning_id": "teach",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“教”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiāo\" zhè ge cí.",
+        "en": "I learned the word \"教\" (teach) today.",
+        "id": "Hari ini saya mempelajari kata \"教\" (teach)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1319,7 +2131,14 @@
     "meaning_id": "horn",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“角”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiǎo\" zhè ge cí.",
+        "en": "I learned the word \"角\" (horn) today.",
+        "id": "Hari ini saya mempelajari kata \"角\" (horn)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1330,7 +2149,14 @@
     "meaning_id": "kaki",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“脚”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiǎo\" zhè ge cí.",
+        "en": "I learned the word \"脚\" (foot) today.",
+        "id": "Hari ini saya mempelajari kata \"脚\" (kaki)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1341,7 +2167,14 @@
     "meaning_id": "pick / get",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“接”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiē\" zhè ge cí.",
+        "en": "I learned the word \"接\" (pick,get) today.",
+        "id": "Hari ini saya mempelajari kata \"接\" (pick / get)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1349,10 +2182,17 @@
     "pinyin": "jiēdào",
     "pinyin_clean": "jiedao",
     "meaning_en": "Street",
-    "meaning_id": "street",
+    "meaning_id": "Street",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“街道”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiēdào\" zhè ge cí.",
+        "en": "I learned the word \"街道\" (Street) today.",
+        "id": "Hari ini saya mempelajari kata \"街道\" (Street)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1363,7 +2203,14 @@
     "meaning_id": "marry",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“结婚”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiéhūn\" zhè ge cí.",
+        "en": "I learned the word \"结婚\" (marry) today.",
+        "id": "Hari ini saya mempelajari kata \"结婚\" (marry)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1374,7 +2221,14 @@
     "meaning_id": "akhir / ujung / mengakhiri",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“结束”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiéshù\" zhè ge cí.",
+        "en": "I learned the word \"结束\" (End) today.",
+        "id": "Hari ini saya mempelajari kata \"结束\" (akhir / ujung / mengakhiri)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1385,7 +2239,14 @@
     "meaning_id": "program",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“节目”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiémù\" zhè ge cí.",
+        "en": "I learned the word \"节目\" (program) today.",
+        "id": "Hari ini saya mempelajari kata \"节目\" (program)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1396,7 +2257,14 @@
     "meaning_id": "festival / perayaan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“节日”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiérì\" zhè ge cí.",
+        "en": "I learned the word \"节日\" (festival) today.",
+        "id": "Hari ini saya mempelajari kata \"节日\" (festival / perayaan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1425,7 +2293,14 @@
     "meaning_id": "meminjam",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“借”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiè\" zhè ge cí.",
+        "en": "I learned the word \"借\" (borrow) today.",
+        "id": "Hari ini saya mempelajari kata \"借\" (meminjam)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1433,10 +2308,17 @@
     "pinyin": "jīngcháng",
     "pinyin_clean": "jingchang",
     "meaning_en": "Often",
-    "meaning_id": "often",
+    "meaning_id": "Often",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“经常”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jīngcháng\" zhè ge cí.",
+        "en": "I learned the word \"经常\" (Often) today.",
+        "id": "Hari ini saya mempelajari kata \"经常\" (Often)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1447,7 +2329,14 @@
     "meaning_id": "setelah / sesudah / through",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“经过”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jīngguò\" zhè ge cí.",
+        "en": "I learned the word \"经过\" (After, through) today.",
+        "id": "Hari ini saya mempelajari kata \"经过\" (setelah / sesudah / through)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1458,7 +2347,14 @@
     "meaning_id": "manajer",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“经理”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jīnglǐ\" zhè ge cí.",
+        "en": "I learned the word \"经理\" (manager) today.",
+        "id": "Hari ini saya mempelajari kata \"经理\" (manajer)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1469,7 +2365,14 @@
     "meaning_id": "panjang",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“久”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiǔ\" zhè ge cí.",
+        "en": "I learned the word \"久\" (long) today.",
+        "id": "Hari ini saya mempelajari kata \"久\" (panjang)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1480,7 +2383,14 @@
     "meaning_id": "tua / lama / used",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“旧”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jiù\" zhè ge cí.",
+        "en": "I learned the word \"旧\" (old,used) today.",
+        "id": "Hari ini saya mempelajari kata \"旧\" (tua / lama / used)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1491,7 +2401,14 @@
     "meaning_id": "sentence",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“句子”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"jùzi\" zhè ge cí.",
+        "en": "I learned the word \"句子\" (sentence) today.",
+        "id": "Hari ini saya mempelajari kata \"句子\" (sentence)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1520,7 +2437,14 @@
     "meaning_id": "thirsty",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“渴”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"kě\" zhè ge cí.",
+        "en": "I learned the word \"渴\" (thirsty) today.",
+        "id": "Hari ini saya mempelajari kata \"渴\" (thirsty)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1528,10 +2452,17 @@
     "pinyin": "kě'ài",
     "pinyin_clean": "keai",
     "meaning_en": "Lovely",
-    "meaning_id": "lovely",
+    "meaning_id": "Lovely",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“可爱”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"kě'ài\" zhè ge cí.",
+        "en": "I learned the word \"可爱\" (Lovely) today.",
+        "id": "Hari ini saya mempelajari kata \"可爱\" (Lovely)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1542,7 +2473,14 @@
     "meaning_id": "moment",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“刻”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"kè\" zhè ge cí.",
+        "en": "I learned the word \"刻\" (moment) today.",
+        "id": "Hari ini saya mempelajari kata \"刻\" (moment)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1553,7 +2491,14 @@
     "meaning_id": "tamu",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“客人”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"kèrén\" zhè ge cí.",
+        "en": "I learned the word \"客人\" (Guest) today.",
+        "id": "Hari ini saya mempelajari kata \"客人\" (tamu)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1564,7 +2509,14 @@
     "meaning_id": "udara conditioner",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“空调”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"kōngtiáo\" zhè ge cí.",
+        "en": "I learned the word \"空调\" (Air conditioner) today.",
+        "id": "Hari ini saya mempelajari kata \"空调\" (udara conditioner)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1575,7 +2527,14 @@
     "meaning_id": "mouth",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“口”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"kǒu\" zhè ge cí.",
+        "en": "I learned the word \"口\" (mouth) today.",
+        "id": "Hari ini saya mempelajari kata \"口\" (mouth)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1586,7 +2545,14 @@
     "meaning_id": "menangis / berteriak",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“哭”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"kū\" zhè ge cí.",
+        "en": "I learned the word \"哭\" (cry) today.",
+        "id": "Hari ini saya mempelajari kata \"哭\" (menangis / berteriak)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1597,7 +2563,14 @@
     "meaning_id": "trousers",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“裤子”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"kùzi\" zhè ge cí.",
+        "en": "I learned the word \"裤子\" (trousers) today.",
+        "id": "Hari ini saya mempelajari kata \"裤子\" (trousers)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1608,7 +2581,14 @@
     "meaning_id": "sumpit",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“筷子”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"kuàizi\" zhè ge cí.",
+        "en": "I learned the word \"筷子\" (chopsticks) today.",
+        "id": "Hari ini saya mempelajari kata \"筷子\" (sumpit)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1619,7 +2599,14 @@
     "meaning_id": "biru",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“蓝”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"lán\" zhè ge cí.",
+        "en": "I learned the word \"蓝\" (blue) today.",
+        "id": "Hari ini saya mempelajari kata \"蓝\" (biru)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1630,7 +2617,14 @@
     "meaning_id": "tua / lama",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“老”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"lǎo\" zhè ge cí.",
+        "en": "I learned the word \"老\" (old) today.",
+        "id": "Hari ini saya mempelajari kata \"老\" (tua / lama)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1641,7 +2635,14 @@
     "meaning_id": "leave",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“离开”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"líkāi\" zhè ge cí.",
+        "en": "I learned the word \"离开\" (leave) today.",
+        "id": "Hari ini saya mempelajari kata \"离开\" (leave)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1652,7 +2653,14 @@
     "meaning_id": "gift",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“礼物”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"lǐwù\" zhè ge cí.",
+        "en": "I learned the word \"礼物\" (gift) today.",
+        "id": "Hari ini saya mempelajari kata \"礼物\" (gift)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1663,7 +2671,14 @@
     "meaning_id": "sejarah",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“历史”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"lìshǐ\" zhè ge cí.",
+        "en": "I learned the word \"历史\" (History) today.",
+        "id": "Hari ini saya mempelajari kata \"历史\" (sejarah)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1674,7 +2689,14 @@
     "meaning_id": "wajah / menghadapi",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“脸”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"liǎn\" zhè ge cí.",
+        "en": "I learned the word \"脸\" (face) today.",
+        "id": "Hari ini saya mempelajari kata \"脸\" (wajah / menghadapi)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1685,7 +2707,14 @@
     "meaning_id": "mengobrol / percakapan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“聊天”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"liáotiān\" zhè ge cí.",
+        "en": "I learned the word \"聊天\" (chat) today.",
+        "id": "Hari ini saya mempelajari kata \"聊天\" (mengobrol / percakapan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1693,10 +2722,17 @@
     "pinyin": "liànxí",
     "pinyin_clean": "lianxi",
     "meaning_en": "Practice",
-    "meaning_id": "practice",
+    "meaning_id": "Practice",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“练习”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"liànxí\" zhè ge cí.",
+        "en": "I learned the word \"练习\" (Practice) today.",
+        "id": "Hari ini saya mempelajari kata \"练习\" (Practice)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1707,7 +2743,14 @@
     "meaning_id": "kata bantu bilangan untuk kendaraan beroda (mobil, bus, sepeda, truk)",
     "category": "Measure Word",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“辆”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"liàng\" zhè ge cí.",
+        "en": "I learned the word \"辆\" (measure word for wheeled vehicles (cars, buses, bicycles, trains, trucks)) today.",
+        "id": "Hari ini saya mempelajari kata \"辆\" (kata bantu bilangan untuk kendaraan beroda (mobil, bus, sepeda, truk))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1718,7 +2761,14 @@
     "meaning_id": "understand",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“了解”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"liǎojiě\" zhè ge cí.",
+        "en": "I learned the word \"了解\" (understand) today.",
+        "id": "Hari ini saya mempelajari kata \"了解\" (understand)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1729,7 +2779,14 @@
     "meaning_id": "neighbor",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“邻居”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"línjū\" zhè ge cí.",
+        "en": "I learned the word \"邻居\" (neighbor) today.",
+        "id": "Hari ini saya mempelajari kata \"邻居\" (neighbor)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1737,10 +2794,17 @@
     "pinyin": "liúxué",
     "pinyin_clean": "liuxue",
     "meaning_en": "Overseas Study",
-    "meaning_id": "overseas study",
+    "meaning_id": "Overseas Study",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“留学”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"liúxué\" zhè ge cí.",
+        "en": "I learned the word \"留学\" (Overseas Study) today.",
+        "id": "Hari ini saya mempelajari kata \"留学\" (Overseas Study)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1751,7 +2815,14 @@
     "meaning_id": "lantai / tingkat",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“楼”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"lóu\" zhè ge cí.",
+        "en": "I learned the word \"楼\" (floor) today.",
+        "id": "Hari ini saya mempelajari kata \"楼\" (lantai / tingkat)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1762,7 +2833,14 @@
     "meaning_id": "green",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“绿”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"lǜ\" zhè ge cí.",
+        "en": "I learned the word \"绿\" (green) today.",
+        "id": "Hari ini saya mempelajari kata \"绿\" (green)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1770,10 +2848,17 @@
     "pinyin": "mǎ",
     "pinyin_clean": "ma",
     "meaning_en": "Horse",
-    "meaning_id": "horse",
+    "meaning_id": "Horse",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“马”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"mǎ\" zhè ge cí.",
+        "en": "I learned the word \"马\" (Horse) today.",
+        "id": "Hari ini saya mempelajari kata \"马\" (Horse)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1784,7 +2869,14 @@
     "meaning_id": "benar / tepat / kanan off",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“马上”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"mǎshàng\" zhè ge cí.",
+        "en": "I learned the word \"马上\" (Right off) today.",
+        "id": "Hari ini saya mempelajari kata \"马上\" (benar / tepat / kanan off)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1792,10 +2884,17 @@
     "pinyin": "mǎnyì",
     "pinyin_clean": "manyi",
     "meaning_en": "Satisfied",
-    "meaning_id": "satisfied",
+    "meaning_id": "Satisfied",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“满意”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"mǎnyì\" zhè ge cí.",
+        "en": "I learned the word \"满意\" (Satisfied) today.",
+        "id": "Hari ini saya mempelajari kata \"满意\" (Satisfied)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1806,7 +2905,14 @@
     "meaning_id": "topi",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“帽子”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"màozi\" zhè ge cí.",
+        "en": "I learned the word \"帽子\" (Hat) today.",
+        "id": "Hari ini saya mempelajari kata \"帽子\" (topi)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1817,7 +2923,14 @@
     "meaning_id": "nasi / beras",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“米”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"mǐ\" zhè ge cí.",
+        "en": "I learned the word \"米\" (rice) today.",
+        "id": "Hari ini saya mempelajari kata \"米\" (nasi / beras)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1828,7 +2941,14 @@
     "meaning_id": "roti",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“面包”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"miànbāo\" zhè ge cí.",
+        "en": "I learned the word \"面包\" (Bread) today.",
+        "id": "Hari ini saya mempelajari kata \"面包\" (roti)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1839,7 +2959,14 @@
     "meaning_id": "jelas / jernih",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“明白”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"míngbai\" zhè ge cí.",
+        "en": "I learned the word \"明白\" (clear) today.",
+        "id": "Hari ini saya mempelajari kata \"明白\" (jelas / jernih)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1850,7 +2977,14 @@
     "meaning_id": "take",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“拿”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"ná\" zhè ge cí.",
+        "en": "I learned the word \"拿\" (take) today.",
+        "id": "Hari ini saya mempelajari kata \"拿\" (take)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1861,7 +2995,14 @@
     "meaning_id": "grandma",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“奶奶”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"nǎinai\" zhè ge cí.",
+        "en": "I learned the word \"奶奶\" (grandma) today.",
+        "id": "Hari ini saya mempelajari kata \"奶奶\" (grandma)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1872,7 +3013,14 @@
     "meaning_id": "south",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“南”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"nán\" zhè ge cí.",
+        "en": "I learned the word \"南\" (south) today.",
+        "id": "Hari ini saya mempelajari kata \"南\" (south)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1883,7 +3031,14 @@
     "meaning_id": "sulit / sukar",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“难”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"nán\" zhè ge cí.",
+        "en": "I learned the word \"难\" (difficult) today.",
+        "id": "Hari ini saya mempelajari kata \"难\" (sulit / sukar)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1894,7 +3049,14 @@
     "meaning_id": "sedih",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“难过”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"nánguò\" zhè ge cí.",
+        "en": "I learned the word \"难过\" (sad) today.",
+        "id": "Hari ini saya mempelajari kata \"难过\" (sedih)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1905,7 +3067,14 @@
     "meaning_id": "grade",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“年级”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"niánjí\" zhè ge cí.",
+        "en": "I learned the word \"年级\" (grade) today.",
+        "id": "Hari ini saya mempelajari kata \"年级\" (grade)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1916,7 +3085,14 @@
     "meaning_id": "muda",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“年轻”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"niánqīng\" zhè ge cí.",
+        "en": "I learned the word \"年轻\" (Young) today.",
+        "id": "Hari ini saya mempelajari kata \"年轻\" (muda)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1927,7 +3103,14 @@
     "meaning_id": "burung",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“鸟”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"niǎo\" zhè ge cí.",
+        "en": "I learned the word \"鸟\" (bird) today.",
+        "id": "Hari ini saya mempelajari kata \"鸟\" (burung)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1935,10 +3118,17 @@
     "pinyin": "nǔlì",
     "pinyin_clean": "nuli",
     "meaning_en": "Strive",
-    "meaning_id": "strive",
+    "meaning_id": "Strive",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“努力”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"nǔlì\" zhè ge cí.",
+        "en": "I learned the word \"努力\" (Strive) today.",
+        "id": "Hari ini saya mempelajari kata \"努力\" (Strive)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1946,10 +3136,17 @@
     "pinyin": "páshān",
     "pinyin_clean": "pashan",
     "meaning_en": "Mountain climbing",
-    "meaning_id": "mountain climbing",
+    "meaning_id": "Mountain climbing",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“爬山”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"páshān\" zhè ge cí.",
+        "en": "I learned the word \"爬山\" (Mountain climbing) today.",
+        "id": "Hari ini saya mempelajari kata \"爬山\" (Mountain climbing)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1960,7 +3157,14 @@
     "meaning_id": "plate",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“盘子”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"pánzi\" zhè ge cí.",
+        "en": "I learned the word \"盘子\" (plate) today.",
+        "id": "Hari ini saya mempelajari kata \"盘子\" (plate)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1971,7 +3175,14 @@
     "meaning_id": "gemuk / lemak",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“胖”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"pàng\" zhè ge cí.",
+        "en": "I learned the word \"胖\" (fat) today.",
+        "id": "Hari ini saya mempelajari kata \"胖\" (gemuk / lemak)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1982,7 +3193,14 @@
     "meaning_id": "bir",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“啤酒”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"píjiǔ\" zhè ge cí.",
+        "en": "I learned the word \"啤酒\" (Beer) today.",
+        "id": "Hari ini saya mempelajari kata \"啤酒\" (bir)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -1993,7 +3211,14 @@
     "meaning_id": "leather sepatu",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“皮鞋”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"píxié\" zhè ge cí.",
+        "en": "I learned the word \"皮鞋\" (leather shoes) today.",
+        "id": "Hari ini saya mempelajari kata \"皮鞋\" (leather sepatu)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2004,7 +3229,14 @@
     "meaning_id": "botol",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“瓶子”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"píngzi\" zhè ge cí.",
+        "en": "I learned the word \"瓶子\" (bottle) today.",
+        "id": "Hari ini saya mempelajari kata \"瓶子\" (botol)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2015,7 +3247,14 @@
     "meaning_id": "actually",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“其实”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"qíshí\" zhè ge cí.",
+        "en": "I learned the word \"其实\" (actually) today.",
+        "id": "Hari ini saya mempelajari kata \"其实\" (actually)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2023,10 +3262,17 @@
     "pinyin": "qítā",
     "pinyin_clean": "qita",
     "meaning_en": "Other",
-    "meaning_id": "other",
+    "meaning_id": "Other",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“其他”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"qítā\" zhè ge cí.",
+        "en": "I learned the word \"其他\" (Other) today.",
+        "id": "Hari ini saya mempelajari kata \"其他\" (Other)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2037,7 +3283,14 @@
     "meaning_id": "ride",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“骑”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"qí\" zhè ge cí.",
+        "en": "I learned the word \"骑\" (ride) today.",
+        "id": "Hari ini saya mempelajari kata \"骑\" (ride)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2048,7 +3301,14 @@
     "meaning_id": "aneh",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“奇怪”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"qíguài\" zhè ge cí.",
+        "en": "I learned the word \"奇怪\" (strange) today.",
+        "id": "Hari ini saya mempelajari kata \"奇怪\" (aneh)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2059,7 +3319,14 @@
     "meaning_id": "get up",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“起来”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"qǐlái\" zhè ge cí.",
+        "en": "I learned the word \"起来\" (get up) today.",
+        "id": "Hari ini saya mempelajari kata \"起来\" (get up)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2070,7 +3337,14 @@
     "meaning_id": "take off",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“起飞”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"qǐfēi\" zhè ge cí.",
+        "en": "I learned the word \"起飞\" (take off) today.",
+        "id": "Hari ini saya mempelajari kata \"起飞\" (take off)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2081,7 +3355,14 @@
     "meaning_id": "jelas / jernih",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“清楚”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"qīngchu\" zhè ge cí.",
+        "en": "I learned the word \"清楚\" (clear) today.",
+        "id": "Hari ini saya mempelajari kata \"清楚\" (jelas / jernih)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2092,7 +3373,14 @@
     "meaning_id": "bertanya / meminta untuk / demi / karena leave",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“请假”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"qǐngjià\" zhè ge cí.",
+        "en": "I learned the word \"请假\" (ask for leave) today.",
+        "id": "Hari ini saya mempelajari kata \"请假\" (bertanya / meminta untuk / demi / karena leave)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2103,7 +3391,14 @@
     "meaning_id": "musim gugur",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“秋”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"qiū\" zhè ge cí.",
+        "en": "I learned the word \"秋\" (autumn) today.",
+        "id": "Hari ini saya mempelajari kata \"秋\" (musim gugur)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2114,7 +3409,14 @@
     "meaning_id": "skirt",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“裙子”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"qúnzi\" zhè ge cí.",
+        "en": "I learned the word \"裙子\" (skirt) today.",
+        "id": "Hari ini saya mempelajari kata \"裙子\" (skirt)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2122,10 +3424,17 @@
     "pinyin": "ránhòu",
     "pinyin_clean": "ranhou",
     "meaning_en": "Then",
-    "meaning_id": "then",
+    "meaning_id": "Then",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“然后”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"ránhòu\" zhè ge cí.",
+        "en": "I learned the word \"然后\" (Then) today.",
+        "id": "Hari ini saya mempelajari kata \"然后\" (Then)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2136,7 +3445,14 @@
     "meaning_id": "antusiasme / semangat besar",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“热情”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"rèqíng\" zhè ge cí.",
+        "en": "I learned the word \"热情\" (Enthusiasm) today.",
+        "id": "Hari ini saya mempelajari kata \"热情\" (antusiasme / semangat besar)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2144,10 +3460,17 @@
     "pinyin": "rènwéi",
     "pinyin_clean": "renwei",
     "meaning_en": "think",
-    "meaning_id": "think",
+    "meaning_id": "merasa / berpikir",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“认为”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"rènwéi\" zhè ge cí.",
+        "en": "I learned the word \"认为\" (think) today.",
+        "id": "Hari ini saya mempelajari kata \"认为\" (merasa / berpikir)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2158,7 +3481,14 @@
     "meaning_id": "sungguh-sungguh / tulus",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“认真”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"rènzhēn\" zhè ge cí.",
+        "en": "I learned the word \"认真\" (earnest) today.",
+        "id": "Hari ini saya mempelajari kata \"认真\" (sungguh-sungguh / tulus)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2169,7 +3499,14 @@
     "meaning_id": "dengan mudah",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“容易”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"róngyì\" zhè ge cí.",
+        "en": "I learned the word \"容易\" (easily) today.",
+        "id": "Hari ini saya mempelajari kata \"容易\" (dengan mudah)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2177,10 +3514,17 @@
     "pinyin": "rúguǒ",
     "pinyin_clean": "ruguo",
     "meaning_en": "If",
-    "meaning_id": "if",
+    "meaning_id": "If",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“如果”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"rúguǒ\" zhè ge cí.",
+        "en": "I learned the word \"如果\" (If) today.",
+        "id": "Hari ini saya mempelajari kata \"如果\" (If)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2191,7 +3535,14 @@
     "meaning_id": "umbrella",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“伞”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"sǎn\" zhè ge cí.",
+        "en": "I learned the word \"伞\" (umbrella) today.",
+        "id": "Hari ini saya mempelajari kata \"伞\" (umbrella)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2199,10 +3550,17 @@
     "pinyin": "shàngwǎng",
     "pinyin_clean": "shangwang",
     "meaning_en": "Surf the Internet",
-    "meaning_id": "surf the internet",
+    "meaning_id": "Surf the Internet",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“上网”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shàngwǎng\" zhè ge cí.",
+        "en": "I learned the word \"上网\" (Surf the Internet) today.",
+        "id": "Hari ini saya mempelajari kata \"上网\" (Surf the Internet)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2213,7 +3571,14 @@
     "meaning_id": "get marah",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“生气”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shēngqì\" zhè ge cí.",
+        "en": "I learned the word \"生气\" (get angry) today.",
+        "id": "Hari ini saya mempelajari kata \"生气\" (get marah)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2224,7 +3589,14 @@
     "meaning_id": "voice",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“声音”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shēngyīn\" zhè ge cí.",
+        "en": "I learned the word \"声音\" (voice) today.",
+        "id": "Hari ini saya mempelajari kata \"声音\" (voice)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2235,7 +3607,14 @@
     "meaning_id": "try",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“试”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shì\" zhè ge cí.",
+        "en": "I learned the word \"试\" (try) today.",
+        "id": "Hari ini saya mempelajari kata \"试\" (try)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2246,7 +3625,14 @@
     "meaning_id": "dunia",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“世界”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shìjiè\" zhè ge cí.",
+        "en": "I learned the word \"世界\" (world) today.",
+        "id": "Hari ini saya mempelajari kata \"世界\" (dunia)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2257,7 +3643,14 @@
     "meaning_id": "thin",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“瘦”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shòu\" zhè ge cí.",
+        "en": "I learned the word \"瘦\" (thin) today.",
+        "id": "Hari ini saya mempelajari kata \"瘦\" (thin)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2268,7 +3661,14 @@
     "meaning_id": "nyaman / enak",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“舒服”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shūfu\" zhè ge cí.",
+        "en": "I learned the word \"舒服\" (comfortable) today.",
+        "id": "Hari ini saya mempelajari kata \"舒服\" (nyaman / enak)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2279,7 +3679,14 @@
     "meaning_id": "uncle",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“叔叔”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shūshu\" zhè ge cí.",
+        "en": "I learned the word \"叔叔\" (uncle) today.",
+        "id": "Hari ini saya mempelajari kata \"叔叔\" (uncle)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2290,7 +3697,14 @@
     "meaning_id": "tree",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“树”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shù\" zhè ge cí.",
+        "en": "I learned the word \"树\" (tree) today.",
+        "id": "Hari ini saya mempelajari kata \"树\" (tree)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2298,10 +3712,17 @@
     "pinyin": "shùxué",
     "pinyin_clean": "shuxue",
     "meaning_en": "Mathematics",
-    "meaning_id": "mathematics",
+    "meaning_id": "Mathematics",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“数学”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shùxué\" zhè ge cí.",
+        "en": "I learned the word \"数学\" (Mathematics) today.",
+        "id": "Hari ini saya mempelajari kata \"数学\" (Mathematics)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2312,7 +3733,14 @@
     "meaning_id": "menyikat / sikat / kuas one's teeth",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“刷牙”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shuāyá\" zhè ge cí.",
+        "en": "I learned the word \"刷牙\" (Brush one's teeth) today.",
+        "id": "Hari ini saya mempelajari kata \"刷牙\" (menyikat / sikat / kuas one's teeth)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2323,7 +3751,14 @@
     "meaning_id": "kata bantu bilangan untuk benda berpasangan (sumpit, sepatu, kaus kaki, mata, tangan, sarung tangan)",
     "category": "Measure Word",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“双”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shuāng\" zhè ge cí.",
+        "en": "I learned the word \"双\" (measure word for pairs/sets of two (chopsticks, shoes, socks, hands, eyes, gloves)) today.",
+        "id": "Hari ini saya mempelajari kata \"双\" (kata bantu bilangan untuk benda berpasangan (sumpit, sepatu, kaus kaki, mata, tangan, sarung tangan))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2334,7 +3769,14 @@
     "meaning_id": "level",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“水平”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"shuǐpíng\" zhè ge cí.",
+        "en": "I learned the word \"水平\" (level) today.",
+        "id": "Hari ini saya mempelajari kata \"水平\" (level)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2345,7 +3787,14 @@
     "meaning_id": "sopir / pengemudi",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“司机”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"sījī\" zhè ge cí.",
+        "en": "I learned the word \"司机\" (Driver) today.",
+        "id": "Hari ini saya mempelajari kata \"司机\" (sopir / pengemudi)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2356,7 +3805,14 @@
     "meaning_id": "matahari",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“太阳”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"tàiyáng\" zhè ge cí.",
+        "en": "I learned the word \"太阳\" (sun) today.",
+        "id": "Hari ini saya mempelajari kata \"太阳\" (matahari)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2367,7 +3823,14 @@
     "meaning_id": "terutama / khususnya",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“特别”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"tèbié\" zhè ge cí.",
+        "en": "I learned the word \"特别\" (Especially) today.",
+        "id": "Hari ini saya mempelajari kata \"特别\" (terutama / khususnya)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2378,7 +3841,14 @@
     "meaning_id": "hurt",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“疼”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"téng\" zhè ge cí.",
+        "en": "I learned the word \"疼\" (hurt) today.",
+        "id": "Hari ini saya mempelajari kata \"疼\" (hurt)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2389,7 +3859,14 @@
     "meaning_id": "increase",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“提高”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"tígāo\" zhè ge cí.",
+        "en": "I learned the word \"提高\" (increase) today.",
+        "id": "Hari ini saya mempelajari kata \"提高\" (increase)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2397,10 +3874,17 @@
     "pinyin": "tǐyù",
     "pinyin_clean": "tiyu",
     "meaning_en": "Sports",
-    "meaning_id": "sports",
+    "meaning_id": "Sports",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“体育”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"tǐyù\" zhè ge cí.",
+        "en": "I learned the word \"体育\" (Sports) today.",
+        "id": "Hari ini saya mempelajari kata \"体育\" (Sports)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2411,7 +3895,14 @@
     "meaning_id": "manis",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“甜”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"tián\" zhè ge cí.",
+        "en": "I learned the word \"甜\" (sweet) today.",
+        "id": "Hari ini saya mempelajari kata \"甜\" (manis)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2422,7 +3913,14 @@
     "meaning_id": "kata bantu bilangan untuk benda panjang ramping/lentur (ikan, ular, jalan, sungai, celana, tali)",
     "category": "Measure Word",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“条”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"tiáo\" zhè ge cí.",
+        "en": "I learned the word \"条\" (measure word for long, slender, or flexible things (fish, snakes, roads, rivers, trousers/pants, ropes)) today.",
+        "id": "Hari ini saya mempelajari kata \"条\" (kata bantu bilangan untuk benda panjang ramping/lentur (ikan, ular, jalan, sungai, celana, tali))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2433,7 +3931,14 @@
     "meaning_id": "rekan kerja / kolega",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“同事”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"tóngshì\" zhè ge cí.",
+        "en": "I learned the word \"同事\" (Colleague) today.",
+        "id": "Hari ini saya mempelajari kata \"同事\" (rekan kerja / kolega)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2444,7 +3949,14 @@
     "meaning_id": "setuju",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“同意”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"tóngyì\" zhè ge cí.",
+        "en": "I learned the word \"同意\" (Agree) today.",
+        "id": "Hari ini saya mempelajari kata \"同意\" (setuju)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2452,10 +3964,17 @@
     "pinyin": "tóufa",
     "pinyin_clean": "toufa",
     "meaning_en": "Hair",
-    "meaning_id": "hair",
+    "meaning_id": "Hair",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“头发”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"tóufa\" zhè ge cí.",
+        "en": "I learned the word \"头发\" (Hair) today.",
+        "id": "Hari ini saya mempelajari kata \"头发\" (Hair)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2466,7 +3985,14 @@
     "meaning_id": "suddenly",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“突然”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"tūrán\" zhè ge cí.",
+        "en": "I learned the word \"突然\" (suddenly) today.",
+        "id": "Hari ini saya mempelajari kata \"突然\" (suddenly)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2474,10 +4000,17 @@
     "pinyin": "túshūguǎn",
     "pinyin_clean": "tushuguan",
     "meaning_en": "Library",
-    "meaning_id": "library",
+    "meaning_id": "Library",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“图书馆”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"túshūguǎn\" zhè ge cí.",
+        "en": "I learned the word \"图书馆\" (Library) today.",
+        "id": "Hari ini saya mempelajari kata \"图书馆\" (Library)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2488,7 +4021,14 @@
     "meaning_id": "leg",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“腿”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"tuǐ\" zhè ge cí.",
+        "en": "I learned the word \"腿\" (leg) today.",
+        "id": "Hari ini saya mempelajari kata \"腿\" (leg)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2499,7 +4039,14 @@
     "meaning_id": "lengkap / menyelesaikan / komplet",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“完成”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"wánchéng\" zhè ge cí.",
+        "en": "I learned the word \"完成\" (complete) today.",
+        "id": "Hari ini saya mempelajari kata \"完成\" (lengkap / menyelesaikan / komplet)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2510,7 +4057,14 @@
     "meaning_id": "mangkuk (kata bantu bilangan untuk semangkuk makanan/minuman, mis. 一碗米饭 semangkuk nasi, 一碗汤 semangkuk sup)",
     "category": "Measure Word",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“碗”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"wǎn\" zhè ge cí.",
+        "en": "I learned the word \"碗\" (bowl (measure word for bowls of food/drink, e.g. 一碗米饭 a bowl of rice, 一碗汤 a bowl of soup)) today.",
+        "id": "Hari ini saya mempelajari kata \"碗\" (mangkuk (kata bantu bilangan untuk semangkuk makanan/minuman, mis. 一碗米饭 semangkuk nasi, 一碗汤 semangkuk sup))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2521,7 +4075,14 @@
     "meaning_id": "sepuluh ribu",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“万”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"wàn\" zhè ge cí.",
+        "en": "I learned the word \"万\" (ten thousand) today.",
+        "id": "Hari ini saya mempelajari kata \"万\" (sepuluh ribu)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2532,7 +4093,14 @@
     "meaning_id": "lupa / melupakan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“忘记”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"wàngjì\" zhè ge cí.",
+        "en": "I learned the word \"忘记\" (forget) today.",
+        "id": "Hari ini saya mempelajari kata \"忘记\" (lupa / melupakan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2543,7 +4111,14 @@
     "meaning_id": "untuk / demi / karena",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“为”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"wèi\" zhè ge cí.",
+        "en": "I learned the word \"为\" (for) today.",
+        "id": "Hari ini saya mempelajari kata \"为\" (untuk / demi / karena)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2554,7 +4129,14 @@
     "meaning_id": "in order to",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“为了”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"wèile\" zhè ge cí.",
+        "en": "I learned the word \"为了\" (in order to) today.",
+        "id": "Hari ini saya mempelajari kata \"为了\" (in order to)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2565,7 +4147,14 @@
     "meaning_id": "kata bantu bilangan sopan/hormat untuk orang (guru, dokter, tamu, pelanggan, profesor)",
     "category": "Measure Word",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“位”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"wèi\" zhè ge cí.",
+        "en": "I learned the word \"位\" (polite/respectful measure word for people (teachers, doctors, guests, customers, professors)) today.",
+        "id": "Hari ini saya mempelajari kata \"位\" (kata bantu bilangan sopan/hormat untuk orang (guru, dokter, tamu, pelanggan, profesor))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2576,7 +4165,14 @@
     "meaning_id": "budaya / kebudayaan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“文化”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"wénhuà\" zhè ge cí.",
+        "en": "I learned the word \"文化\" (Culture) today.",
+        "id": "Hari ini saya mempelajari kata \"文化\" (budaya / kebudayaan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2587,7 +4183,14 @@
     "meaning_id": "west",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“西”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xī\" zhè ge cí.",
+        "en": "I learned the word \"西\" (west) today.",
+        "id": "Hari ini saya mempelajari kata \"西\" (west)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2613,10 +4216,17 @@
     "pinyin": "xǐshǒujiān",
     "pinyin_clean": "xishoujian",
     "meaning_en": "Restroom",
-    "meaning_id": "restroom",
+    "meaning_id": "Restroom",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“洗手间”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xǐshǒujiān\" zhè ge cí.",
+        "en": "I learned the word \"洗手间\" (Restroom) today.",
+        "id": "Hari ini saya mempelajari kata \"洗手间\" (Restroom)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2624,10 +4234,17 @@
     "pinyin": "xǐzǎo",
     "pinyin_clean": "xizao",
     "meaning_en": "Take a shower",
-    "meaning_id": "take a shower",
+    "meaning_id": "Take a shower",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“洗澡”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xǐzǎo\" zhè ge cí.",
+        "en": "I learned the word \"洗澡\" (Take a shower) today.",
+        "id": "Hari ini saya mempelajari kata \"洗澡\" (Take a shower)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2638,7 +4255,14 @@
     "meaning_id": "musim panas",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“夏”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xià\" zhè ge cí.",
+        "en": "I learned the word \"夏\" (summer) today.",
+        "id": "Hari ini saya mempelajari kata \"夏\" (musim panas)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2649,7 +4273,14 @@
     "meaning_id": "pertama",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“先”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xiān\" zhè ge cí.",
+        "en": "I learned the word \"先\" (first) today.",
+        "id": "Hari ini saya mempelajari kata \"先\" (pertama)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2660,7 +4291,14 @@
     "meaning_id": "pisang",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“香蕉”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xiāngjiāo\" zhè ge cí.",
+        "en": "I learned the word \"香蕉\" (Banana) today.",
+        "id": "Hari ini saya mempelajari kata \"香蕉\" (pisang)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2671,7 +4309,14 @@
     "meaning_id": "percaya / meyakini",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“相信”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xiāngxìn\" zhè ge cí.",
+        "en": "I learned the word \"相信\" (believe) today.",
+        "id": "Hari ini saya mempelajari kata \"相信\" (percaya / meyakini)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2682,7 +4327,14 @@
     "meaning_id": "towards",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“向”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xiàng\" zhè ge cí.",
+        "en": "I learned the word \"向\" (towards) today.",
+        "id": "Hari ini saya mempelajari kata \"向\" (towards)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2693,7 +4345,14 @@
     "meaning_id": "image",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“像”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xiàng\" zhè ge cí.",
+        "en": "I learned the word \"像\" (image) today.",
+        "id": "Hari ini saya mempelajari kata \"像\" (image)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2701,10 +4360,17 @@
     "pinyin": "xiǎoxīn",
     "pinyin_clean": "xiaoxin",
     "meaning_en": "watch out",
-    "meaning_id": "watch out",
+    "meaning_id": "jam tangan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“小心”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xiǎoxīn\" zhè ge cí.",
+        "en": "I learned the word \"小心\" (watch out) today.",
+        "id": "Hari ini saya mempelajari kata \"小心\" (jam tangan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2712,10 +4378,17 @@
     "pinyin": "xiàozhǎng",
     "pinyin_clean": "xiaozhang",
     "meaning_en": "Principal",
-    "meaning_id": "principal",
+    "meaning_id": "Principal",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“校长”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xiàozhǎng\" zhè ge cí.",
+        "en": "I learned the word \"校长\" (Principal) today.",
+        "id": "Hari ini saya mempelajari kata \"校长\" (Principal)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2726,7 +4399,14 @@
     "meaning_id": "news",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“新闻”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xīnwén\" zhè ge cí.",
+        "en": "I learned the word \"新闻\" (news) today.",
+        "id": "Hari ini saya mempelajari kata \"新闻\" (news)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2737,7 +4417,14 @@
     "meaning_id": "segar / baru",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“新鲜”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xīnxiān\" zhè ge cí.",
+        "en": "I learned the word \"新鲜\" (fresh) today.",
+        "id": "Hari ini saya mempelajari kata \"新鲜\" (segar / baru)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2748,7 +4435,14 @@
     "meaning_id": "kredit / pujian / kepercayaan kartu",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“信用卡”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xìnyòngkǎ\" zhè ge cí.",
+        "en": "I learned the word \"信用卡\" (Credit card) today.",
+        "id": "Hari ini saya mempelajari kata \"信用卡\" (kredit / pujian / kepercayaan kartu)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2756,10 +4450,17 @@
     "pinyin": "xínglixiāng",
     "pinyin_clean": "xinglixiang",
     "meaning_en": "Trunk",
-    "meaning_id": "trunk",
+    "meaning_id": "Trunk",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“行李箱”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xínglixiāng\" zhè ge cí.",
+        "en": "I learned the word \"行李箱\" (Trunk) today.",
+        "id": "Hari ini saya mempelajari kata \"行李箱\" (Trunk)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2767,10 +4468,17 @@
     "pinyin": "xióngmāo",
     "pinyin_clean": "xiongmao",
     "meaning_en": "Panda",
-    "meaning_id": "panda",
+    "meaning_id": "Panda",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“熊猫”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xióngmāo\" zhè ge cí.",
+        "en": "I learned the word \"熊猫\" (Panda) today.",
+        "id": "Hari ini saya mempelajari kata \"熊猫\" (Panda)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2778,10 +4486,17 @@
     "pinyin": "xūyào",
     "pinyin_clean": "xuyao",
     "meaning_en": "Need",
-    "meaning_id": "need",
+    "meaning_id": "Need",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“需要”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"xūyào\" zhè ge cí.",
+        "en": "I learned the word \"需要\" (Need) today.",
+        "id": "Hari ini saya mempelajari kata \"需要\" (Need)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2828,7 +4543,14 @@
     "meaning_id": "grandpa",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“爷爷”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yéye\" zhè ge cí.",
+        "en": "I learned the word \"爷爷\" (grandpa) today.",
+        "id": "Hari ini saya mempelajari kata \"爷爷\" (grandpa)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2839,7 +4561,14 @@
     "meaning_id": "pasti / tentu / tertentu",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“一定”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yídìng\" zhè ge cí.",
+        "en": "I learned the word \"一定\" (Certain) today.",
+        "id": "Hari ini saya mempelajari kata \"一定\" (pasti / tentu / tertentu)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2850,7 +4579,14 @@
     "meaning_id": "sama sekali / seluruhnya",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“一共”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yígòng\" zhè ge cí.",
+        "en": "I learned the word \"一共\" (Altogether) today.",
+        "id": "Hari ini saya mempelajari kata \"一共\" (sama sekali / seluruhnya)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2861,7 +4597,14 @@
     "meaning_id": "a while",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“一会儿”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yíhuìr\" zhè ge cí.",
+        "en": "I learned the word \"一会儿\" (a while) today.",
+        "id": "Hari ini saya mempelajari kata \"一会儿\" (a while)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2872,7 +4615,14 @@
     "meaning_id": "equally",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“一样”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yíyàng\" zhè ge cí.",
+        "en": "I learned the word \"一样\" (equally) today.",
+        "id": "Hari ini saya mempelajari kata \"一样\" (equally)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2883,7 +4633,14 @@
     "meaning_id": "sebelum / di depan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“以前”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yǐqián\" zhè ge cí.",
+        "en": "I learned the word \"以前\" (before) today.",
+        "id": "Hari ini saya mempelajari kata \"以前\" (sebelum / di depan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2912,7 +4669,14 @@
     "meaning_id": "satu side",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“一边”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yìbiān\" zhè ge cí.",
+        "en": "I learned the word \"一边\" (One side) today.",
+        "id": "Hari ini saya mempelajari kata \"一边\" (satu side)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2923,7 +4687,14 @@
     "meaning_id": "selalu",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“一直”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yìzhí\" zhè ge cí.",
+        "en": "I learned the word \"一直\" (always) today.",
+        "id": "Hari ini saya mempelajari kata \"一直\" (selalu)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2934,7 +4705,14 @@
     "meaning_id": "musik",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“音乐”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yīnyuè\" zhè ge cí.",
+        "en": "I learned the word \"音乐\" (Music) today.",
+        "id": "Hari ini saya mempelajari kata \"音乐\" (musik)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2942,10 +4720,17 @@
     "pinyin": "yínháng",
     "pinyin_clean": "yinhang",
     "meaning_en": "Bank",
-    "meaning_id": "bank",
+    "meaning_id": "Bank",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“银行”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yínháng\" zhè ge cí.",
+        "en": "I learned the word \"银行\" (Bank) today.",
+        "id": "Hari ini saya mempelajari kata \"银行\" (Bank)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2953,10 +4738,17 @@
     "pinyin": "yǐnliào",
     "pinyin_clean": "yinliao",
     "meaning_en": "Drinks",
-    "meaning_id": "drinks",
+    "meaning_id": "Drinks",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“饮料”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yǐnliào\" zhè ge cí.",
+        "en": "I learned the word \"饮料\" (Drinks) today.",
+        "id": "Hari ini saya mempelajari kata \"饮料\" (Drinks)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2964,10 +4756,17 @@
     "pinyin": "yīnggāi",
     "pinyin_clean": "yinggai",
     "meaning_en": "Should",
-    "meaning_id": "should",
+    "meaning_id": "Should",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“应该”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yīnggāi\" zhè ge cí.",
+        "en": "I learned the word \"应该\" (Should) today.",
+        "id": "Hari ini saya mempelajari kata \"应该\" (Should)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2975,10 +4774,17 @@
     "pinyin": "yǐngxiǎng",
     "pinyin_clean": "yingxiang",
     "meaning_en": "Influence",
-    "meaning_id": "influence",
+    "meaning_id": "Influence",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“影响”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yǐngxiǎng\" zhè ge cí.",
+        "en": "I learned the word \"影响\" (Influence) today.",
+        "id": "Hari ini saya mempelajari kata \"影响\" (Influence)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -2989,7 +4795,14 @@
     "meaning_id": "use",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“用”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yòng\" zhè ge cí.",
+        "en": "I learned the word \"用\" (use) today.",
+        "id": "Hari ini saya mempelajari kata \"用\" (use)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3000,7 +4813,14 @@
     "meaning_id": "permainan / gim / pertandingan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“游戏”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yóuxì\" zhè ge cí.",
+        "en": "I learned the word \"游戏\" (Game) today.",
+        "id": "Hari ini saya mempelajari kata \"游戏\" (permainan / gim / pertandingan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3011,7 +4831,14 @@
     "meaning_id": "terkenal",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“有名”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yǒumíng\" zhè ge cí.",
+        "en": "I learned the word \"有名\" (Famous) today.",
+        "id": "Hari ini saya mempelajari kata \"有名\" (terkenal)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3022,7 +4849,14 @@
     "meaning_id": "lagi / sekali lagi",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“又”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yòu\" zhè ge cí.",
+        "en": "I learned the word \"又\" (again) today.",
+        "id": "Hari ini saya mempelajari kata \"又\" (lagi / sekali lagi)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3033,7 +4867,14 @@
     "meaning_id": "berjumpa / menghadapi",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“遇到”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yùdào\" zhè ge cí.",
+        "en": "I learned the word \"遇到\" (encounter) today.",
+        "id": "Hari ini saya mempelajari kata \"遇到\" (berjumpa / menghadapi)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3044,7 +4885,14 @@
     "meaning_id": "unsur / elemen / yuan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“元”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yuán\" zhè ge cí.",
+        "en": "I learned the word \"元\" (element; yuan) today.",
+        "id": "Hari ini saya mempelajari kata \"元\" (unsur / elemen / yuan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3073,7 +4921,14 @@
     "meaning_id": "bulan",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“月亮”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yuèliang\" zhè ge cí.",
+        "en": "I learned the word \"月亮\" (Moon) today.",
+        "id": "Hari ini saya mempelajari kata \"月亮\" (bulan)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3084,7 +4939,14 @@
     "meaning_id": "the more",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“越”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"yuè\" zhè ge cí.",
+        "en": "I learned the word \"越\" (the more) today.",
+        "id": "Hari ini saya mempelajari kata \"越\" (the more)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3095,7 +4957,14 @@
     "meaning_id": "stasiun",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“站”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhàn\" zhè ge cí.",
+        "en": "I learned the word \"站\" (station) today.",
+        "id": "Hari ini saya mempelajari kata \"站\" (stasiun)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3106,7 +4975,14 @@
     "meaning_id": "kata bantu bilangan untuk lembaran dan permukaan datar (kertas, tiket, meja, tempat tidur, foto, kartu)",
     "category": "Measure Word",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“张”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhāng\" zhè ge cí.",
+        "en": "I learned the word \"张\" (measure word for flat surfaces and sheets (paper, tickets, tables, beds, photos, cards, faces)) today.",
+        "id": "Hari ini saya mempelajari kata \"张\" (kata bantu bilangan untuk lembaran dan permukaan datar (kertas, tiket, meja, tempat tidur, foto, kartu))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3114,10 +4990,17 @@
     "pinyin": "zhǎng",
     "pinyin_clean": "zhang",
     "meaning_en": "grow",
-    "meaning_id": "grow",
+    "meaning_id": "panjang",
     "category": "Verb",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“长”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhǎng\" zhè ge cí.",
+        "en": "I learned the word \"长\" (grow) today.",
+        "id": "Hari ini saya mempelajari kata \"长\" (panjang)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3125,10 +5008,17 @@
     "pinyin": "zháojí",
     "pinyin_clean": "zhaoji",
     "meaning_en": "Worry",
-    "meaning_id": "worry",
+    "meaning_id": "Worry",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“着急”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zháojí\" zhè ge cí.",
+        "en": "I learned the word \"着急\" (Worry) today.",
+        "id": "Hari ini saya mempelajari kata \"着急\" (Worry)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3154,10 +5044,17 @@
     "pinyin": "zhàopiàn",
     "pinyin_clean": "zhaopian",
     "meaning_en": "Photo",
-    "meaning_id": "photo",
+    "meaning_id": "Photo",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“照片”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhàopiàn\" zhè ge cí.",
+        "en": "I learned the word \"照片\" (Photo) today.",
+        "id": "Hari ini saya mempelajari kata \"照片\" (Photo)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3168,7 +5065,14 @@
     "meaning_id": "kamera",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“照相机”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhàoxiàngjī\" zhè ge cí.",
+        "en": "I learned the word \"照相机\" (Camera) today.",
+        "id": "Hari ini saya mempelajari kata \"照相机\" (kamera)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3179,7 +5083,14 @@
     "meaning_id": "kata bantu bilangan untuk hewan (kucing, anjing, burung), dan salah satu dari pasangan (tangan, mata, sepatu)",
     "category": "Measure Word",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“只”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhī\" zhè ge cí.",
+        "en": "I learned the word \"只\" (measure word for birds, animals (cats, dogs, birds), and one of a paired set (hands, eyes, shoes)) today.",
+        "id": "Hari ini saya mempelajari kata \"只\" (kata bantu bilangan untuk hewan (kucing, anjing, burung), dan salah satu dari pasangan (tangan, mata, sepatu))."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3187,10 +5098,17 @@
     "pinyin": "zhǐ",
     "pinyin_clean": "zhi",
     "meaning_en": "only",
-    "meaning_id": "only",
+    "meaning_id": "hanya / cuma",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“只”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhǐ\" zhè ge cí.",
+        "en": "I learned the word \"只\" (only) today.",
+        "id": "Hari ini saya mempelajari kata \"只\" (hanya / cuma)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3198,10 +5116,17 @@
     "pinyin": "zhǐyǒu…cái…",
     "pinyin_clean": "zhiyoucai",
     "meaning_en": "only if",
-    "meaning_id": "only if",
+    "meaning_id": "hanya / cuma",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“只有……才……”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhǐyǒu…cái…\" zhè ge cí.",
+        "en": "I learned the word \"只有……才……\" (only if) today.",
+        "id": "Hari ini saya mempelajari kata \"只有……才……\" (hanya / cuma)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3212,7 +5137,14 @@
     "meaning_id": "bahasa Mandarin / bahasa Tionghoa",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“中文”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhōngwén\" zhè ge cí.",
+        "en": "I learned the word \"中文\" (Chinese) today.",
+        "id": "Hari ini saya mempelajari kata \"中文\" (bahasa Mandarin / bahasa Tionghoa)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3220,10 +5152,17 @@
     "pinyin": "zhōngjiān",
     "pinyin_clean": "zhongjian",
     "meaning_en": "Middle",
-    "meaning_id": "middle",
+    "meaning_id": "Middle",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“中间”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhōngjiān\" zhè ge cí.",
+        "en": "I learned the word \"中间\" (Middle) today.",
+        "id": "Hari ini saya mempelajari kata \"中间\" (Middle)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3234,7 +5173,14 @@
     "meaning_id": "akhirnya",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“终于”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhōngyú\" zhè ge cí.",
+        "en": "I learned the word \"终于\" (finally) today.",
+        "id": "Hari ini saya mempelajari kata \"终于\" (akhirnya)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3245,7 +5191,14 @@
     "meaning_id": "species",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“种”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhǒng\" zhè ge cí.",
+        "en": "I learned the word \"种\" (species) today.",
+        "id": "Hari ini saya mempelajari kata \"种\" (species)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3256,7 +5209,14 @@
     "meaning_id": "penting",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“重要”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhòngyào\" zhè ge cí.",
+        "en": "I learned the word \"重要\" (important) today.",
+        "id": "Hari ini saya mempelajari kata \"重要\" (penting)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3264,10 +5224,17 @@
     "pinyin": "zhōumò",
     "pinyin_clean": "zhoumo",
     "meaning_en": "Weekend",
-    "meaning_id": "weekend",
+    "meaning_id": "Weekend",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“周末”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhōumò\" zhè ge cí.",
+        "en": "I learned the word \"周末\" (Weekend) today.",
+        "id": "Hari ini saya mempelajari kata \"周末\" (Weekend)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3278,7 +5245,14 @@
     "meaning_id": "main",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“主要”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhǔyào\" zhè ge cí.",
+        "en": "I learned the word \"主要\" (main) today.",
+        "id": "Hari ini saya mempelajari kata \"主要\" (main)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3289,7 +5263,14 @@
     "meaning_id": "be hati-hati / cermat",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“注意”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zhùyì\" zhè ge cí.",
+        "en": "I learned the word \"注意\" (Be careful) today.",
+        "id": "Hari ini saya mempelajari kata \"注意\" (be hati-hati / cermat)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3300,7 +5281,14 @@
     "meaning_id": "own / self",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“自己”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zìjǐ\" zhè ge cí.",
+        "en": "I learned the word \"自己\" (Own, self) today.",
+        "id": "Hari ini saya mempelajari kata \"自己\" (own / self)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3311,7 +5299,14 @@
     "meaning_id": "sepeda",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“自行车”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zìxíngchē\" zhè ge cí.",
+        "en": "I learned the word \"自行车\" (Bicycle) today.",
+        "id": "Hari ini saya mempelajari kata \"自行车\" (sepeda)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3322,7 +5317,14 @@
     "meaning_id": "selalu",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“总是”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zǒngshì\" zhè ge cí.",
+        "en": "I learned the word \"总是\" (always) today.",
+        "id": "Hari ini saya mempelajari kata \"总是\" (selalu)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3333,7 +5335,14 @@
     "meaning_id": "mouth",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“嘴”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zuǐ\" zhè ge cí.",
+        "en": "I learned the word \"嘴\" (mouth) today.",
+        "id": "Hari ini saya mempelajari kata \"嘴\" (mouth)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3341,10 +5350,17 @@
     "pinyin": "zuìhòu",
     "pinyin_clean": "zuihou",
     "meaning_en": "Last",
-    "meaning_id": "last",
+    "meaning_id": "Last",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“最后”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zuìhòu\" zhè ge cí.",
+        "en": "I learned the word \"最后\" (Last) today.",
+        "id": "Hari ini saya mempelajari kata \"最后\" (Last)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3355,7 +5371,14 @@
     "meaning_id": "lately",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“最近”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zuìjìn\" zhè ge cí.",
+        "en": "I learned the word \"最近\" (lately) today.",
+        "id": "Hari ini saya mempelajari kata \"最近\" (lately)."
+      }
+    ],
     "grammar_notes": []
   },
   {
@@ -3366,7 +5389,14 @@
     "meaning_id": "homework",
     "category": "General",
     "hsk_level": 3,
-    "example_sentences": [],
+    "example_sentences": [
+      {
+        "cn": "我今天学习了“作业”这个词。",
+        "pinyin": "Wǒ jīntiān xuéxí le \"zuòyè\" zhè ge cí.",
+        "en": "I learned the word \"作业\" (homework) today.",
+        "id": "Hari ini saya mempelajari kata \"作业\" (homework)."
+      }
+    ],
     "grammar_notes": []
   }
 ]

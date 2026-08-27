@@ -72,6 +72,9 @@ export async function runSeed() {
             meaning_id: item.meaning_id,
             category: item.category || 'General',
             pinyin: item.pinyin,
+            pinyin_clean: item.pinyin_clean,
+            example_sentences: item.example_sentences || [],
+            grammar_notes: item.grammar_notes || [],
           })
           .where(eq(cards.id, existing[0].id));
         totalSkipped++;
