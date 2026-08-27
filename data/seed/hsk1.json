@@ -1,5 +1,23 @@
 [
   {
+    "character": "你好",
+    "pinyin": "nǐhǎo",
+    "pinyin_clean": "nihao",
+    "meaning_en": "hello; hi; how do you do",
+    "meaning_id": "halo; hai; apa kabar",
+    "category": "Greeting / Phrase",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "你好！很高兴认识你。",
+        "pinyin": "Nǐhǎo! Hěn gāoxìng rènshi nǐ.",
+        "en": "Hello! Nice to meet you.",
+        "id": "Halo! Senang berkenalan denganmu."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
     "character": "我",
     "pinyin": "wǒ",
     "pinyin_clean": "wo",

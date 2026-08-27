@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { useApp } from '../context/AppContext';
 import { AudioButton } from './AudioButton';
 import { api } from '../lib/api';
-import { getPinyinTone, getToneColorClass, splitPinyinSyllables } from '../lib/utils';
+import { getPinyinTone, getToneColorClass, splitPinyinSyllables, segmentChineseText } from '../lib/utils';
 import { HSKLevel } from '@mao/shared';
 import { Copy } from 'lucide-react';
 
@@ -55,40 +55,55 @@ export const HanziTooltip: React.FC<HanziTooltipProps> = ({
     return hanziDictionaryCache.get(text) || null;
   });
 
-  const [position, setPosition] = useState<{
-    vertical: 'top' | 'bottom';
-    horizontal: 'center' | 'left' | 'right';
+  const [coords, setCoords] = useState<{
+    top: number;
+    left: number;
+    width: number;
+    arrowLeft: number;
+    isBelow: boolean;
   }>({
-    vertical: 'top',
-    horizontal: 'center',
+    top: 0,
+    left: 0,
+    width: 256,
+    arrowLeft: 128,
+    isBelow: false,
   });
 
   const triggerRef = useRef<HTMLSpanElement>(null);
   const tooltipRef = useRef<HTMLDivElement>(null);
   const hoverTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  // Calculate viewport boundaries and adjust orientation dynamically
+  // Calculate viewport boundaries and adjust fixed orientation dynamically
   const updatePosition = useCallback(() => {
     if (!triggerRef.current) return;
     const rect = triggerRef.current.getBoundingClientRect();
-    const tooltipWidth = 240;
-    const tooltipHeight = 140;
+    const padding = 10;
+    const tooltipWidth = Math.min(270, window.innerWidth - padding * 2);
+    const tooltipHeight = 150;
 
-    // Vertical boundary detection: If not enough room above, flip to bottom
-    const vertical: 'top' | 'bottom' = rect.top < tooltipHeight + 30 ? 'bottom' : 'top';
+    // Check if there is enough room above trigger
+    const spaceAbove = rect.top;
+    const isBelow = spaceAbove < tooltipHeight + 20;
 
-    // Horizontal boundary detection
-    let horizontal: 'center' | 'left' | 'right' = 'center';
-    const distFromLeft = rect.left + rect.width / 2;
-    const distFromRight = window.innerWidth - (rect.left + rect.width / 2);
-
-    if (distFromLeft < tooltipWidth / 2 + 16) {
-      horizontal = 'left';
-    } else if (distFromRight < tooltipWidth / 2 + 16) {
-      horizontal = 'right';
+    let top = isBelow ? rect.bottom + 8 : rect.top - tooltipHeight - 8;
+    // Strict vertical clamping
+    if (top < padding) top = padding;
+    if (top + tooltipHeight > window.innerHeight - padding) {
+      top = window.innerHeight - padding - tooltipHeight;
     }
 
-    setPosition({ vertical, horizontal });
+    // Horizontal positioning: centered on trigger, clamped strictly within viewport bounds
+    const triggerCenterX = rect.left + rect.width / 2;
+    let left = triggerCenterX - tooltipWidth / 2;
+    if (left < padding) left = padding;
+    if (left + tooltipWidth > window.innerWidth - padding) {
+      left = window.innerWidth - padding - tooltipWidth;
+    }
+
+    // Calculate relative arrow indicator position pointing directly at target center
+    const arrowLeft = Math.max(16, Math.min(tooltipWidth - 16, triggerCenterX - left));
+
+    setCoords({ top, left, width: tooltipWidth, arrowLeft, isBelow });
   }, []);
 
   const fetchData = useCallback(async () => {
@@ -181,34 +196,6 @@ export const HanziTooltip: React.FC<HanziTooltipProps> = ({
   const secondaryMeaning =
     data ? (targetLang === 'id' ? data.meaning_en : data.meaning_id) : '';
 
-  // Dynamic bubble styles
-  let bubbleClasses =
-    'absolute z-[100] w-56 sm:w-64 p-3 rounded-2xl bg-temple-paper-50 dark:bg-temple-night-900 border-2 border-temple-gold-500/50 dark:border-temple-gold-500/40 shadow-2xl text-left font-sans text-xs space-y-1.5 animate-fadeIn pointer-events-auto select-text ';
-
-  if (position.vertical === 'top') {
-    bubbleClasses += 'bottom-full mb-2.5 ';
-  } else {
-    bubbleClasses += 'top-full mt-2.5 ';
-  }
-
-  let arrowClasses = 'absolute border-6 border-transparent ';
-  if (position.vertical === 'top') {
-    arrowClasses += 'top-full border-t-temple-gold-500/60 ';
-  } else {
-    arrowClasses += 'bottom-full border-b-temple-gold-500/60 ';
-  }
-
-  if (position.horizontal === 'left') {
-    bubbleClasses += 'left-0 ';
-    arrowClasses += 'left-4 ';
-  } else if (position.horizontal === 'right') {
-    bubbleClasses += 'right-0 ';
-    arrowClasses += 'right-4 ';
-  } else {
-    bubbleClasses += 'left-1/2 -translate-x-1/2 ';
-    arrowClasses += 'left-1/2 -translate-x-1/2 ';
-  }
-
   return (
     <span
       ref={triggerRef}
@@ -229,7 +216,14 @@ export const HanziTooltip: React.FC<HanziTooltipProps> = ({
           onMouseEnter={handleMouseEnter}
           onMouseLeave={handleMouseLeave}
           onClick={(e) => e.stopPropagation()}
-          className={bubbleClasses}
+          style={{
+            position: 'fixed',
+            top: `${coords.top}px`,
+            left: `${coords.left}px`,
+            width: `${coords.width}px`,
+            zIndex: 9999,
+          }}
+          className="p-3 rounded-2xl bg-temple-paper-50 dark:bg-temple-night-900 border-2 border-temple-gold-500/60 dark:border-temple-gold-500/50 shadow-2xl text-left font-sans text-xs space-y-1.5 animate-fadeIn pointer-events-auto select-text"
         >
           <div className="flex items-center justify-between gap-2 pb-1.5 border-b border-temple-paper-200 dark:border-temple-night-800">
             <div className="flex items-baseline gap-2">
@@ -291,7 +285,15 @@ export const HanziTooltip: React.FC<HanziTooltipProps> = ({
             </div>
           ) : null}
 
-          <div className={arrowClasses} />
+          {/* Dynamic arrow pointer */}
+          <div
+            style={{ left: `${coords.arrowLeft}px` }}
+            className={`absolute -translate-x-1/2 border-6 border-transparent ${
+              coords.isBelow
+                ? 'bottom-full border-b-temple-gold-500/60'
+                : 'top-full border-t-temple-gold-500/60'
+            }`}
+          />
         </div>
       )}
     </span>
@@ -305,25 +307,23 @@ export const HanziText: React.FC<{
 }> = ({ text, className = '', disableTooltip = false }) => {
   if (!text) return null;
 
-  // Split into individual Chinese characters so each character can be hovered
-  const tokens = text.split(/([\u4e00-\u9fa5])/g);
+  const segments = segmentChineseText(text);
 
   return (
     <span className={`leading-relaxed ${className}`}>
-      {tokens.map((token, idx) => {
-        const isChinese = /^[\u4e00-\u9fa5]$/.test(token);
-        if (isChinese) {
+      {segments.map((seg, idx) => {
+        if (seg.isChinese) {
           return (
             <HanziTooltip
               key={idx}
-              text={token}
+              text={seg.text}
               disableTooltip={disableTooltip}
             >
-              {token}
+              {seg.text}
             </HanziTooltip>
           );
         }
-        return <span key={idx}>{token}</span>;
+        return <span key={idx}>{seg.text}</span>;
       })}
     </span>
   );

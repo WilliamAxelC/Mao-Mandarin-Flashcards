@@ -116,6 +116,7 @@ export const Settings: React.FC = () => {
     setBaseUrl(settings.llmConfig.baseUrl);
     setApiKey(settings.llmConfig.apiKey || '');
     setModel(settings.llmConfig.model);
+    setHanziSize(settings.hanziSize || 'large');
   }, [settings]);
 
   useEffect(() => {

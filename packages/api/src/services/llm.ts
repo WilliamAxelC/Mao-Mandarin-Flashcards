@@ -104,6 +104,7 @@ export async function* streamChatCompletions(
   const endpoint = `${baseUrl.replace(/\/+$/, '')}/chat/completions`;
   const headers: Record<string, string> = {
     'Content-Type': 'application/json',
+    'Accept': 'text/event-stream, application/json',
   };
 
   if (apiKey) {
@@ -334,6 +335,7 @@ export async function testLLMConnectionService(
     const endpoint = `${baseUrl.replace(/\/+$/, '')}/chat/completions`;
     const headers: Record<string, string> = {
       'Content-Type': 'application/json',
+      'Accept': 'application/json',
     };
 
     if (apiKey) {
@@ -367,14 +369,19 @@ export async function testLLMConnectionService(
     } else {
       let errorDetail = res.statusText || 'Error';
       try {
-        const errJson: any = await res.json();
-        errorDetail = errJson?.error?.message || errJson?.message || JSON.stringify(errJson);
-      } catch {
+        const rawText = await res.text();
         try {
-          errorDetail = await res.text();
+          const errJson = JSON.parse(rawText);
+          errorDetail = errJson?.error?.message || errJson?.message || JSON.stringify(errJson);
         } catch {
-          // ignore
+          if (rawText.trim().startsWith('<')) {
+            errorDetail = `${res.statusText || 'Endpoint Error'} (HTTP ${res.status})`;
+          } else {
+            errorDetail = rawText.slice(0, 150);
+          }
         }
+      } catch {
+        // ignore
       }
 
       if (res.status === 401) {
@@ -496,6 +503,7 @@ export async function fetchAvailableLLMModelsService(
     const endpoint = cleanUrl.endsWith('/models') ? cleanUrl : `${cleanUrl}/models`;
     const headers: Record<string, string> = {
       'Content-Type': 'application/json',
+      'Accept': 'application/json',
     };
     if (apiKey) {
       headers['Authorization'] = `Bearer ${apiKey}`;
@@ -512,7 +520,12 @@ export async function fetchAvailableLLMModelsService(
     clearTimeout(timeout);
 
     if (res.ok) {
-      const data: any = await res.json();
+      let data: any = {};
+      try {
+        data = await res.json();
+      } catch {
+        // Fallback
+      }
       let extracted: string[] = [];
 
       if (Array.isArray(data.data)) {

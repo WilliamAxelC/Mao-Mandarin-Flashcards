@@ -242,6 +242,35 @@ export const cardsRoutes = new Elysia({ prefix: '/api/cards' })
         };
       }
 
+      // 3. Multi-character compound fallback: compose definition from sub-characters
+      if (text.length > 1) {
+        const subChars = Array.from(text);
+        const matchedSubs = subChars
+          .map((ch) => seedList.find((c) => c.character === ch))
+          .filter(Boolean) as Card[];
+
+        if (matchedSubs.length === subChars.length) {
+          const combinedPinyin = matchedSubs.map((c) => c.pinyin).join(' ');
+          const combinedPinyinClean = matchedSubs.map((c) => c.pinyin_clean).join('');
+          const combinedEn = matchedSubs.map((c) => `${c.character} (${c.meaning_en})`).join(' · ');
+          const combinedId = matchedSubs.map((c) => `${c.character} (${c.meaning_id})`).join(' · ');
+          const maxLevel = Math.max(...matchedSubs.map((c) => c.hsk_level)) as any;
+
+          return {
+            card: {
+              id: 999999,
+              hsk_level: maxLevel,
+              character: text,
+              pinyin: combinedPinyin,
+              pinyin_clean: combinedPinyinClean,
+              meaning_en: combinedEn,
+              meaning_id: combinedId,
+              category: 'Compound Phrase',
+            },
+          };
+        }
+      }
+
       return { card: null };
     },
     {

@@ -76,3 +76,40 @@ export function formatInterval(days: number): string {
   const years = (days / 365).toFixed(1);
   return `${years}y`;
 }
+
+/**
+ * Segments text into meaningful Chinese compound words and non-Chinese tokens.
+ * Uses native browser Intl.Segmenter('zh-CN', { granularity: 'word' }) where available.
+ */
+export function segmentChineseText(text: string): { text: string; isChinese: boolean }[] {
+  if (!text) return [];
+
+  // Use native browser internationalization word segmenter for accurate Chinese multi-character words
+  if (typeof Intl !== 'undefined' && (Intl as any).Segmenter) {
+    try {
+      const segmenter = new (Intl as any).Segmenter('zh-CN', { granularity: 'word' });
+      const segments = Array.from(segmenter.segment(text)) as { segment: string; isWordLike?: boolean }[];
+      const result: { text: string; isChinese: boolean }[] = [];
+
+      for (const s of segments) {
+        const seg = s.segment;
+        if (/[\u4e00-\u9fa5]/.test(seg)) {
+          result.push({ text: seg, isChinese: true });
+        } else {
+          result.push({ text: seg, isChinese: false });
+        }
+      }
+      if (result.length > 0) return result;
+    } catch {
+      // Fallback
+    }
+  }
+
+  // Fallback regex segmentation for multi-character Chinese sequences vs non-Chinese tokens
+  const tokens = text.split(/([\u4e00-\u9fa5]+)/g);
+  return tokens.filter(Boolean).map((t) => ({
+    text: t,
+    isChinese: /[\u4e00-\u9fa5]/.test(t),
+  }));
+}
+

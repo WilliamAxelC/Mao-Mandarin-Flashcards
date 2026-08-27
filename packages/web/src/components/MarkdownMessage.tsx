@@ -1,5 +1,6 @@
 import React from 'react';
 import { HanziTooltip } from './HanziTooltip';
+import { segmentChineseText } from '../lib/utils';
 
 interface MarkdownMessageProps {
   content: string;
@@ -59,36 +60,34 @@ function renderInlineContent(text: string, keyPrefix: string = ''): React.ReactN
       );
     }
 
-    // Plain text: parse Chinese characters for hover tooltips
+    // Plain text: parse Chinese characters and words for hover tooltips
     return <React.Fragment key={key}>{renderChineseWithTooltips(part, key)}</React.Fragment>;
   });
 }
 
 /**
- * Tokenizes text and wraps each individual Chinese character with HanziTooltip.
+ * Tokenizes text into compound words and wraps Chinese words with HanziTooltip.
  */
 function renderChineseWithTooltips(text: string, keyPrefix: string): React.ReactNode[] {
-  // Split into individual characters/graphemes
-  const chars = Array.from(text);
+  const segments = segmentChineseText(text);
 
-  return chars.map((char, idx) => {
+  return segments.map((seg, idx) => {
     const key = `${keyPrefix}-cn-${idx}`;
-    if (!char) return null;
+    if (!seg.text) return null;
 
-    const isChinese = /[\u4e00-\u9fa5]/.test(char);
-    if (isChinese) {
+    if (seg.isChinese) {
       return (
         <HanziTooltip
           key={key}
-          text={char}
-          className="text-temple-paper-950 dark:text-temple-night-50 font-bold transition-colors cursor-pointer hover:text-temple-red-600 dark:hover:text-temple-red-400"
+          text={seg.text}
+          className="text-temple-paper-950 dark:text-temple-night-50 font-bold transition-colors cursor-pointer hover:text-temple-red-600 dark:hover:text-temple-red-400 select-text"
         >
-          {char}
+          {seg.text}
         </HanziTooltip>
       );
     }
 
-    return <span key={key}>{char}</span>;
+    return <span key={key}>{seg.text}</span>;
   });
 }
 

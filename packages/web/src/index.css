@@ -12,14 +12,17 @@
     --hanzi-scale: 1.18; /* Default larger & easier to read */
   }
 
-  [data-hanzi-size="standard"] {
+  html[data-hanzi-size="standard"] {
     --hanzi-scale: 1.0;
+    font-size: 15px;
   }
-  [data-hanzi-size="large"] {
+  html[data-hanzi-size="large"] {
     --hanzi-scale: 1.18;
+    font-size: 16px;
   }
-  [data-hanzi-size="huge"] {
+  html[data-hanzi-size="huge"] {
     --hanzi-scale: 1.40;
+    font-size: 18px;
   }
 
   .font-chinese {

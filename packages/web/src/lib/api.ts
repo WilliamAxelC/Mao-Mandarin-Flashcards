@@ -553,7 +553,23 @@ export const api = {
         body: JSON.stringify(config),
       });
       const latencyMs = Math.round(performance.now() - start);
-      const data = await res.json();
+
+      let data: any = {};
+      try {
+        const text = await res.text();
+        try {
+          data = JSON.parse(text);
+        } catch {
+          data = {
+            success: false,
+            latencyMs,
+            message: text.trim().startsWith('<') ? `Server returned HTTP ${res.status}` : text.slice(0, 180) || `HTTP ${res.status}`,
+          };
+        }
+      } catch {
+        data = { success: false, latencyMs, message: `HTTP ${res.status}` };
+      }
+
       if (!res.ok || data.success === false) {
         return {
           success: false,
@@ -582,8 +598,15 @@ export const api = {
         method: 'POST',
         body: JSON.stringify(config),
       });
-      if (!res.ok) throw new Error('Failed to fetch models');
-      return await res.json();
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      let data: any = {};
+      try {
+        const text = await res.text();
+        data = JSON.parse(text);
+      } catch {
+        data = { success: false, models: [] };
+      }
+      return data;
     } catch (err: any) {
       return {
         success: false,
