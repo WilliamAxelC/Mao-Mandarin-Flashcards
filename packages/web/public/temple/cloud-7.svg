@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="c7Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="currentColor" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="currentColor" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="currentColor" stop-opacity="0.02" />
+    </linearGradient>
+  </defs>
+  <!-- Vortex Outer Body -->
+  <path d="M160 170 C110 170 70 135 70 90 C70 45 115 15 170 20 C225 10 275 35 295 80 C330 45 390 40 430 75 C470 60 515 85 520 130 C525 175 480 210 430 205 C370 235 290 230 240 190 C200 215 140 205 110 175"
+        fill="url(#c7Grad)" />
+  <!-- Main Spiral Stroke -->
+  <path d="M70 90 C70 45 115 15 170 20 C225 10 275 35 295 80 C330 45 390 40 430 75 C470 60 515 85 520 130 C525 175 480 210 430 205 C370 235 290 230 240 190" />
+  <!-- Left Inward Spiral -->
+  <path d="M170 20 C140 30 115 55 120 90 C125 125 160 140 190 125 C220 110 220 75 195 60 C175 48 150 60 148 78 C146 92 160 102 175 98" />
+  <!-- Right Inward Spiral -->
+  <path d="M430 75 C410 85 385 110 390 140 C395 170 425 185 455 170 C480 155 480 125 460 110 C445 100 425 110 422 125" />
+  <!-- Base Wind Ribbons -->
+  <path d="M30 140 C70 145 110 165 140 190 C170 215 220 225 270 215 C330 205 380 215 420 235" />
+  <path d="M15 170 C50 175 85 195 115 220 C135 235 165 240 195 230" />
+</svg>

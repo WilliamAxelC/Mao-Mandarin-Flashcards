@@ -1,0 +1,62 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: dependencies
+    container_name: mao-app-dev
+    restart: unless-stopped
+    ports:
+      - "${PORT:-4000}:4000"
+      - "5173:5173"
+    environment:
+      - NODE_ENV=development
+      - PORT=4000
+      - APP_BASE_URL=${APP_BASE_URL:-http://localhost:4000}
+      - DATABASE_URL=postgres://${POSTGRES_USER:-mao}:${POSTGRES_PASSWORD:-mao_dev_secret}@postgres:5432/${POSTGRES_DB:-mao}
+      - ENCRYPTION_KEY=${ENCRYPTION_KEY:-0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef}
+      - JWT_SECRET=${JWT_SECRET:-dev_jwt_secret_change_in_production_key_32_bytes}
+      - SESSION_SECRET=${SESSION_SECRET:-dev_session_secret_change_in_production_key_32}
+      - AUDIO_CACHE_DIR=/data/audio_cache
+    volumes:
+      - ./packages:/app/packages
+      - ./tsconfig.json:/app/tsconfig.json
+      - audio_cache:/data/audio_cache
+    command: ["bun", "run", "dev"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - mao_network
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: mao-postgres-dev
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-mao}
+      POSTGRES_USER: ${POSTGRES_USER:-mao}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mao_dev_secret}
+    volumes:
+      - pg_data_dev:/var/lib/postgresql/data
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-mao} -d $${POSTGRES_DB:-mao}"]
+      interval: 3s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    networks:
+      - mao_network
+
+volumes:
+  pg_data_dev:
+    name: mao_pg_data_dev
+  audio_cache:
+    name: mao_audio_cache_dev
+
+networks:
+  mao_network:
+    name: mao_network_dev
+    driver: bridge

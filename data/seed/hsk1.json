@@ -1,0 +1,2237 @@
+[
+  {
+    "character": "我",
+    "pinyin": "wǒ",
+    "pinyin_clean": "wo",
+    "meaning_en": "I; me",
+    "meaning_id": "saya / aku",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我是学生。",
+        "pinyin": "Wǒ shì xuésheng.",
+        "en": "I am a student.",
+        "id": "Saya adalah seorang murid."
+      },
+      {
+        "cn": "我想喝水。",
+        "pinyin": "Wǒ xiǎng hē shuǐ.",
+        "en": "I want to drink water.",
+        "id": "Saya ingin minum air."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "我们",
+    "pinyin": "wǒmen",
+    "pinyin_clean": "women",
+    "meaning_en": "we; us",
+    "meaning_id": "kami / kita",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我们去学校。",
+        "pinyin": "Wǒmen qù xuéxiào.",
+        "en": "We are going to school.",
+        "id": "Kami pergi ke sekolah."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "你",
+    "pinyin": "nǐ",
+    "pinyin_clean": "ni",
+    "meaning_en": "you (singular)",
+    "meaning_id": "kamu / anda",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "你好！",
+        "pinyin": "Nǐ hǎo!",
+        "en": "Hello!",
+        "id": "Halo!"
+      },
+      {
+        "cn": "你是老师吗？",
+        "pinyin": "Nǐ shì lǎoshī ma?",
+        "en": "Are you a teacher?",
+        "id": "Apakah kamu seorang guru?"
+      }
+    ],
+    "grammar_notes": [
+      {
+        "title": "Subject Pronoun",
+        "structure": "你 + Verb",
+        "explanation_en": "Standard 2nd person pronoun.",
+        "explanation_id": "Kata ganti orang kedua tunggal."
+      }
+    ]
+  },
+  {
+    "character": "他",
+    "pinyin": "tā",
+    "pinyin_clean": "ta",
+    "meaning_en": "he; him",
+    "meaning_id": "dia (laki-laki)",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "他是我的朋友。",
+        "pinyin": "Tā shì wǒ de péngyou.",
+        "en": "He is my friend.",
+        "id": "Dia adalah teman saya."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "她",
+    "pinyin": "tā",
+    "pinyin_clean": "ta",
+    "meaning_en": "she; her",
+    "meaning_id": "dia (perempuan)",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "她很漂亮。",
+        "pinyin": "Tā hěn piàoliang.",
+        "en": "She is very beautiful.",
+        "id": "Dia sangat cantik."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "这",
+    "pinyin": "zhè",
+    "pinyin_clean": "zhe",
+    "meaning_en": "this",
+    "meaning_id": "ini",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "这是我的猫。",
+        "pinyin": "Zhè shì wǒ de māo.",
+        "en": "This is my cat.",
+        "id": "Ini kucing saya."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "那",
+    "pinyin": "nà",
+    "pinyin_clean": "na",
+    "meaning_en": "that",
+    "meaning_id": "itu",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "那是他的书。",
+        "pinyin": "Nà shì tā de shū.",
+        "en": "That is his book.",
+        "id": "Itu adalah bukunya."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "哪",
+    "pinyin": "nǎ",
+    "pinyin_clean": "na",
+    "meaning_en": "which",
+    "meaning_id": "yang mana",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "哪个杯子是你的？",
+        "pinyin": "Nǎ ge bēizi shì nǐ de?",
+        "en": "Which cup is yours?",
+        "id": "Cangkir mana yang punyamu?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "哪儿",
+    "pinyin": "nǎr",
+    "pinyin_clean": "nar",
+    "meaning_en": "where",
+    "meaning_id": "di mana",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "谁",
+    "pinyin": "shéi",
+    "pinyin_clean": "shei",
+    "meaning_en": "who; whom",
+    "meaning_id": "siapa",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "他是谁？",
+        "pinyin": "Tā shì shéi?",
+        "en": "Who is he?",
+        "id": "Siapakah dia?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "什么",
+    "pinyin": "shénme",
+    "pinyin_clean": "shenme",
+    "meaning_en": "what",
+    "meaning_id": "apa",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "这是什么？",
+        "pinyin": "Zhè shì shénme?",
+        "en": "What is this?",
+        "id": "Ini apa?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "多少",
+    "pinyin": "duōshao",
+    "pinyin_clean": "duoshao",
+    "meaning_en": "how many; how much",
+    "meaning_id": "berapa banyak",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "这个多少钱？",
+        "pinyin": "Zhè ge duōshao qián?",
+        "en": "How much is this?",
+        "id": "Berapa harga barang ini?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "几",
+    "pinyin": "jǐ",
+    "pinyin_clean": "ji",
+    "meaning_en": "how many; several",
+    "meaning_id": "berapa (angka kecil)",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "现在几点？",
+        "pinyin": "Xiànzài jǐ diǎn?",
+        "en": "What time is it now?",
+        "id": "Sekarang jam berapa?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "怎么",
+    "pinyin": "zěnme",
+    "pinyin_clean": "zenme",
+    "meaning_en": "how; why",
+    "meaning_id": "bagaimana / kenapa",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "你怎么去学校？",
+        "pinyin": "Nǐ zěnme qù xuéxiào?",
+        "en": "How do you go to school?",
+        "id": "Bagaimana kamu pergi ke sekolah?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "pinyin_clean": "zenmeyang",
+    "meaning_en": "how about; how is it",
+    "meaning_id": "bagaimana keadaannya",
+    "category": "Pronoun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "今天天气怎么样？",
+        "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+        "en": "How is the weather today?",
+        "id": "Bagaimana cuaca hari ini?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "一",
+    "pinyin": "yī",
+    "pinyin_clean": "yi",
+    "meaning_en": "one",
+    "meaning_id": "satu",
+    "category": "Number",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "一个苹果。",
+        "pinyin": "Yí gè píngguǒ.",
+        "en": "One apple.",
+        "id": "Satu buah apel."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "二",
+    "pinyin": "èr",
+    "pinyin_clean": "er",
+    "meaning_en": "two",
+    "meaning_id": "dua",
+    "category": "Number",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "二月有二十八天。",
+        "pinyin": "Èryuè yǒu èrshíbā tiān.",
+        "en": "February has 28 days.",
+        "id": "Bulan Februari memiliki 28 hari."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "三",
+    "pinyin": "sān",
+    "pinyin_clean": "san",
+    "meaning_en": "three",
+    "meaning_id": "tiga",
+    "category": "Number",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "三个人。",
+        "pinyin": "Sān gè rén.",
+        "en": "Three people.",
+        "id": "Tiga orang."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "四",
+    "pinyin": "sì",
+    "pinyin_clean": "si",
+    "meaning_en": "four",
+    "meaning_id": "empat",
+    "category": "Number",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "星期四。",
+        "pinyin": "Xīngqīsì.",
+        "en": "Thursday.",
+        "id": "Hari Kamis."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "五",
+    "pinyin": "wǔ",
+    "pinyin_clean": "wu",
+    "meaning_en": "five",
+    "meaning_id": "lima",
+    "category": "Number",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "五个小时。",
+        "pinyin": "Wǔ gè xiǎoshí.",
+        "en": "Five hours.",
+        "id": "Lima jam."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "六",
+    "pinyin": "liù",
+    "pinyin_clean": "liu",
+    "meaning_en": "six",
+    "meaning_id": "enam",
+    "category": "Number",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "六个杯子。",
+        "pinyin": "Liù gè bēizi.",
+        "en": "Six cups.",
+        "id": "Enam cangkir."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "七",
+    "pinyin": "qī",
+    "pinyin_clean": "qi",
+    "meaning_en": "seven",
+    "meaning_id": "tujuh",
+    "category": "Number",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "七月天气很热。",
+        "pinyin": "Qīyuè tiānqì hěn rè.",
+        "en": "July is very hot.",
+        "id": "Bulan Juli cuacanya sangat panas."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "八",
+    "pinyin": "bā",
+    "pinyin_clean": "ba",
+    "meaning_en": "eight",
+    "meaning_id": "delapan",
+    "category": "Number",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "八点钟开会。",
+        "pinyin": "Bā diǎn zhōng kāihuì.",
+        "en": "The meeting is at 8 o'clock.",
+        "id": "Rapat dimulai pukul 8."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "九",
+    "pinyin": "jiǔ",
+    "pinyin_clean": "jiu",
+    "meaning_en": "nine",
+    "meaning_id": "sembilan",
+    "category": "Number",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "九个苹果。",
+        "pinyin": "Jiǔ gè píngguǒ.",
+        "en": "Nine apples.",
+        "id": "Sembilan buah apel."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "十",
+    "pinyin": "shí",
+    "pinyin_clean": "shi",
+    "meaning_en": "ten",
+    "meaning_id": "sepuluh",
+    "category": "Number",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "十个学生。",
+        "pinyin": "Shí gè xuésheng.",
+        "en": "Ten students.",
+        "id": "Sepuluh murid."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "个",
+    "pinyin": "gè",
+    "pinyin_clean": "ge",
+    "meaning_en": "(for normal objects)",
+    "meaning_id": "(for normal objects)",
+    "category": "General",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "岁",
+    "pinyin": "suì",
+    "pinyin_clean": "sui",
+    "meaning_en": "(for age)",
+    "meaning_id": "(for age)",
+    "category": "General",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "本",
+    "pinyin": "běn",
+    "pinyin_clean": "ben",
+    "meaning_en": "(for books)",
+    "meaning_id": "(for books)",
+    "category": "General",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "些",
+    "pinyin": "xiē",
+    "pinyin_clean": "xie",
+    "meaning_en": "some",
+    "meaning_id": "some",
+    "category": "General",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "块",
+    "pinyin": "kuài",
+    "pinyin_clean": "kuai",
+    "meaning_en": "piece, chunk",
+    "meaning_id": "piece / chunk",
+    "category": "General",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "不",
+    "pinyin": "bù",
+    "pinyin_clean": "bu",
+    "meaning_en": "not; no",
+    "meaning_id": "tidak / bukan",
+    "category": "Adverb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我不是医生。",
+        "pinyin": "Wǒ bú shì yīshēng.",
+        "en": "I am not a doctor.",
+        "id": "Saya bukan dokter."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "没",
+    "pinyin": "méi",
+    "pinyin_clean": "mei",
+    "meaning_en": "no",
+    "meaning_id": "no",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "很",
+    "pinyin": "hěn",
+    "pinyin_clean": "hen",
+    "meaning_en": "quite, very",
+    "meaning_id": "quite / very",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "太",
+    "pinyin": "tài",
+    "pinyin_clean": "tai",
+    "meaning_en": "too",
+    "meaning_id": "too",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "都",
+    "pinyin": "dōu",
+    "pinyin_clean": "dou",
+    "meaning_en": "all",
+    "meaning_id": "all",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "一点儿",
+    "pinyin": "yīdiǎnr",
+    "pinyin_clean": "yidianr",
+    "meaning_en": "a little bit",
+    "meaning_id": "a little sedikit / potongan",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "和",
+    "pinyin": "hé",
+    "pinyin_clean": "he",
+    "meaning_en": "and",
+    "meaning_id": "and",
+    "category": "Conjunction",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "在",
+    "pinyin": "zài",
+    "pinyin_clean": "zai",
+    "meaning_en": "at; in; on / present",
+    "meaning_id": "di / sedang",
+    "category": "Preposition",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "他在家里。",
+        "pinyin": "Tā zài jiā lǐ.",
+        "en": "He is at home.",
+        "id": "Dia ada di rumah."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "的",
+    "pinyin": "de",
+    "pinyin_clean": "de",
+    "meaning_en": "possessive particle",
+    "meaning_id": "partikel kepemilikan",
+    "category": "Particle",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "这是我的书。",
+        "pinyin": "Zhè shì wǒ de shū.",
+        "en": "This is my book.",
+        "id": "Ini buku saya."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "了",
+    "pinyin": "le",
+    "pinyin_clean": "le",
+    "meaning_en": "completed aspect",
+    "meaning_id": "partikel lampau",
+    "category": "Particle",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "他去北京了。",
+        "pinyin": "Tā qù Běijīng le.",
+        "en": "He went to Beijing.",
+        "id": "Dia sudah pergi ke Beijing."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "吗",
+    "pinyin": "ma",
+    "pinyin_clean": "ma",
+    "meaning_en": "question particle",
+    "meaning_id": "partikel tanya",
+    "category": "Particle",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "你好吗？",
+        "pinyin": "Nǐ hǎo ma?",
+        "en": "How are you?",
+        "id": "Apakah kamu sehat?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "呢",
+    "pinyin": "ne",
+    "pinyin_clean": "ne",
+    "meaning_en": "contextual question",
+    "meaning_id": "partikel tanya lanjutan",
+    "category": "Particle",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "你呢？",
+        "pinyin": "Nǐ ne?",
+        "en": "And you?",
+        "id": "Bagaimana denganmu?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "喂",
+    "pinyin": "wèi",
+    "pinyin_clean": "wei",
+    "meaning_en": "hello",
+    "meaning_id": "hello",
+    "category": "General",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "家",
+    "pinyin": "jiā",
+    "pinyin_clean": "jia",
+    "meaning_en": "family; home",
+    "meaning_id": "rumah / keluarga",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我在家。",
+        "pinyin": "Wǒ zài jiā.",
+        "en": "I am at home.",
+        "id": "Saya di rumah."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "学校",
+    "pinyin": "xuéxiào",
+    "pinyin_clean": "xuexiao",
+    "meaning_en": "school",
+    "meaning_id": "sekolah",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "他在学校学习。",
+        "pinyin": "Tā zài xuéxiào xuéxí.",
+        "en": "He studies at school.",
+        "id": "Dia belajar di sekolah."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "饭店",
+    "pinyin": "fàndiàn",
+    "pinyin_clean": "fandian",
+    "meaning_en": "restaurant",
+    "meaning_id": "restoran / rumah makan",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "商店",
+    "pinyin": "shāngdiàn",
+    "pinyin_clean": "shangdian",
+    "meaning_en": "store",
+    "meaning_id": "toko",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "医院",
+    "pinyin": "yīyuàn",
+    "pinyin_clean": "yiyuan",
+    "meaning_en": "hospital",
+    "meaning_id": "rumah sakit",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "中国",
+    "pinyin": "Zhōngguó",
+    "pinyin_clean": "zhongguo",
+    "meaning_en": "China",
+    "meaning_id": "Tiongkok",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "中国很大。",
+        "pinyin": "Zhōngguó hěn dà.",
+        "en": "China is very large.",
+        "id": "Tiongkok sangat besar."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "北京",
+    "pinyin": "Běijīng",
+    "pinyin_clean": "beijing",
+    "meaning_en": "Beijing",
+    "meaning_id": "beijing",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "上",
+    "pinyin": "shàng",
+    "pinyin_clean": "shang",
+    "meaning_en": "up",
+    "meaning_id": "up",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "下",
+    "pinyin": "xià",
+    "pinyin_clean": "xia",
+    "meaning_en": "down",
+    "meaning_id": "turun / ke bawah",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "前面",
+    "pinyin": "qiánmiàn",
+    "pinyin_clean": "qianmian",
+    "meaning_en": "front",
+    "meaning_id": "depan / bagian depan",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "后面",
+    "pinyin": "hòumiàn",
+    "pinyin_clean": "houmian",
+    "meaning_en": "behind",
+    "meaning_id": "di belakang",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "里",
+    "pinyin": "lǐmiàn",
+    "pinyin_clean": "limian",
+    "meaning_en": "inside",
+    "meaning_id": "inside",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "今天",
+    "pinyin": "jīntiān",
+    "pinyin_clean": "jintian",
+    "meaning_en": "today",
+    "meaning_id": "hari ini",
+    "category": "Time",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "今天星期天。",
+        "pinyin": "Jīntiān xīngqītiān.",
+        "en": "Today is Sunday.",
+        "id": "Hari ini hari Minggu."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "明天",
+    "pinyin": "míngtiān",
+    "pinyin_clean": "mingtian",
+    "meaning_en": "tomorrow",
+    "meaning_id": "besok",
+    "category": "Time",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "明天有考试。",
+        "pinyin": "Míngtiān yǒu kǎoshì.",
+        "en": "There is an exam tomorrow.",
+        "id": "Besok ada ujian."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "昨天",
+    "pinyin": "zuótiān",
+    "pinyin_clean": "zuotian",
+    "meaning_en": "yesterday",
+    "meaning_id": "kemarin",
+    "category": "Time",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "昨天我很忙。",
+        "pinyin": "Zuótiān wǒ hěn máng.",
+        "en": "I was busy yesterday.",
+        "id": "Kemarin saya sangat sibuk."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "上午",
+    "pinyin": "shàngwǔ",
+    "pinyin_clean": "shangwu",
+    "meaning_en": "morning",
+    "meaning_id": "pagi hari",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "中午",
+    "pinyin": "zhōngwǔ",
+    "pinyin_clean": "zhongwu",
+    "meaning_en": "noon",
+    "meaning_id": "siang hari / tengah hari",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "下午",
+    "pinyin": "xiàwǔ",
+    "pinyin_clean": "xiawu",
+    "meaning_en": "afternoon",
+    "meaning_id": "sore hari / siang",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "年",
+    "pinyin": "nián",
+    "pinyin_clean": "nian",
+    "meaning_en": "year",
+    "meaning_id": "tahun",
+    "category": "Time",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "一年有四季。",
+        "pinyin": "Yì nián yǒu sì jì.",
+        "en": "A year has four seasons.",
+        "id": "Setahun ada empat musim."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "月",
+    "pinyin": "yuè",
+    "pinyin_clean": "yue",
+    "meaning_en": "month; moon",
+    "meaning_id": "bulan",
+    "category": "Time",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "五月天气很好。",
+        "pinyin": "Wǔyuè tiānqì hěn hǎo.",
+        "en": "Weather in May is good.",
+        "id": "Cuaca bulan Mei sangat bagus."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "号",
+    "pinyin": "hào",
+    "pinyin_clean": "hao",
+    "meaning_en": "number/date",
+    "meaning_id": "number / tanggal / kurma / berkencan",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "星期",
+    "pinyin": "xīngqī",
+    "pinyin_clean": "xingqi",
+    "meaning_en": "week",
+    "meaning_id": "minggu / pekan",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "点",
+    "pinyin": "diǎn",
+    "pinyin_clean": "dian",
+    "meaning_en": "o'clock",
+    "meaning_id": "o'clock",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "分钟",
+    "pinyin": "fēnzhōng",
+    "pinyin_clean": "fenzhong",
+    "meaning_en": "minute",
+    "meaning_id": "minute",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "现在",
+    "pinyin": "xiànzài",
+    "pinyin_clean": "xianzai",
+    "meaning_en": "now",
+    "meaning_id": "sekarang / saat ini",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "时候",
+    "pinyin": "shíhou",
+    "pinyin_clean": "shihou",
+    "meaning_en": "time",
+    "meaning_id": "waktu / saat",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "爸爸",
+    "pinyin": "bàba",
+    "pinyin_clean": "baba",
+    "meaning_en": "father",
+    "meaning_id": "ayah / bapak",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "妈妈",
+    "pinyin": "māma",
+    "pinyin_clean": "mama",
+    "meaning_en": "mother",
+    "meaning_id": "ibu",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "儿子",
+    "pinyin": "érzi",
+    "pinyin_clean": "erzi",
+    "meaning_en": "son",
+    "meaning_id": "anak laki-laki",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "女儿",
+    "pinyin": "nǚér",
+    "pinyin_clean": "nver",
+    "meaning_en": "daughter",
+    "meaning_id": "anak perempuan",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "老师",
+    "pinyin": "lǎoshī",
+    "pinyin_clean": "laoshi",
+    "meaning_en": "teacher",
+    "meaning_id": "guru",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "王老师好。",
+        "pinyin": "Wáng lǎoshī hǎo.",
+        "en": "Hello Teacher Wang.",
+        "id": "Halo Guru Wang."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "学生",
+    "pinyin": "xuésheng",
+    "pinyin_clean": "xuesheng",
+    "meaning_en": "student",
+    "meaning_id": "murid / siswa",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我是好学生。",
+        "pinyin": "Wǒ shì hǎo xuésheng.",
+        "en": "I am a good student.",
+        "id": "Saya adalah murid yang baik."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "同学",
+    "pinyin": "tóngxué",
+    "pinyin_clean": "tongxue",
+    "meaning_en": "classmate",
+    "meaning_id": "teman sekelas",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "朋友",
+    "pinyin": "péngyǒu",
+    "pinyin_clean": "pengyou",
+    "meaning_en": "friend",
+    "meaning_id": "teman / sahabat",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "医生",
+    "pinyin": "yīshēng",
+    "pinyin_clean": "yisheng",
+    "meaning_en": "doctor",
+    "meaning_id": "dokter",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "先生",
+    "pinyin": "xiānsheng",
+    "pinyin_clean": "xiansheng",
+    "meaning_en": "sir",
+    "meaning_id": "sir",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "小姐",
+    "pinyin": "xiǎojiě",
+    "pinyin_clean": "xiaojie",
+    "meaning_en": "Miss",
+    "meaning_id": "miss",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "衣服",
+    "pinyin": "yīfu",
+    "pinyin_clean": "yifu",
+    "meaning_en": "cloth",
+    "meaning_id": "kain",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "水",
+    "pinyin": "shuǐ",
+    "pinyin_clean": "shui",
+    "meaning_en": "water",
+    "meaning_id": "air",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "请给我一杯水。",
+        "pinyin": "Qǐng gěi wǒ yì bēi shuǐ.",
+        "en": "Please give me a cup of water.",
+        "id": "Tolong beri saya segelas air."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "菜",
+    "pinyin": "cài",
+    "pinyin_clean": "cai",
+    "meaning_en": "dish",
+    "meaning_id": "hidangan / piring",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "米饭",
+    "pinyin": "mǐfàn",
+    "pinyin_clean": "mifan",
+    "meaning_en": "rice",
+    "meaning_id": "nasi / beras",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "水果",
+    "pinyin": "shuǐguǒ",
+    "pinyin_clean": "shuiguo",
+    "meaning_en": "fruit",
+    "meaning_id": "buah-buahan",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "苹果",
+    "pinyin": "píngguǒ",
+    "pinyin_clean": "pingguo",
+    "meaning_en": "apple",
+    "meaning_id": "apel",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "红苹果很甜。",
+        "pinyin": "Hóng píngguǒ hěn tián.",
+        "en": "Red apples are sweet.",
+        "id": "Apel merah sangat manis."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "茶",
+    "pinyin": "chá",
+    "pinyin_clean": "cha",
+    "meaning_en": "tea",
+    "meaning_id": "teh",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "中国人喜欢喝茶。",
+        "pinyin": "Zhōngguórén xǐhuan hē chá.",
+        "en": "Chinese people like drinking tea.",
+        "id": "Orang Tiongkok suka minum teh."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "杯子",
+    "pinyin": "bēizi",
+    "pinyin_clean": "beizi",
+    "meaning_en": "cup",
+    "meaning_id": "cangkir",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "钱",
+    "pinyin": "qián",
+    "pinyin_clean": "qian",
+    "meaning_en": "money",
+    "meaning_id": "uang",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "飞机",
+    "pinyin": "fēijī",
+    "pinyin_clean": "feiji",
+    "meaning_en": "airplane",
+    "meaning_id": "pesawat terbang",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "出租车",
+    "pinyin": "chūzūchē",
+    "pinyin_clean": "chuzuche",
+    "meaning_en": "taxi",
+    "meaning_id": "taksi",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "电视",
+    "pinyin": "diànshì",
+    "pinyin_clean": "dianshi",
+    "meaning_en": "television",
+    "meaning_id": "televisi / TV",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "电脑",
+    "pinyin": "diànnǎo",
+    "pinyin_clean": "diannao",
+    "meaning_en": "computer",
+    "meaning_id": "komputer",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "电影",
+    "pinyin": "diànyǐng",
+    "pinyin_clean": "dianying",
+    "meaning_en": "movie",
+    "meaning_id": "film / bioskop",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "天气",
+    "pinyin": "tiānqì",
+    "pinyin_clean": "tianqi",
+    "meaning_en": "weather",
+    "meaning_id": "cuaca",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "猫",
+    "pinyin": "māo",
+    "pinyin_clean": "mao",
+    "meaning_en": "cat",
+    "meaning_id": "kucing",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "可爱的猫。",
+        "pinyin": "Kě'ài de māo.",
+        "en": "Cute cat.",
+        "id": "Kucing lucu."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "狗",
+    "pinyin": "gǒu",
+    "pinyin_clean": "gou",
+    "meaning_en": "dog",
+    "meaning_id": "anjing",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "小狗在跑。",
+        "pinyin": "Xiǎo gǒu zài pǎo.",
+        "en": "The puppy is running.",
+        "id": "Anak anjing sedang berlari."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "东西",
+    "pinyin": "dōngxi",
+    "pinyin_clean": "dongxi",
+    "meaning_en": "thing",
+    "meaning_id": "thing",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "人",
+    "pinyin": "rén",
+    "pinyin_clean": "ren",
+    "meaning_en": "person",
+    "meaning_id": "orang",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "名字",
+    "pinyin": "míngzi",
+    "pinyin_clean": "mingzi",
+    "meaning_en": "name",
+    "meaning_id": "name",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "书",
+    "pinyin": "shū",
+    "pinyin_clean": "shu",
+    "meaning_en": "book",
+    "meaning_id": "buku",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "看一本书。",
+        "pinyin": "Kàn yì běn shū.",
+        "en": "Read a book.",
+        "id": "Membaca sebuah buku."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "汉语",
+    "pinyin": "hànyǔ",
+    "pinyin_clean": "hanyu",
+    "meaning_en": "mandarin Chinese",
+    "meaning_id": "mandarin bahasa Mandarin / orang Tionghoa",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "字",
+    "pinyin": "zì",
+    "pinyin_clean": "zi",
+    "meaning_en": "character",
+    "meaning_id": "karakter / watak / huruf / tokoh",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "桌子",
+    "pinyin": "zhuōzi",
+    "pinyin_clean": "zhuozi",
+    "meaning_en": "table; desk",
+    "meaning_id": "meja",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "桌子上有水。",
+        "pinyin": "Zhuōzi shang yǒu shuǐ.",
+        "en": "There is water on the table.",
+        "id": "Ada air di atas meja."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "椅子",
+    "pinyin": "yǐzi",
+    "pinyin_clean": "yizi",
+    "meaning_en": "chair",
+    "meaning_id": "kursi",
+    "category": "Noun",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "谢谢",
+    "pinyin": "xièxie",
+    "pinyin_clean": "xiexie",
+    "meaning_en": "thank you",
+    "meaning_id": "terima kasih",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "谢谢老师！",
+        "pinyin": "Xièxie lǎoshī!",
+        "en": "Thank you teacher!",
+        "id": "Terima kasih guru!"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "不客气",
+    "pinyin": "búkèqì",
+    "pinyin_clean": "bukeqi",
+    "meaning_en": "you are welcome",
+    "meaning_id": "kamu / anda are welcome",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "再见",
+    "pinyin": "zàijiàn",
+    "pinyin_clean": "zaijian",
+    "meaning_en": "goodbye",
+    "meaning_id": "sampai jumpa",
+    "category": "Phrase",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "明天再见！",
+        "pinyin": "Míngtiān zàijiàn!",
+        "en": "See you tomorrow!",
+        "id": "Sampai jumpa besok!"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "请",
+    "pinyin": "qǐng",
+    "pinyin_clean": "qing",
+    "meaning_en": "please",
+    "meaning_id": "please",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "对不起",
+    "pinyin": "duìbùqǐ",
+    "pinyin_clean": "duibuqi",
+    "meaning_en": "sorry",
+    "meaning_id": "sorry",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "没关系",
+    "pinyin": "méiguānxì",
+    "pinyin_clean": "meiguanxi",
+    "meaning_en": "It doesn't matter",
+    "meaning_id": "itu / benda tersebut doesn't matter",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "是",
+    "pinyin": "shì",
+    "pinyin_clean": "shi",
+    "meaning_en": "to be; is/am/are",
+    "meaning_id": "adalah / ya",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "他是中国人。",
+        "pinyin": "Tā shì Zhōngguórén.",
+        "en": "He is Chinese.",
+        "id": "Dia orang Tiongkok."
+      }
+    ],
+    "grammar_notes": [
+      {
+        "title": "Equative Verb 是",
+        "structure": "A + 是 + B",
+        "explanation_en": "Identifies A as B.",
+        "explanation_id": "Menyatakan A adalah B."
+      }
+    ]
+  },
+  {
+    "character": "有",
+    "pinyin": "yǒu",
+    "pinyin_clean": "you",
+    "meaning_en": "to have; there is",
+    "meaning_id": "ada / punya",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我有一只小狗。",
+        "pinyin": "Wǒ yǒu yì zhī xiǎo gǒu.",
+        "en": "I have a small puppy.",
+        "id": "Saya punya seekor anak anjing."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "看",
+    "pinyin": "kàn",
+    "pinyin_clean": "kan",
+    "meaning_en": "to see; to watch; to read",
+    "meaning_id": "melihat / membaca / menonton",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我看电影。",
+        "pinyin": "Wǒ kàn diànyǐng.",
+        "en": "I watch movies.",
+        "id": "Saya menonton film."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "听",
+    "pinyin": "tīng",
+    "pinyin_clean": "ting",
+    "meaning_en": "to listen; to hear",
+    "meaning_id": "mendengar",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "听音乐。",
+        "pinyin": "Tīng yīnyuè.",
+        "en": "Listen to music.",
+        "id": "Mendengarkan musik."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "说",
+    "pinyin": "shuō",
+    "pinyin_clean": "shuo",
+    "meaning_en": "to speak; to say",
+    "meaning_id": "berbicara / berkata",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "请说中文。",
+        "pinyin": "Qǐng shuō Zhōngwén.",
+        "en": "Please speak Chinese.",
+        "id": "Silakan bicara bahasa Mandarin."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "读",
+    "pinyin": "dú",
+    "pinyin_clean": "du",
+    "meaning_en": "to read; to study",
+    "meaning_id": "membaca",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "他在读一本书。",
+        "pinyin": "Tā zài dú yì běn shū.",
+        "en": "He is reading a book.",
+        "id": "Dia sedang membaca sebuah buku."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "写",
+    "pinyin": "xiě",
+    "pinyin_clean": "xie",
+    "meaning_en": "to write",
+    "meaning_id": "menulis",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我会写汉字。",
+        "pinyin": "Wǒ huì xiě Hànzì.",
+        "en": "I can write Chinese characters.",
+        "id": "Saya bisa menulis karakter Hanzi."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "看见",
+    "pinyin": "kànjiàn",
+    "pinyin_clean": "kanjian",
+    "meaning_en": "see",
+    "meaning_id": "see",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "叫",
+    "pinyin": "jiào",
+    "pinyin_clean": "jiao",
+    "meaning_en": "to be called; call",
+    "meaning_id": "dipanggil / bernama",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我叫王明。",
+        "pinyin": "Wǒ jiào Wáng Míng.",
+        "en": "My name is Wang Ming.",
+        "id": "Nama saya Wang Ming."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "来",
+    "pinyin": "lái",
+    "pinyin_clean": "lai",
+    "meaning_en": "to come",
+    "meaning_id": "datang",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "请来我家做客。",
+        "pinyin": "Qǐng lái wǒ jiā zuòkè.",
+        "en": "Please come to my house.",
+        "id": "Silakan datang ke rumah saya."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "回",
+    "pinyin": "huí",
+    "pinyin_clean": "hui",
+    "meaning_en": "return",
+    "meaning_id": "return",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "去",
+    "pinyin": "qù",
+    "pinyin_clean": "qu",
+    "meaning_en": "to go",
+    "meaning_id": "pergi",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我去商店买东西。",
+        "pinyin": "Wǒ qù shāngdiàn mǎi dōngxi.",
+        "en": "I am going to the shop to buy things.",
+        "id": "Saya pergi ke toko membeli barang."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "吃",
+    "pinyin": "chī",
+    "pinyin_clean": "chi",
+    "meaning_en": "to eat",
+    "meaning_id": "makan",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "你想吃什么？",
+        "pinyin": "Nǐ xiǎng chī shénme?",
+        "en": "What do you want to eat?",
+        "id": "Kamu mau makan apa?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "喝",
+    "pinyin": "hē",
+    "pinyin_clean": "he",
+    "meaning_en": "to drink",
+    "meaning_id": "minum",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "请喝茶。",
+        "pinyin": "Qǐng hē chá.",
+        "en": "Please drink tea.",
+        "id": "Silakan minum teh."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "睡觉",
+    "pinyin": "shuìjiào",
+    "pinyin_clean": "shuijiao",
+    "meaning_en": "sleep",
+    "meaning_id": "sleep",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "打电话",
+    "pinyin": "dǎdiànhuà",
+    "pinyin_clean": "dadianhua",
+    "meaning_en": "make phone call",
+    "meaning_id": "make telepon / ponsel memanggil / menelepon / panggilan",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "做",
+    "pinyin": "zuò",
+    "pinyin_clean": "zuo",
+    "meaning_en": "to do; to make",
+    "meaning_id": "melakukan / membuat",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "你在做什么？",
+        "pinyin": "Nǐ zài zuò shénme?",
+        "en": "What are you doing?",
+        "id": "Kamu sedang melakukan apa?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "买",
+    "pinyin": "mǎi",
+    "pinyin_clean": "mai",
+    "meaning_en": "to buy",
+    "meaning_id": "membeli",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我想买一个苹果。",
+        "pinyin": "Wǒ xiǎng mǎi yí gè píngguǒ.",
+        "en": "I want to buy an apple.",
+        "id": "Saya ingin membeli sebuah apel."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "开",
+    "pinyin": "kāi",
+    "pinyin_clean": "kai",
+    "meaning_en": "to open; drive",
+    "meaning_id": "membuka / menyetir",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "他会开车。",
+        "pinyin": "Tā huì kāichē.",
+        "en": "He knows how to drive.",
+        "id": "Dia bisa menyetir mobil."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "坐",
+    "pinyin": "zuò",
+    "pinyin_clean": "zuo",
+    "meaning_en": "to sit; take vehicle",
+    "meaning_id": "duduk / naik kendaraan",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "请坐！",
+        "pinyin": "Qǐng zuò!",
+        "en": "Please sit down!",
+        "id": "Silakan duduk!"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "住",
+    "pinyin": "zhù",
+    "pinyin_clean": "zhu",
+    "meaning_en": "to live; reside",
+    "meaning_id": "tinggal / menetap",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "你住在哪里？",
+        "pinyin": "Nǐ zhù zài nǎlǐ?",
+        "en": "Where do you live?",
+        "id": "Kamu tinggal di mana?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "学习",
+    "pinyin": "xuéxí",
+    "pinyin_clean": "xuexi",
+    "meaning_en": "study",
+    "meaning_id": "study",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "工作",
+    "pinyin": "gōngzuò",
+    "pinyin_clean": "gongzuo",
+    "meaning_en": "work",
+    "meaning_id": "work",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "下雨",
+    "pinyin": "xiàyǔ",
+    "pinyin_clean": "xiayu",
+    "meaning_en": "rain",
+    "meaning_id": "hujan",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "爱",
+    "pinyin": "ài",
+    "pinyin_clean": "ai",
+    "meaning_en": "to love",
+    "meaning_id": "mencintai / cinta",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我爱我的家人。",
+        "pinyin": "Wǒ ài wǒ de jiārén.",
+        "en": "I love my family.",
+        "id": "Saya mencintai keluarga saya."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "喜欢",
+    "pinyin": "xǐhuan",
+    "pinyin_clean": "xihuan",
+    "meaning_en": "to like",
+    "meaning_id": "suka",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我喜欢学汉语。",
+        "pinyin": "Wǒ xǐhuan xué Hànyǔ.",
+        "en": "I like learning Chinese.",
+        "id": "Saya suka belajar bahasa Mandarin."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "想",
+    "pinyin": "xiǎng",
+    "pinyin_clean": "xiang",
+    "meaning_en": "to think; want",
+    "meaning_id": "ingin / berpikir",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我想去中国。",
+        "pinyin": "Wǒ xiǎng qù Zhōngguó.",
+        "en": "I want to go to China.",
+        "id": "Saya ingin pergi ke Tiongkok."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "认识",
+    "pinyin": "rènshi",
+    "pinyin_clean": "renshi",
+    "meaning_en": "to know; recognize",
+    "meaning_id": "mengenal",
+    "category": "Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "很高兴认识你！",
+        "pinyin": "Hěn gāoxìng rènshi nǐ!",
+        "en": "Nice to meet you!",
+        "id": "Senang berkenalan denganmu!"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "会",
+    "pinyin": "huì",
+    "pinyin_clean": "hui",
+    "meaning_en": "can; know how to",
+    "meaning_id": "bisa (terampil)",
+    "category": "Modal Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我会说汉语。",
+        "pinyin": "Wǒ huì shuō Hànyǔ.",
+        "en": "I can speak Chinese.",
+        "id": "Saya bisa berbahasa Mandarin."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "能",
+    "pinyin": "néng",
+    "pinyin_clean": "neng",
+    "meaning_en": "can; be able to",
+    "meaning_id": "bisa / dapat",
+    "category": "Modal Verb",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "我能坐这里吗？",
+        "pinyin": "Wǒ néng zuò zhèlǐ ma?",
+        "en": "Can I sit here?",
+        "id": "Bolehkah saya duduk di sini?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "好",
+    "pinyin": "hǎo",
+    "pinyin_clean": "hao",
+    "meaning_en": "good; fine; well",
+    "meaning_id": "baik / bagus",
+    "category": "Adjective",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "这本书很好。",
+        "pinyin": "Zhè běn shū hěn hǎo.",
+        "en": "This book is very good.",
+        "id": "Buku ini sangat bagus."
+      },
+      {
+        "cn": "你好吗？",
+        "pinyin": "Nǐ hǎo ma?",
+        "en": "How are you?",
+        "id": "Bagaimana kabarmu?"
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "大",
+    "pinyin": "dà",
+    "pinyin_clean": "da",
+    "meaning_en": "big",
+    "meaning_id": "besar",
+    "category": "Adjective",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "大西瓜。",
+        "pinyin": "Dà xīguā.",
+        "en": "Big watermelon.",
+        "id": "Semangka besar."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "小",
+    "pinyin": "xiǎo",
+    "pinyin_clean": "xiao",
+    "meaning_en": "small",
+    "meaning_id": "kecil",
+    "category": "Adjective",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "小猫在玩。",
+        "pinyin": "Xiǎo māo zài wán.",
+        "en": "Small cat is playing.",
+        "id": "Kucing kecil sedang bermain."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "多",
+    "pinyin": "duō",
+    "pinyin_clean": "duo",
+    "meaning_en": "many; much",
+    "meaning_id": "banyak",
+    "category": "Adjective",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "钱很多。",
+        "pinyin": "Qián hěn duō.",
+        "en": "A lot of money.",
+        "id": "Uang sangat banyak."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "少",
+    "pinyin": "shǎo",
+    "pinyin_clean": "shao",
+    "meaning_en": "few; little",
+    "meaning_id": "sedikit",
+    "category": "Adjective",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "时间很少。",
+        "pinyin": "Shíjiān hěn shǎo.",
+        "en": "Very little time.",
+        "id": "Waktu sangat sedikit."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "冷",
+    "pinyin": "lěng",
+    "pinyin_clean": "leng",
+    "meaning_en": "cold",
+    "meaning_id": "dingin",
+    "category": "Adjective",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "冬天很冷。",
+        "pinyin": "Dōngtiān hěn lěng.",
+        "en": "Winter is very cold.",
+        "id": "Musim dingin sangat dingin."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "热",
+    "pinyin": "rè",
+    "pinyin_clean": "re",
+    "meaning_en": "hot",
+    "meaning_id": "panas",
+    "category": "Adjective",
+    "hsk_level": 1,
+    "example_sentences": [
+      {
+        "cn": "水很热。",
+        "pinyin": "Shuǐ hěn rè.",
+        "en": "The water is hot.",
+        "id": "Airnya sangat panas."
+      }
+    ],
+    "grammar_notes": []
+  },
+  {
+    "character": "高兴",
+    "pinyin": "gāoxìng",
+    "pinyin_clean": "gaoxing",
+    "meaning_en": "happy",
+    "meaning_id": "senang / gembira / bahagia",
+    "category": "Adjective",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  },
+  {
+    "character": "漂亮",
+    "pinyin": "piàoliang",
+    "pinyin_clean": "piaoliang",
+    "meaning_en": "beautiful",
+    "meaning_id": "cantik / indah",
+    "category": "Adjective",
+    "hsk_level": 1,
+    "example_sentences": [],
+    "grammar_notes": []
+  }
+]

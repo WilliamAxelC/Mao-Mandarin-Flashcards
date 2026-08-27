@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="c9Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="currentColor" stop-opacity="0.20" />
+      <stop offset="50%" stop-color="currentColor" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="currentColor" stop-opacity="0.02" />
+    </linearGradient>
+  </defs>
+  <!-- Flowing Ribbon Silhouette -->
+  <path d="M80 140 C40 140 15 115 15 80 C15 45 48 20 85 25 C120 5 170 10 195 40 C235 15 290 20 320 55 C360 25 420 30 455 70 C495 50 545 65 570 100 C590 125 585 155 555 170 C510 190 450 175 400 155 C340 180 270 185 210 160 C160 180 110 175 80 140 Z"
+        fill="url(#c9Grad)" />
+  <!-- Continuous Flowing Upper Crests -->
+  <path d="M15 80 C15 45 48 20 85 25 C120 5 170 10 195 40 C235 15 290 20 320 55 C360 25 420 30 455 70 C495 50 545 65 570 100 C590 125 585 155 555 170" />
+  <!-- Internal Calligraphic Curls -->
+  <path d="M85 25 C100 45 95 75 75 90 C58 100 40 92 38 80 C36 68 48 58 60 60" />
+  <path d="M195 40 C210 65 200 95 175 110 C155 122 135 115 130 100 C125 85 140 72 155 75" />
+  <path d="M320 55 C335 80 325 115 295 130 C275 142 250 132 245 115 C240 98 258 85 275 88" />
+  <path d="M455 70 C470 95 460 130 430 145 C410 155 388 145 385 130" />
+  <!-- Trailing Wind Streamers -->
+  <path d="M20 125 C60 135 110 150 160 145 C220 140 280 155 340 170 C400 185 470 185 530 165 C565 150 585 125 595 105" />
+  <path d="M90 170 C140 185 200 195 260 190 C320 185 380 195 440 205" />
+</svg>

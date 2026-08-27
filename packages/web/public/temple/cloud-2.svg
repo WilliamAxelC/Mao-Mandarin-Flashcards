@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 130" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="c2-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="currentColor" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="currentColor" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="currentColor" stop-opacity="0.03" />
+    </linearGradient>
+  </defs>
+  <!-- Main Cloud Fill -->
+  <path d="M18 75 C10 75 4 69 4 61 C4 52 11 46 20 46 C21 34 31 24 44 24 C50 24 56 27 60 31 C67 19 80 12 95 12 C108 12 119 18 126 27 C133 15 147 8 162 8 C180 8 196 18 201 34 C212 35 221 43 223 54 C234 55 242 63 242 73 C242 84 233 92 221 92 C200 92 185 86 168 86 C152 86 142 94 125 94 C108 94 98 86 80 86 C64 86 52 92 38 92 C26 92 18 84 18 75 Z" fill="url(#c2-grad)" stroke="none" />
+  <!-- Outer Outline -->
+  <path d="M18 75 C10 75 4 69 4 61 C4 52 11 46 20 46 C21 34 31 24 44 24 C50 24 56 27 60 31 C67 19 80 12 95 12 C108 12 119 18 126 27 C133 15 147 8 162 8 C180 8 196 18 201 34 C212 35 221 43 223 54 C234 55 242 63 242 73 C242 84 233 92 221 92 C200 92 185 86 168 86 C152 86 142 94 125 94 C108 94 98 86 80 86 C64 86 52 92 38 92 C26 92 18 84 18 75 Z" stroke-width="2.2" />
+  <!-- Left Inner Spiral Scroll -->
+  <path d="M72 48 C72 37 81 29 92 31 C101 33 107 41 104 50 C102 58 93 63 85 60 C79 58 76 53 78 47 C79 43 83 40 87 41 C90 42 91 45 90 48" stroke-width="1.8" />
+  <!-- Right Inner Spiral Scroll -->
+  <path d="M152 44 C152 32 163 23 175 25 C186 27 193 37 190 48 C187 58 176 64 166 61 C159 58 155 52 157 45 C159 40 164 37 169 39 C173 40 174 44 173 47" stroke-width="1.8" />
+  <!-- Bottom Center Scroll Link -->
+  <path d="M110 74 C116 68 126 68 132 74" stroke-width="1.6" />
+  <!-- Lower Wind Whispers -->
+  <path d="M45 104 C75 104 110 100 150 100 C190 100 225 105 252 108" stroke-width="1.4" />
+  <path d="M80 114 C115 114 145 111 185 111 C210 111 235 114 248 116" stroke-width="1.1" stroke-dasharray="60 8" />
+</svg>

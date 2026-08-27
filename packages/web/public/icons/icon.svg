@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Imperial Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="38%" r="70%" fx="50%" fy="30%">
+      <stop offset="0%" stop-color="#E16757" />
+      <stop offset="45%" stop-color="#C73B29" />
+      <stop offset="100%" stop-color="#651A12" />
+    </radialGradient>
+
+    <!-- Gold Foil Gradients -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5C8" />
+      <stop offset="40%" stop-color="#F1DA9A" />
+      <stop offset="70%" stop-color="#C59223" />
+      <stop offset="100%" stop-color="#875616" />
+    </linearGradient>
+
+    <linearGradient id="goldTrim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="50%" stop-color="#F1DA9A" />
+      <stop offset="100%" stop-color="#C59223" />
+    </linearGradient>
+
+    <radialGradient id="sunHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FCF8EC" stop-opacity="0.3" />
+      <stop offset="80%" stop-color="#C59223" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#C59223" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#C73B29" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Drop Shadow Filters -->
+    <filter id="templeShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#390A06" flood-opacity="0.6" />
+    </filter>
+
+    <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#F1DA9A" flood-opacity="0.5" />
+    </filter>
+
+    <clipPath id="squircleClip">
+      <rect x="0" y="0" width="512" height="512" rx="112" ry="112" />
+    </clipPath>
+  </defs>
+
+  <!-- Background with Squircle Clip -->
+  <g clip-path="url(#squircleClip)">
+    <rect width="512" height="512" fill="url(#bgGrad)" />
+
+    <!-- Subtle Temple Mandala Halo -->
+    <circle cx="256" cy="235" r="170" fill="url(#sunHalo)" stroke="url(#goldGrad)" stroke-width="2.5" stroke-dasharray="8 6" opacity="0.8" />
+    <circle cx="256" cy="235" r="145" fill="none" stroke="#F1DA9A" stroke-width="1" opacity="0.4" />
+
+    <!-- PAGODA ARCHITECTURE (Upper Tier) -->
+    <g filter="url(#templeShadow)">
+      <!-- Finial Spire (宝顶) -->
+      <path d="M 256 50 L 259 85 L 253 85 Z" fill="url(#goldGrad)" />
+      <circle cx="256" cy="58" r="8" fill="url(#goldGrad)" filter="url(#goldGlow)" />
+      <circle cx="256" cy="72" r="6" fill="url(#goldGrad)" />
+
+      <!-- Upper Pagoda Roof Eaves -->
+      <path d="M 125 105 C 190 100 230 75 256 68 C 282 75 322 100 387 105 C 375 125 340 120 256 112 C 172 120 137 125 125 105 Z" fill="url(#goldGrad)" />
+      <path d="M 140 115 C 190 112 230 95 256 90 C 282 95 322 112 372 115 C 355 130 330 128 256 122 C 182 128 157 130 140 115 Z" fill="#651A12" />
+
+      <!-- Upper Pagoda Chamber -->
+      <rect x="210" y="125" width="92" height="35" rx="3" fill="#651A12" stroke="url(#goldGrad)" stroke-width="1.5" />
+      <rect x="235" y="132" width="42" height="20" rx="2" fill="#390A06" stroke="#F1DA9A" stroke-width="1" />
+      <text x="256" y="146" font-family="'Noto Serif SC', serif" font-size="12" fill="#F1DA9A" font-weight="bold" text-anchor="middle">学堂</text>
+    </g>
+
+    <!-- PAGODA MAIN GRAND EAVES (飞檐) -->
+    <g filter="url(#templeShadow)">
+      <!-- Main Eave Upward Wings -->
+      <path d="M 45 180 C 130 170 200 130 256 120 C 312 130 382 170 467 180 C 445 212 390 200 256 186 C 122 200 67 212 45 180 Z" fill="url(#goldGrad)" />
+      <!-- Golden Ridge Highlight -->
+      <path d="M 45 180 C 130 170 200 130 256 120 C 312 130 382 170 467 180 C 455 186 382 176 256 128 C 130 176 57 186 45 180 Z" fill="url(#goldTrim)" />
+      <!-- Under-eave Brackets (斗拱) -->
+      <path d="M 85 200 C 150 190 210 168 256 162 C 302 168 362 190 427 200 C 400 220 370 215 256 202 C 142 215 112 220 85 200 Z" fill="#390A06" />
+    </g>
+
+    <!-- HANGING TEMPLE LANTERNS (Left & Right) -->
+    <g>
+      <!-- Left Lantern -->
+      <line x1="95" y1="195" x2="95" y2="225" stroke="#C59223" stroke-width="2" />
+      <circle cx="95" cy="245" r="28" fill="url(#lanternGlow)" />
+      <rect x="85" y="222" width="20" height="5" rx="1.5" fill="url(#goldGrad)" />
+      <ellipse cx="95" cy="245" rx="16" ry="20" fill="#C73B29" stroke="#E16757" stroke-width="1.5" />
+      <line x1="80" y1="245" x2="110" y2="245" stroke="#F1DA9A" stroke-width="1.5" />
+      <rect x="87" y="263" width="16" height="4" rx="1" fill="url(#goldGrad)" />
+      <polygon points="93,267 97,267 99,290 91,290" fill="url(#goldGrad)" />
+
+      <!-- Right Lantern -->
+      <line x1="417" y1="195" x2="417" y2="225" stroke="#C59223" stroke-width="2" />
+      <circle cx="417" cy="245" r="28" fill="url(#lanternGlow)" />
+      <rect x="407" y="222" width="20" height="5" rx="1.5" fill="url(#goldGrad)" />
+      <ellipse cx="417" cy="245" rx="16" ry="20" fill="#C73B29" stroke="#E16757" stroke-width="1.5" />
+      <line x1="402" y1="245" x2="432" y2="245" stroke="#F1DA9A" stroke-width="1.5" />
+      <rect x="409" y="263" width="16" height="4" rx="1" fill="url(#goldGrad)" />
+      <polygon points="415,267 419,267 421,290 413,290" fill="url(#goldGrad)" />
+    </g>
+
+    <!-- TEMPLE COLUMNS -->
+    <g>
+      <rect x="135" y="205" width="22" height="210" rx="3" fill="#651A12" />
+      <rect x="131" y="202" width="30" height="8" rx="2" fill="url(#goldGrad)" />
+      <rect x="131" y="405" width="30" height="12" rx="2" fill="url(#goldGrad)" />
+
+      <rect x="355" y="205" width="22" height="210" rx="3" fill="#651A12" />
+      <rect x="351" y="202" width="30" height="8" rx="2" fill="url(#goldGrad)" />
+      <rect x="351" y="405" width="30" height="12" rx="2" fill="url(#goldGrad)" />
+    </g>
+
+    <!-- CENTRAL MAO CAT SCHOLAR MASCOT -->
+    <g filter="url(#templeShadow)">
+      <!-- Inner White Rice Paper Halo -->
+      <circle cx="256" cy="305" r="88" fill="#FAF8F3" stroke="url(#goldGrad)" stroke-width="4" filter="url(#goldGlow)" />
+
+      <!-- Cat Scholar Robe Silhouette -->
+      <path d="M 185 390 C 195 340 220 325 256 320 C 292 325 317 340 327 390 Z" fill="#C73B29" />
+      <path d="M 235 320 L 256 355 L 277 320 Z" fill="#FAF8F3" opacity="0.9" />
+
+      <!-- Cat Ears -->
+      <!-- Left Ear -->
+      <polygon points="200,295 190,230 235,260" fill="#C73B29" />
+      <polygon points="204,290 196,242 228,264" fill="url(#goldGrad)" />
+      <!-- Right Ear -->
+      <polygon points="312,295 322,230 277,260" fill="#C73B29" />
+      <polygon points="308,290 316,242 284,264" fill="url(#goldGrad)" />
+
+      <!-- Cat Head -->
+      <circle cx="256" cy="285" r="48" fill="#C73B29" />
+
+      <!-- Wisdom Third-Eye Flame / Jewel -->
+      <path d="M 256 248 C 261 258 263 262 256 268 C 249 262 251 258 256 248 Z" fill="url(#goldGrad)" filter="url(#goldGlow)" />
+
+      <!-- Eyes (Happy, serene scholar eyes) -->
+      <path d="M 226 280 C 232 274 240 274 244 280" fill="none" stroke="#0E1622" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M 268 280 C 272 274 280 274 286 280" fill="none" stroke="#0E1622" stroke-width="3.5" stroke-linecap="round" />
+
+      <!-- Nose & Mouth (:3) -->
+      <polygon points="252,289 260,289 256,294" fill="#F1DA9A" />
+      <path d="M 248 296 C 252 300 256 300 256 296 C 256 300 260 300 264 296" fill="none" stroke="#0E1622" stroke-width="2.5" stroke-linecap="round" />
+
+      <!-- Whiskers -->
+      <line x1="220" y1="288" x2="185" y2="282" stroke="#FFFBEB" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+      <line x1="220" y1="294" x2="182" y2="294" stroke="#FFFBEB" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+      <line x1="220" y1="300" x2="187" y2="306" stroke="#FFFBEB" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+
+      <line x1="292" y1="288" x2="327" y2="282" stroke="#FFFBEB" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+      <line x1="292" y1="294" x2="330" y2="294" stroke="#FFFBEB" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+      <line x1="292" y1="300" x2="325" y2="306" stroke="#FFFBEB" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+
+      <!-- Imperial Temple Talisman Coin Collar -->
+      <rect x="220" y="328" width="72" height="7" rx="3.5" fill="url(#goldGrad)" />
+      <circle cx="256" cy="344" r="14" fill="url(#goldGrad)" filter="url(#goldGlow)" />
+      <rect x="252" y="340" width="8" height="8" rx="1" fill="#C73B29" />
+    </g>
+
+    <!-- TRADITIONAL RED VERMILION SEAL STAMP (印章: "猫") -->
+    <g transform="translate(370, 100)" filter="url(#templeShadow)">
+      <rect x="0" y="0" width="46" height="46" rx="6" fill="#FAF8F3" stroke="#F1DA9A" stroke-width="1.5" />
+      <rect x="3" y="3" width="40" height="40" rx="4" fill="#C73B29" />
+      <!-- Seal Calligraphy '猫' in Traditional Seal Style -->
+      <text x="23" y="32" font-family="'Noto Serif SC', 'Ma Shan Zheng', serif" font-size="28" font-weight="900" fill="#FAF8F3" text-anchor="middle">猫</text>
+    </g>
+
+    <!-- STONE PLINTH / TEMPLE FOUNDATION -->
+    <g>
+      <rect x="80" y="415" width="352" height="16" rx="4" fill="url(#goldGrad)" />
+      <rect x="60" y="431" width="392" height="20" rx="5" fill="#875616" />
+      <rect x="40" y="451" width="432" height="35" rx="6" fill="#390A06" />
+    </g>
+
+    <!-- INNER GOLD BORDER FRAME -->
+    <rect x="12" y="12" width="488" height="488" rx="100" fill="none" stroke="url(#goldGrad)" stroke-width="3" opacity="0.75" />
+  </g>
+</svg>

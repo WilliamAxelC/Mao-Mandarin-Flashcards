@@ -1,0 +1,121 @@
+# ==============================================================================
+# Mao (猫) - Git Ignore Configuration
+# ==============================================================================
+
+# Handoff & Architecture documentation
+HANDOFF.md
+handoff.md
+HANDOFF*.md
+handoff*.md
+ARCHITECTURE.md
+architecture.md
+ARCHITECTURE*.md
+architecture*.md
+SYSTEM_DESIGN*.md
+system_design*.md
+
+# Dependencies
+node_modules/
+packages/*/node_modules/
+.bun/
+.pnpm-store/
+
+# Build artifacts
+dist/
+packages/*/dist/
+build/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Local storage, database volumes & runtime caches
+data/audio_cache/
+packages/*/data/audio_cache/
+*.mp3
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun.lockb.bak
+
+# Large raw archive and PDF assets (120MB+ raw dataset dumps)
+HSK/
+
+# AI Agent & Assistant scratch directories
+.agents/
+.adal/
+.aider-desk/
+.augment/
+.autohand/
+.bob/
+.claude/
+.codeartsdoer/
+.codebuddy/
+.codemaker/
+.codestudio/
+.commandcode/
+.continue/
+.cortex/
+.crush/
+.devin/
+.factory/
+.forge/
+.goose/
+.grok/
+.hermes/
+.iflow/
+.inferencesh/
+.jazz/
+.junie/
+.kilocode/
+.kimchi/
+.kiro/
+.kode/
+.lingma/
+.mcpjam/
+.minimax/
+.moxby/
+.mux/
+.neovate/
+.ona/
+.openhands/
+.pi/
+.pochi/
+.posit/
+.qoder/
+.qwen/
+.reasonix/
+.roo/
+.rovodev/
+.tabnine/
+.terramind/
+.tinycloud/
+.trae/
+.vibe/
+.windsurf/
+.zcode/
+.zencoder/
+agent/
+skills/
+skills-lock.json
+
+# Test outputs & Playwright artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+scratch/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+

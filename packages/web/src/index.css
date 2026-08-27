@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-tone-1: #C73B29; /* Cinnabar Red / 阴平 第一声 */
+    --color-tone-2: #C59223; /* Imperial Amber Gold / 阳平 第二声 */
+    --color-tone-3: #2D7053; /* Celadon Jade / 上声 第三声 */
+    --color-tone-4: #3B5998; /* Ink Indigo Azure / 去声 第四声 */
+    --color-tone-5: #73695A; /* Calligraphy Charcoal / 轻声 第五声 */
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #FAF8F3;
+    color: #231E18;
+  }
+
+  .dark body {
+    background-color: #070B11;
+    color: #EDE7DC;
+  }
+}
+
+/* 3D Flip Card Styles */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Pinyin Tone Colors */
+.tone-1 { color: #C73B29; }
+.tone-2 { color: #875616; } /* High Contrast Amber Gold (5.87:1 WCAG AA) */
+.tone-3 { color: #2D7053; }
+.tone-4 { color: #3B5998; }
+.tone-5 { color: #665541; }
+
+.dark .tone-1 { color: #E16757; }
+.dark .tone-2 { color: #E7C15F; } /* High Contrast (11.45:1 WCAG AAA) */
+.dark .tone-3 { color: #52B788; }
+.dark .tone-4 { color: #818CF8; }
+.dark .tone-5 { color: #9CA3AF; }
+
+/* Ancient Chinese Seal Stamp (印章) */
+.seal-stamp {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.15rem 0.5rem;
+  border-radius: 0.375rem;
+  border: 1.5px solid #C73B29;
+  color: #C73B29;
+  font-family: "Noto Serif SC", "Ma Shan Zheng", serif;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  background-color: rgba(199, 59, 41, 0.06);
+  box-shadow: inset 0 0 4px rgba(199, 59, 41, 0.2);
+}
+
+.dark .seal-stamp {
+  border-color: #E16757;
+  color: #E16757;
+  background-color: rgba(225, 103, 87, 0.1);
+  box-shadow: inset 0 0 6px rgba(225, 103, 87, 0.25);
+}
+
+/* Temple Paper Panels */
+.temple-card {
+  background: #FFFDF9;
+  border: 1px solid #E9DFCE;
+  box-shadow: 0 4px 16px -2px rgba(35, 30, 24, 0.06), 0 1px 3px -1px rgba(197, 146, 35, 0.05);
+}
+
+.dark .temple-card {
+  background: #141C28;
+  border: 1px solid #283648;
+  box-shadow: 0 6px 20px -4px rgba(0, 0, 0, 0.6), inset 0 1px 1px 0 rgba(255, 255, 255, 0.08), 0 2px 6px -2px rgba(225, 103, 87, 0.1);
+}
+
+/* Custom Temple Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DACAB3;
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #2D3E54;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C4B196;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #47617E;
+}
+
+/* Universal Scrollbar Suppressors */
+.no-scrollbar,
+.scrollbar-none {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+
+.no-scrollbar::-webkit-scrollbar,
+.scrollbar-none::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* Smooth Card Slide Transitions */
+.card-slide-enter {
+  animation: cardSlideEnter 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes cardSlideEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+

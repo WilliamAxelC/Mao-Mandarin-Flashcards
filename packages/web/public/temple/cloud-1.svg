@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="c1-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="currentColor" stop-opacity="0.30" />
+      <stop offset="50%" stop-color="currentColor" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="currentColor" stop-opacity="0.04" />
+    </linearGradient>
+  </defs>
+  <!-- Main Cloud Fill -->
+  <path d="M42 78 C25 78 12 65 12 49 C12 33 24 21 39 20 C42 10 52 2 65 2 C76 2 85 8 89 17 C96 11 106 8 116 11 C128 14 137 25 137 38 C148 38 158 45 161 56 C173 54 185 61 188 72 C194 72 222 72 232 75 C238 77 236 84 228 84 C205 84 182 82 165 82 C152 82 144 87 132 87 C122 87 115 82 106 82 C94 82 86 88 74 88 C60 88 42 78 42 78 Z" fill="url(#c1-grad)" stroke="none" />
+  <!-- Outer Outline -->
+  <path d="M42 78 C25 78 12 65 12 49 C12 33 24 21 39 20 C42 10 52 2 65 2 C76 2 85 8 89 17 C96 11 106 8 116 11 C128 14 137 25 137 38 C148 38 158 45 161 56 C173 54 185 61 188 72 C194 72 222 72 232 75 C238 77 236 84 228 84 C205 84 182 82 165 82 C152 82 144 87 132 87 C122 87 115 82 106 82 C94 82 86 88 74 88 C60 88 42 78 42 78 Z" stroke-width="2.2" />
+  <!-- Traditional Xiangyun Inner Spiral Motif -->
+  <path d="M48 52 C48 38 60 28 73 30 C84 32 91 42 88 53 C85 63 74 68 64 65 C57 63 53 56 55 49 C57 43 63 40 68 42 C72 43 74 47 73 50" stroke-width="1.8" />
+  <!-- Secondary Accent Curl -->
+  <path d="M120 46 C124 38 133 34 141 37 C148 40 151 48 147 54 C143 59 135 60 130 57" stroke-width="1.6" />
+  <path d="M168 68 C174 65 181 67 184 73" stroke-width="1.4" />
+  <!-- Floating Wind Ribbon -->
+  <path d="M85 96 C110 96 140 92 175 92 C200 92 220 95 235 98" stroke-width="1.4" stroke-dasharray="85 6" />
+</svg>
