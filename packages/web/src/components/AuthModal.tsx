@@ -20,7 +20,6 @@ export const AuthModal: React.FC = () => {
     closeAuthModal,
     login,
     register,
-    loginGuest,
     settings,
     updateSettings,
   } = useApp();
@@ -335,18 +334,6 @@ export const AuthModal: React.FC = () => {
             <ArrowRight size={14} />
           </button>
         </form>
-
-        {/* Guest & Fast Access Links */}
-        <div className="pt-3 flex flex-col items-center gap-1 border-t border-temple-paper-200 dark:border-temple-night-800">
-          <button
-            type="button"
-            onClick={loginGuest}
-            className="inline-flex items-center gap-1.5 min-h-[36px] px-3 py-1 text-xs font-bold text-temple-gold-700 dark:text-temple-gold-400 hover:underline"
-          >
-            <UserIcon size={13} />
-            <span>Continue as Guest Pilgrim (Instant Access)</span>
-          </button>
-        </div>
       </div>
     </div>
   );
