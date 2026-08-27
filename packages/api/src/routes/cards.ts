@@ -242,14 +242,28 @@ export const cardsRoutes = new Elysia({ prefix: '/api/cards' })
         };
       }
 
-      // 3. Multi-character compound fallback: compose definition from sub-characters
+      // 3. Multi-character compound fallback: compose definition from sub-words or sub-characters
       if (text.length > 1) {
-        const subChars = Array.from(text);
-        const matchedSubs = subChars
-          .map((ch) => seedList.find((c) => c.character === ch))
+        let subUnits: string[] = [];
+        if (typeof Intl !== 'undefined' && (Intl as any).Segmenter) {
+          try {
+            const segmenter = new (Intl as any).Segmenter('zh-CN', { granularity: 'word' });
+            subUnits = Array.from(segmenter.segment(text))
+              .map((s: any) => s.segment)
+              .filter((s: string) => /[\u4e00-\u9fa5]/.test(s));
+          } catch {
+            // fallback
+          }
+        }
+        if (subUnits.length <= 1) {
+          subUnits = Array.from(text);
+        }
+
+        const matchedSubs = subUnits
+          .map((unit) => seedList.find((c) => c.character === unit))
           .filter(Boolean) as Card[];
 
-        if (matchedSubs.length === subChars.length) {
+        if (matchedSubs.length === subUnits.length && matchedSubs.length > 0) {
           const combinedPinyin = matchedSubs.map((c) => c.pinyin).join(' ');
           const combinedPinyinClean = matchedSubs.map((c) => c.pinyin_clean).join('');
           const combinedEn = matchedSubs.map((c) => `${c.character} (${c.meaning_en})`).join(' · ');

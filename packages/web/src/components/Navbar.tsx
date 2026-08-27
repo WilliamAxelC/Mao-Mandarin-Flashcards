@@ -63,22 +63,23 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, onTabChange }) => {
     <>
       {/* Top Pavilion Navbar */}
       <header className="sticky top-0 z-50 w-full bg-temple-paper-50/95 dark:bg-temple-night-950/95 backdrop-blur-md border-b border-temple-paper-200 dark:border-temple-night-800 shadow-temple-sm transition-colors duration-200">
-        <div className="w-full max-w-7xl mx-auto px-2.5 sm:px-6 lg:px-8 h-16 sm:h-18 flex items-center justify-between gap-1.5 sm:gap-4">
+        <div className="w-full max-w-7xl mx-auto px-2 sm:px-6 lg:px-8 h-14 sm:h-18 flex items-center justify-between gap-1 sm:gap-4 overflow-hidden">
           {/* Brand Logo */}
           <button
             type="button"
             onClick={() => handleSelectTab('dashboard')}
             aria-label="Mao Mandarin Home Dashboard"
-            className="flex items-center gap-2 sm:gap-3 group text-left focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none rounded-2xl p-1 transition-all active:scale-[0.98] shrink-0"
+            className="flex items-center gap-1.5 sm:gap-3 group text-left focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none rounded-2xl p-0.5 sm:p-1 transition-all active:scale-[0.98] shrink-0"
           >
-            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-temple-red-600 via-temple-red-500 to-temple-gold-500 flex items-center justify-center text-base sm:text-xl shadow-md shadow-temple-red-500/25 group-hover:scale-105 transition-transform text-white">
+            <div className="w-7 h-7 sm:w-10 sm:h-10 rounded-xl sm:rounded-2xl bg-gradient-to-tr from-temple-red-600 via-temple-red-500 to-temple-gold-500 flex items-center justify-center text-sm sm:text-xl shadow-md shadow-temple-red-500/25 group-hover:scale-105 transition-transform text-white shrink-0">
               <span className="font-chinese font-bold">猫</span>
             </div>
             <div className="whitespace-nowrap">
-              <div className="flex items-center gap-1 sm:gap-1.5">
-                <span className="seal-stamp text-[8px] sm:text-[10px] px-1 py-0 hidden xs:inline-flex">殿堂</span>
-                <span className="font-extrabold text-sm sm:text-base text-temple-paper-900 dark:text-temple-night-50 tracking-tight font-chinese">
-                  Mao Mandarin
+              <div className="flex items-center gap-1">
+                <span className="seal-stamp text-[8px] sm:text-[10px] px-1 py-0 hidden md:inline-flex">殿堂</span>
+                <span className="font-extrabold text-xs sm:text-base text-temple-paper-900 dark:text-temple-night-50 tracking-tight font-chinese">
+                  <span className="inline sm:hidden">Mao</span>
+                  <span className="hidden sm:inline">Mao Mandarin</span>
                 </span>
               </div>
               <span className="hidden sm:block text-[9px] font-semibold text-temple-paper-600 dark:text-temple-night-400 tracking-wider uppercase -mt-0.5 font-montserrat">
@@ -110,31 +111,31 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, onTabChange }) => {
             })}
           </nav>
 
-          {/* Right Utility Controls (Ergonomic mobile buttons) */}
-          <div className="flex items-center gap-1 sm:gap-2 shrink-0">
+          {/* Right Utility Controls (Ergonomic mobile & desktop buttons) */}
+          <div className="flex items-center gap-1 sm:gap-1.5 shrink-0 flex-nowrap">
             {/* Quick Pinyin Toggle Button */}
             <button
               type="button"
               onClick={togglePinyin}
               aria-label={showPinyin ? 'Pinyin is ON. Click to hide.' : 'Pinyin is HIDDEN. Click to reveal.'}
               title={showPinyin ? 'Pinyin is ON (Press P to hide)' : 'Pinyin is HIDDEN (Press P to reveal)'}
-              className={`flex items-center justify-center min-w-[36px] min-h-[36px] sm:min-w-[40px] sm:min-h-[40px] px-2 py-1.5 rounded-xl text-xs font-bold border transition-all whitespace-nowrap focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none active:scale-[0.98] ${
+              className={`flex items-center justify-center min-w-[30px] sm:min-w-[38px] h-8 sm:h-9 px-1.5 sm:px-2 rounded-xl text-xs font-bold border transition-all whitespace-nowrap focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none active:scale-[0.98] shrink-0 ${
                 showPinyin
                   ? 'bg-temple-paper-100 dark:bg-temple-night-800 text-temple-gold-700 dark:text-temple-gold-400 border-temple-gold-500/30'
                   : 'bg-temple-paper-200 dark:bg-temple-night-900 text-temple-paper-600 dark:text-temple-night-400 border-temple-paper-300 dark:border-temple-night-700 opacity-85'
               }`}
             >
               {showPinyin ? <Eye size={13} className="text-temple-gold-500" /> : <EyeOff size={13} />}
-              <span className="font-chinese font-bold ml-1">{showPinyin ? '拼' : '汉'}</span>
+              <span className="font-chinese font-bold ml-1 text-[11px] sm:text-xs">{showPinyin ? '拼' : '汉'}</span>
             </button>
 
-            {/* Streak pill */}
+            {/* Streak pill (hidden on narrow screens < 380px to protect login visibility) */}
             <div
               title={`${streak} Days Study Streak`}
-              className="flex items-center justify-center min-h-[36px] sm:min-h-[40px] px-2 sm:px-2.5 py-1.5 rounded-xl bg-temple-red-500/10 dark:bg-temple-red-950/30 text-temple-red-600 dark:text-temple-red-400 text-xs font-bold border border-temple-red-200/50 dark:border-temple-red-900/30 whitespace-nowrap"
+              className="hidden xs:flex items-center justify-center h-8 sm:h-9 px-1.5 sm:px-2.5 rounded-xl bg-temple-red-500/10 dark:bg-temple-red-950/30 text-temple-red-600 dark:text-temple-red-400 text-xs font-bold border border-temple-red-200/50 dark:border-temple-red-900/30 whitespace-nowrap shrink-0"
             >
               <Flame size={13} className="text-temple-red-500" />
-              <span className="ml-1">{streak}d</span>
+              <span className="ml-1 text-[11px] sm:text-xs">{streak}d</span>
             </div>
 
             {/* Language Toggle (EN / ID) */}
@@ -143,10 +144,10 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, onTabChange }) => {
               onClick={toggleLanguage}
               aria-label="Switch primary translation language between English and Indonesian"
               title="Switch Language (EN / ID)"
-              className="flex items-center justify-center min-w-[36px] min-h-[36px] sm:min-w-[40px] sm:min-h-[40px] px-2 sm:px-2.5 py-1.5 rounded-xl bg-temple-paper-100 hover:bg-temple-paper-200 dark:bg-temple-night-900 dark:hover:bg-temple-night-800 text-temple-paper-700 dark:text-temple-night-300 text-xs font-bold border border-temple-paper-200 dark:border-temple-night-800 transition-colors focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none active:scale-[0.98] whitespace-nowrap"
+              className="flex items-center justify-center min-w-[32px] sm:min-w-[38px] h-8 sm:h-9 px-1.5 sm:px-2 rounded-xl bg-temple-paper-100 hover:bg-temple-paper-200 dark:bg-temple-night-900 dark:hover:bg-temple-night-800 text-temple-paper-700 dark:text-temple-night-300 text-xs font-bold border border-temple-paper-200 dark:border-temple-night-800 transition-colors focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none active:scale-[0.98] whitespace-nowrap shrink-0"
             >
               <Globe size={13} className="text-temple-gold-500" />
-              <span className="font-montserrat text-[11px] ml-1">{settings.targetLanguage.toUpperCase()}</span>
+              <span className="font-montserrat text-[10px] sm:text-[11px] ml-0.5 sm:ml-1">{settings.targetLanguage.toUpperCase()}</span>
             </button>
 
             {/* Dark / Light Mode */}
@@ -155,27 +156,27 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, onTabChange }) => {
               onClick={toggleTheme}
               aria-label={theme === 'dark' ? 'Switch to Light Temple Mode' : 'Switch to Dark Temple Mode'}
               title={theme === 'dark' ? 'Switch to Light Temple Mode' : 'Switch to Dark Temple Mode'}
-              className="flex items-center justify-center min-w-[36px] min-h-[36px] sm:min-w-[40px] sm:min-h-[40px] p-1.5 sm:p-2 rounded-xl bg-temple-paper-100 hover:bg-temple-paper-200 dark:bg-temple-night-900 dark:hover:bg-temple-night-800 text-temple-paper-700 dark:text-temple-night-300 border border-temple-paper-200 dark:border-temple-night-800 transition-colors focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none active:scale-[0.98] shrink-0"
+              className="flex items-center justify-center min-w-[30px] sm:min-w-[36px] h-8 sm:h-9 p-1.5 rounded-xl bg-temple-paper-100 hover:bg-temple-paper-200 dark:bg-temple-night-900 dark:hover:bg-temple-night-800 text-temple-paper-700 dark:text-temple-night-300 border border-temple-paper-200 dark:border-temple-night-800 transition-colors focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none active:scale-[0.98] shrink-0"
             >
               {theme === 'dark' ? (
-                <Sun size={15} className="text-temple-gold-400" />
+                <Sun size={14} className="text-temple-gold-400" />
               ) : (
-                <Moon size={15} className="text-temple-paper-700" />
+                <Moon size={14} className="text-temple-paper-700" />
               )}
             </button>
 
             {/* Scholar Login / User Profile Dropdown */}
             {user ? (
-              <div className="relative">
+              <div className="relative shrink-0">
                 <button
                   type="button"
                   onClick={() => setUserMenuOpen(prev => !prev)}
                   aria-expanded={userMenuOpen}
                   aria-haspopup="menu"
                   aria-label="Scholar Profile Menu"
-                  className="flex items-center justify-center min-h-[36px] sm:min-h-[40px] pl-1.5 pr-2.5 py-1 rounded-2xl bg-temple-paper-100 dark:bg-temple-night-800 border border-temple-paper-200 dark:border-temple-night-700 text-xs font-bold text-temple-paper-800 dark:text-temple-night-100 hover:border-temple-gold-500/50 transition-all focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none active:scale-[0.98] whitespace-nowrap"
+                  className="flex items-center justify-center h-8 sm:h-9 pl-1 pr-1.5 sm:pr-2.5 py-1 rounded-xl sm:rounded-2xl bg-temple-paper-100 dark:bg-temple-night-800 border border-temple-paper-200 dark:border-temple-night-700 text-xs font-bold text-temple-paper-800 dark:text-temple-night-100 hover:border-temple-gold-500/50 transition-all focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none active:scale-[0.98] whitespace-nowrap"
                 >
-                  <div className="w-5 h-5 rounded-full bg-gradient-to-tr from-temple-red-600 to-temple-gold-500 text-white flex items-center justify-center text-[10px] font-bold">
+                  <div className="w-5 h-5 rounded-full bg-gradient-to-tr from-temple-red-600 to-temple-gold-500 text-white flex items-center justify-center text-[10px] font-bold shrink-0">
                     {user.name ? user.name[0].toUpperCase() : '猫'}
                   </div>
                   <span className="hidden md:inline ml-1.5 max-w-[70px] truncate">{user.name || user.email.split('@')[0]}</span>
@@ -222,7 +223,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, onTabChange }) => {
               <button
                 type="button"
                 onClick={openAuthModal}
-                className="flex items-center justify-center min-h-[36px] sm:min-h-[40px] px-2.5 sm:px-3 py-1.5 rounded-xl bg-gradient-to-r from-temple-red-600 to-temple-red-700 hover:from-temple-red-700 hover:to-temple-red-800 text-white text-xs font-bold shadow-sm shadow-temple-red-600/30 active:scale-95 transition-all whitespace-nowrap"
+                className="flex items-center justify-center h-8 sm:h-9 px-2 sm:px-3 rounded-xl bg-gradient-to-r from-temple-red-600 to-temple-red-700 hover:from-temple-red-700 hover:to-temple-red-800 text-white text-[11px] sm:text-xs font-bold shadow-sm shadow-temple-red-600/30 active:scale-95 transition-all whitespace-nowrap shrink-0 z-10"
               >
                 <LogIn size={13} />
                 <span className="ml-1">Sign In</span>
