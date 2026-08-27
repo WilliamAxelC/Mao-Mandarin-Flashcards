@@ -442,54 +442,82 @@ export const api = {
     hskLevel: HSKLevel = 1,
     activeCard: Card | null = null,
     onToken: (token: string) => void,
-    signal?: AbortSignal
+    signal?: AbortSignal,
+    llmConfig?: LLMConfig | null
   ): Promise<string> {
-    try {
-      const res = await authFetch(`${BASE_URL}/ai/chat`, {
-        method: 'POST',
-        body: JSON.stringify({
-          message,
-          hsk_level: hskLevel,
-          referenced_card_ids: activeCard ? [activeCard.id] : [],
-        }),
-        signal,
-      });
+    const res = await authFetch(`${BASE_URL}/ai/chat`, {
+      method: 'POST',
+      body: JSON.stringify({
+        message,
+        hsk_level: hskLevel,
+        card_id: activeCard?.id,
+        referenced_card_ids: activeCard ? [activeCard.id] : [],
+        llm_config: llmConfig,
+      }),
+      signal,
+    });
 
-      if (!res.ok) throw new Error('Stream request failed');
+    if (!res.ok) {
+      let errMessage = 'Stream request failed';
+      try {
+        const errJson = await res.json();
+        errMessage = errJson.message || errJson.error || errMessage;
+      } catch {
+        // ignore
+      }
+      throw new Error(errMessage);
+    }
 
-      const reader = res.body?.getReader();
-      const decoder = new TextDecoder();
-      let fullText = '';
+    const reader = res.body?.getReader();
+    const decoder = new TextDecoder('utf-8');
+    let fullText = '';
+    let buffer = '';
 
-      if (reader) {
+    if (reader) {
+      try {
         while (true) {
           const { done, value } = await reader.read();
           if (done) break;
-          const chunk = decoder.decode(value, { stream: true });
-          fullText += chunk;
-          onToken(chunk);
+          buffer += decoder.decode(value, { stream: true });
+
+          // SSE chunks separated by \n\n
+          const events = buffer.split('\n\n');
+          buffer = events.pop() || '';
+
+          for (const ev of events) {
+            const lines = ev.split('\n');
+            let eventType = 'message';
+            let dataStr = '';
+
+            for (const line of lines) {
+              if (line.startsWith('event: ')) {
+                eventType = line.substring(7).trim();
+              } else if (line.startsWith('data: ')) {
+                dataStr = line.substring(6).trim();
+              }
+            }
+
+            if (!dataStr) continue;
+
+            try {
+              const parsed = JSON.parse(dataStr);
+              if (eventType === 'message' && parsed.content) {
+                fullText += parsed.content;
+                onToken(parsed.content);
+              } else if (eventType === 'error') {
+                throw new Error(parsed.error || 'AI stream error');
+              }
+            } catch (e: any) {
+              if (eventType === 'error') throw e;
+            }
+          }
         }
-        return fullText;
+      } finally {
+        reader.releaseLock();
       }
-    } catch (err: any) {
-      if (err.name === 'AbortError') throw err;
-      // Fallback simulated intelligent response with realistic streaming chunks
+      return fullText;
     }
-
-    // Simulated Mao AI Tutor Response
-    const mockReply = generateMockChatResponse(message, activeCard, hskLevel);
-    const words = mockReply.split(' ');
-    let full = '';
-
-    for (let i = 0; i < words.length; i++) {
-      if (signal?.aborted) throw new DOMException('Aborted', 'AbortError');
-      const piece = (i === 0 ? '' : ' ') + words[i];
-      full += piece;
-      onToken(piece);
-      await new Promise((r) => setTimeout(r, 25 + Math.random() * 25));
-    }
-
-    return full;
+    return '';
   },
 
   async generateQuiz(hskLevel: HSKLevel = 1, count: number = 5): Promise<AIQuizQuestion[]> {
@@ -507,28 +535,32 @@ export const api = {
   },
 
   async testLLMConnection(config: LLMConfig): Promise<{ success: boolean; latencyMs: number; message: string }> {
+    const start = performance.now();
     try {
-      const start = performance.now();
       const res = await authFetch(`${BASE_URL}/user/test-llm`, {
         method: 'POST',
         body: JSON.stringify(config),
       });
       const latencyMs = Math.round(performance.now() - start);
-      if (!res.ok) {
-        const data = await res.json();
-        return { success: false, latencyMs, message: data.error || 'Connection failed' };
-      }
-      return { success: true, latencyMs, message: `Connected to ${config.model} successfully! (HTTP 200)` };
-    } catch {
-      // Simulated check
-      await new Promise((r) => setTimeout(r, 650));
-      if (!config.baseUrl || config.baseUrl.trim() === '') {
-        return { success: false, latencyMs: 650, message: 'Base URL is required' };
+      const data = await res.json();
+      if (!res.ok || data.success === false) {
+        return {
+          success: false,
+          latencyMs: data.latencyMs ?? latencyMs,
+          message: data.message || data.error || `HTTP ${res.status}: Connection failed`,
+        };
       }
       return {
         success: true,
-        latencyMs: 142,
-        message: `Successfully connected to ${config.provider} model "${config.model || 'default'}"! 🐱`,
+        latencyMs: data.latencyMs ?? latencyMs,
+        message: data.message || `Connected to ${config.model || 'model'} successfully!`,
+      };
+    } catch (err: any) {
+      const latencyMs = Math.round(performance.now() - start);
+      return {
+        success: false,
+        latencyMs,
+        message: err.message || 'Failed to connect to backend server',
       };
     }
   },
@@ -655,53 +687,6 @@ export const api = {
   },
 };
 
-function generateMockChatResponse(prompt: string, card: Card | null, level: HSKLevel): string {
-  const p = prompt.toLowerCase();
-
-  if (p.includes('grammar') || p.includes('explain') || p.includes('difference')) {
-    return `**🐱 猫老师 (Teacher Mao) Grammar Breakdown:**\n\n` +
-      `Great question! In **HSK ${level}**, grammar clarity is key.\n\n` +
-      (card ? `**Focus Word: ${card.character} (${card.pinyin})**\n` +
-      `- **English**: ${card.meaning_en}\n` +
-      `- **Indonesian**: ${card.meaning_id}\n\n` +
-      `**Key Structure:**\n` +
-      `> \`Subject + ${card.character} + Object / Predicate\`\n\n` +
-      `**Example Sentence:**\n` +
-      `- **Chinese**: ${card.example_sentences[0]?.cn || '我们一起学习汉语吧！'}\n` +
-      `- **Pinyin**: *${card.example_sentences[0]?.pinyin || 'Wǒmen yīqǐ xuéxí Hànyǔ ba!'}*\n` +
-      `- **Translation**: ${card.example_sentences[0]?.en || "Let's study Chinese together!"}\n`
-      : `When analyzing Mandarin sentence patterns, remember the golden rule:\n` +
-      `**[Time When] + [Subject] + [Prepositional phrase (At/With)] + [Verb] + [Object]**\n\n` +
-      `*Example:*\n` +
-      `> 我今天在图书馆看书。(Wǒ jīntiān zài túshūguǎn kànshū.) — *I am reading at the library today.*\n\n` +
-      `💡 **Pro Tip from Mao:** Practice saying the full sentence out loud three times to lock the rhythm in your memory!`);
-  }
-
-  if (p.includes('example') || p.includes('sentence')) {
-    return `**🐱 Here are 3 natural sentences for your practice:**\n\n` +
-      `1. **每天坚持学习半小时，进步会很大。**\n` +
-      `   - *Měitiān jiānchí xuéxí bàn xiǎoshí, jìnbù huì hěn dà.*\n` +
-      `   - English: If you persist in studying for half an hour every day, your progress will be huge.\n` +
-      `   - Indonesian: Jika tekun belajar setengah jam setiap hari, kemajuanmu akan sangat besar.\n\n` +
-      `2. **你觉得这个语法难不难？我觉得很有趣！**\n` +
-      `   - *Nǐ juéde zhège yǔfǎ nán bù nán? Wǒ juéde hěn yǒuqù!*\n` +
-      `   - English: Do you think this grammar is difficult? I find it very interesting!\n` +
-      `   - Indonesian: Menurutmu apakah tata bahasa ini sulit? Menurutku sangat menarik!\n\n` +
-      `3. **有不懂的地方，随时问猫老师哦！**\n` +
-      `   - *Yǒu bù dǒng de dìfang, suíshí wèn Māo lǎoshī ó!*\n` +
-      `   - English: Whenever there's something you don't understand, feel free to ask Teacher Mao anytime!\n` +
-      `   - Indonesian: Kalau ada bagian yang tidak kamu pahami, tanyakan kapan saja pada Guru Mao ya!`;
-  }
-
-  return `**🐱 猫老师 (Teacher Mao AI Companion)**\n\n` +
-    `Hello there, esteemed scholar! I am your Mandarin learning companion.\n\n` +
-    `I can help you with:\n` +
-    `- **Tone analysis and pronunciation tips** (声调发音技巧)\n` +
-    `- **Grammar patterns and nuance comparisons** (例如: *会 vs 能 vs 可以*)\n` +
-    `- **Interactive situational dialogues** (情景对话练习)\n` +
-    `- **HSK 1–6 test preparation and mnemonic tricks** (记忆口诀)\n\n` +
-    `What would you like to explore next? Feel free to ask or pick one of the quick prompts below! 🐾`;
-}
 
 function generateMockQuizQuestions(_level: HSKLevel, count: number): AIQuizQuestion[] {
   const all: AIQuizQuestion[] = [

@@ -13,9 +13,9 @@ import {
   ArrowRight,
   TrendingUp,
   Calendar,
-  Sparkles,
   Zap,
   BookOpen,
+  MessageSquare,
 } from 'lucide-react';
 
 interface DashboardProps {
@@ -115,7 +115,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 onClick={onNavigateToChat}
                 className="w-full sm:w-auto min-h-[44px] px-4 py-2.5 rounded-2xl bg-black/25 hover:bg-black/40 text-white font-bold text-xs sm:text-sm border border-temple-gold-400/40 backdrop-blur-sm transition-all active:scale-95 flex items-center justify-center gap-2 font-chinese"
               >
-                <Sparkles size={15} className="text-temple-gold-300" />
+                <MessageSquare size={15} className="text-temple-gold-300" />
                 <span>咨询猫导师 · Tutor</span>
               </button>
             </div>
@@ -305,7 +305,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               className="w-full min-h-[44px] py-2.5 px-4 rounded-2xl bg-temple-paper-50 dark:bg-temple-night-800 hover:bg-temple-paper-200 dark:hover:bg-temple-night-700 text-temple-paper-900 dark:text-temple-night-50 font-semibold text-xs sm:text-sm border border-temple-paper-200 dark:border-temple-night-700 flex items-center justify-between transition-all active:scale-[0.98]"
             >
               <div className="flex items-center gap-2">
-                <Sparkles size={16} className="text-temple-gold-500" />
+                <MessageSquare size={16} className="text-temple-gold-500" />
                 <span>Mao AI Tutor · 猫老师</span>
               </div>
               <ArrowRight size={16} />

@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { useApp } from '../context/AppContext';
 import {
   X,
-  Sparkles,
   Mail,
   Lock,
   Eye,
@@ -344,7 +343,7 @@ export const AuthModal: React.FC = () => {
             onClick={loginGuest}
             className="inline-flex items-center gap-1.5 min-h-[36px] px-3 py-1 text-xs font-bold text-temple-gold-700 dark:text-temple-gold-400 hover:underline"
           >
-            <Sparkles size={13} />
+            <UserIcon size={13} />
             <span>Continue as Guest Pilgrim (Instant Access)</span>
           </button>
         </div>

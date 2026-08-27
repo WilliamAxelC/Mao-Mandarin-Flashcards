@@ -12,7 +12,7 @@ import {
   Globe,
   User as UserIcon,
   LogOut,
-  Sparkles,
+  LogIn,
   Eye,
   EyeOff,
   BookOpen,
@@ -33,6 +33,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, onTabChange }) => {
     updateSettings,
     showPinyin,
     togglePinyin,
+    cycleHanziSize,
     user,
     openAuthModal,
     logout,
@@ -126,6 +127,20 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, onTabChange }) => {
             >
               {showPinyin ? <Eye size={13} className="text-temple-gold-500" /> : <EyeOff size={13} />}
               <span className="font-chinese font-bold ml-1">{showPinyin ? '拼' : '汉'}</span>
+            </button>
+
+            {/* Hanzi Font Size Stepper (字 S / L / XL) */}
+            <button
+              type="button"
+              onClick={cycleHanziSize}
+              aria-label={`Adjust Mandarin character font size (current: ${settings.hanziSize || 'large'})`}
+              title={`Adjust Hanzi Font Size (Current: ${settings.hanziSize || 'large'})`}
+              className="flex items-center justify-center min-w-[36px] min-h-[36px] sm:min-w-[40px] sm:min-h-[40px] px-2 py-1.5 rounded-xl bg-temple-paper-100 hover:bg-temple-paper-200 dark:bg-temple-night-900 dark:hover:bg-temple-night-800 text-temple-paper-700 dark:text-temple-night-300 text-xs font-bold border border-temple-paper-200 dark:border-temple-night-800 transition-colors focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none active:scale-[0.98] whitespace-nowrap"
+            >
+              <span className="font-chinese font-black text-sm text-temple-gold-600 dark:text-temple-gold-400">字</span>
+              <span className="font-mono text-[10px] ml-1 opacity-80 uppercase">
+                {settings.hanziSize === 'standard' ? 'S' : settings.hanziSize === 'huge' ? 'XL' : 'L'}
+              </span>
             </button>
 
             {/* Streak pill */}
@@ -224,7 +239,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, onTabChange }) => {
                 onClick={openAuthModal}
                 className="flex items-center justify-center min-h-[36px] sm:min-h-[40px] px-2.5 sm:px-3 py-1.5 rounded-xl bg-gradient-to-r from-temple-red-600 to-temple-red-700 hover:from-temple-red-700 hover:to-temple-red-800 text-white text-xs font-bold shadow-sm shadow-temple-red-600/30 active:scale-95 transition-all whitespace-nowrap"
               >
-                <Sparkles size={12} />
+                <LogIn size={13} />
                 <span className="ml-1">Sign In</span>
               </button>
             )}

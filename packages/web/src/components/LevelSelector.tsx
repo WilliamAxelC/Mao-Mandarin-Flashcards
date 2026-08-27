@@ -1,7 +1,7 @@
 import React from 'react';
 import { CardDirection, HSK_LEVELS, HSKLevel } from '@mao/shared';
 import { HSK_DESCRIPTIONS } from '../lib/mockData';
-import { ArrowLeftRight, Sparkles, Layers } from 'lucide-react';
+import { ArrowLeftRight, Scroll, Layers } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
 interface LevelSelectorProps {
@@ -106,7 +106,7 @@ export const LevelSelector: React.FC<LevelSelectorProps> = ({
       {/* Level Info Banner */}
       <div className="flex items-center justify-between px-3.5 sm:px-4 py-2 bg-gradient-to-r from-temple-gold-500/10 via-temple-red-500/5 to-transparent dark:from-temple-gold-950/30 dark:via-temple-red-950/10 rounded-xl border border-temple-gold-500/30 dark:border-temple-gold-500/20 text-xs">
         <div className="flex items-center gap-2">
-          <Sparkles size={14} className="text-temple-gold-500" />
+          <Scroll size={14} className="text-temple-gold-500" />
           <span className="font-semibold text-temple-paper-900 dark:text-temple-night-100">
             {currentLevelInfo.title}
           </span>

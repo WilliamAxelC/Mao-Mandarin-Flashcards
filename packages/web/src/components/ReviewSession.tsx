@@ -8,7 +8,7 @@ import { useApp } from '../context/AppContext';
 import { useAudio } from '../hooks/useAudio';
 import {
   RotateCcw,
-  Sparkles,
+  Eye,
   CheckCircle2,
   Brain,
   MessageSquare,
@@ -471,7 +471,7 @@ export const ReviewSession: React.FC<ReviewSessionProps> = ({
             aria-label="Show Answer. Press Space to flip."
             className="w-full min-h-[52px] py-3.5 sm:py-4 rounded-2xl bg-gradient-to-r from-temple-red-600 via-temple-red-500 to-temple-gold-600 text-white font-bold text-sm sm:text-base shadow-temple-md shadow-temple-red-600/30 hover:shadow-temple-lg active:scale-[0.98] focus-visible:ring-2 focus-visible:ring-temple-gold-400 focus-visible:outline-none transition-all flex items-center justify-center gap-2"
           >
-            <Sparkles size={18} />
+            <Eye size={18} />
             <span className="font-chinese font-bold">揭晓答案 · Show Answer</span>
             <kbd className="hidden sm:inline-block ml-2 px-2 py-0.5 rounded bg-black/20 text-xs font-mono font-normal">
               Space

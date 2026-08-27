@@ -31,3 +31,7 @@ export const RATING_SCORES = {
   EASY: 5,
 } as const;
 export type RatingScore = typeof RATING_SCORES[keyof typeof RATING_SCORES];
+
+export const HANZI_SIZES = ['standard', 'large', 'huge'] as const;
+export type HanziSize = typeof HANZI_SIZES[number];
+

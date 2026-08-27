@@ -3,13 +3,14 @@ import { Card, HSKLevel, HSK_LEVELS, VocabWordItem } from '@mao/shared';
 import { api } from '../lib/api';
 import { useApp } from '../context/AppContext';
 import { AudioButton } from '../components/AudioButton';
+import { HanziTooltip, HanziText } from '../components/HanziTooltip';
 import { getPinyinTone, getToneColorClass, splitPinyinSyllables } from '../lib/utils';
 import { HSK_DESCRIPTIONS } from '../lib/mockData';
 import {
   BookOpen,
   Search,
   Clock,
-  Sparkles,
+  BookMarked,
   Layers,
   ChevronLeft,
   ChevronRight,
@@ -226,7 +227,7 @@ export const VocabPage: React.FC<VocabPageProps> = ({
 
           {/* Quick Level Information */}
           <div className="flex items-center gap-3 bg-temple-paper-50 dark:bg-temple-night-800/80 px-3.5 py-2 rounded-2xl border border-temple-gold-500/30 text-xs shrink-0 self-start md:self-auto">
-            <Sparkles size={16} className="text-temple-gold-500 shrink-0" />
+            <BookMarked size={16} className="text-temple-gold-500 shrink-0" />
             <div>
               <span className="font-bold text-temple-paper-900 dark:text-temple-night-100">
                 HSK {selectedLevel}: {levelInfo.title}
@@ -472,12 +473,20 @@ export const VocabPage: React.FC<VocabPageProps> = ({
                 {/* Top Row: Character, Pinyin, Audio, Status Badge */}
                 <div className="flex items-start justify-between gap-3">
                   <div className="flex items-start gap-3">
-                    {/* Hanzi */}
+                    {/* Hanzi with Hover Tooltip */}
                     <div className="space-y-1">
                       <div className="flex items-center gap-2">
-                        <span className="text-3xl sm:text-4xl font-extrabold text-temple-paper-900 dark:text-temple-night-50 font-chinese leading-none">
-                          {card.character}
-                        </span>
+                        <HanziTooltip
+                          text={card.character}
+                          pinyin={card.pinyin}
+                          meaning_en={card.meaning_en}
+                          meaning_id={card.meaning_id}
+                          hsk_level={card.hsk_level}
+                        >
+                          <span className="text-3xl sm:text-5xl font-extrabold text-temple-paper-950 dark:text-temple-night-50 font-chinese leading-none">
+                            {card.character}
+                          </span>
+                        </HanziTooltip>
                         <AudioButton text={card.character} size="sm" variant="subtle" />
                       </div>
 
@@ -573,8 +582,8 @@ export const VocabPage: React.FC<VocabPageProps> = ({
                             className="bg-temple-paper-50 dark:bg-temple-night-950 p-2.5 rounded-xl border border-temple-paper-200/60 dark:border-temple-night-800 space-y-1"
                           >
                             <div className="flex items-center justify-between">
-                              <p className="font-chinese font-bold text-sm text-temple-paper-900 dark:text-temple-night-100">
-                                {ex.cn}
+                              <p className="font-chinese font-bold text-sm sm:text-base text-temple-paper-900 dark:text-temple-night-100">
+                                <HanziText text={ex.cn} />
                               </p>
                               <AudioButton text={ex.cn} size="sm" variant="ghost" />
                             </div>

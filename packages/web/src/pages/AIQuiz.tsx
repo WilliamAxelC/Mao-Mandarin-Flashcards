@@ -4,12 +4,12 @@ import { AIQuizQuestion, HSK_LEVELS, HSKLevel } from '@mao/shared';
 import { api } from '../lib/api';
 import { MaoMascot } from '../components/MaoMascot';
 import { AudioButton } from '../components/AudioButton';
+import { HanziText } from '../components/HanziTooltip';
 import { useApp } from '../context/AppContext';
 import {
   Brain,
   CheckCircle2,
   XCircle,
-  Sparkles,
   ArrowRight,
   Flame,
   RotateCcw,
@@ -251,8 +251,8 @@ export const AIQuiz: React.FC<AIQuizProps> = ({
 
           {/* Question Text */}
           <div className="text-center py-3 sm:py-4 space-y-2">
-            <h3 className="font-chinese text-xl sm:text-3xl font-bold text-temple-paper-950 dark:text-temple-night-50 leading-relaxed">
-              {currentQ.question}
+            <h3 className="font-chinese text-2xl sm:text-3xl font-bold text-temple-paper-950 dark:text-temple-night-50 leading-relaxed">
+              <HanziText text={currentQ.question} />
             </h3>
             {currentQ.pinyin && (
               <div className="flex items-center justify-center gap-2 text-xs sm:text-sm text-temple-gold-700 dark:text-temple-gold-400 font-medium">
@@ -278,18 +278,15 @@ export const AIQuiz: React.FC<AIQuizProps> = ({
               if (isSelected && !isAnswerSubmitted) {
                 btnStyle =
                   'bg-temple-gold-500/10 dark:bg-temple-gold-950/60 border-temple-gold-500 text-temple-gold-900 dark:text-temple-gold-200 shadow-sm';
-              }
-
-              if (isAnswerSubmitted) {
+              } else if (isAnswerSubmitted) {
                 if (isRightAnswer) {
                   btnStyle =
-                    'bg-temple-jade-500/20 dark:bg-temple-jade-950/60 border-temple-jade-500 text-temple-jade-900 dark:text-temple-jade-200 font-bold';
+                    'bg-temple-jade-500/15 dark:bg-temple-jade-950/60 border-temple-jade-500 text-temple-jade-800 dark:text-temple-jade-200 font-bold';
                 } else if (isSelected && !isRightAnswer) {
                   btnStyle =
-                    'bg-temple-red-500/20 dark:bg-temple-red-950/60 border-temple-red-500 text-temple-red-900 dark:text-temple-red-200 line-through';
+                    'bg-temple-red-500/15 dark:bg-temple-red-950/60 border-temple-red-500 text-temple-red-800 dark:text-temple-red-200';
                 } else {
-                  btnStyle =
-                    'bg-temple-paper-50 dark:bg-temple-night-800/40 border-temple-paper-200 dark:border-temple-night-800 text-temple-paper-400 opacity-60';
+                  btnStyle = 'opacity-50 border-temple-paper-200 dark:border-temple-night-800 text-temple-paper-500';
                 }
               }
 
@@ -299,24 +296,24 @@ export const AIQuiz: React.FC<AIQuizProps> = ({
                   type="button"
                   onClick={() => handleSelectOption(opt)}
                   disabled={isAnswerSubmitted}
-                  className={`min-h-[48px] p-3.5 sm:p-4 rounded-2xl border-2 text-left font-medium text-sm transition-all duration-200 flex items-center justify-between gap-3 ${btnStyle}`}
+                  className={`min-h-[52px] p-3.5 sm:p-4 rounded-2xl border-2 text-left font-chinese font-semibold text-sm sm:text-base flex items-center justify-between gap-2 transition-all active:scale-[0.98] ${btnStyle}`}
                 >
-                  <span className="font-chinese text-sm sm:text-base font-semibold">{opt}</span>
+                  <span className="leading-snug">{opt}</span>
                   {isAnswerSubmitted && isRightAnswer && (
-                    <CheckCircle2 size={18} className="text-temple-jade-500 shrink-0" />
+                    <CheckCircle2 size={18} className="text-temple-jade-600 dark:text-temple-jade-400 shrink-0" />
                   )}
                   {isAnswerSubmitted && isSelected && !isRightAnswer && (
-                    <XCircle size={18} className="text-temple-red-500 shrink-0" />
+                    <XCircle size={18} className="text-temple-red-600 dark:text-temple-red-400 shrink-0" />
                   )}
                 </button>
               );
             })}
           </div>
 
-          {/* Explanation Box on Answer Submission */}
-          {isAnswerSubmitted && (
+          {/* Explanation Accordion on Answer Submit */}
+          {isAnswerSubmitted && currentQ.explanation && (
             <div
-              className={`p-3.5 sm:p-4 rounded-2xl border text-sm space-y-2 animate-fadeIn ${
+              className={`p-4 rounded-2xl border-2 space-y-1.5 animate-fadeIn text-xs sm:text-sm ${
                 isCorrect
                   ? 'bg-temple-jade-50/90 dark:bg-temple-jade-950/40 border-temple-jade-300 dark:border-temple-jade-900/60 text-temple-jade-950 dark:text-temple-jade-200'
                   : 'bg-temple-gold-50/90 dark:bg-temple-gold-950/40 border-temple-gold-300 dark:border-temple-gold-900/60 text-temple-gold-950 dark:text-temple-gold-200'
@@ -327,7 +324,7 @@ export const AIQuiz: React.FC<AIQuizProps> = ({
                 <span>{isCorrect ? 'Correct! 🐱 答对！' : 'Sanctuary Note · 解析:'}</span>
               </div>
               <p className="leading-relaxed text-xs sm:text-sm">
-                {currentQ.explanation}
+                <HanziText text={currentQ.explanation} />
               </p>
             </div>
           )}
@@ -341,7 +338,7 @@ export const AIQuiz: React.FC<AIQuizProps> = ({
                 disabled={!selectedOption}
                 className="w-full min-h-[48px] py-3.5 rounded-2xl bg-gradient-to-r from-temple-red-600 to-temple-red-700 hover:from-temple-red-700 hover:to-temple-red-800 text-white font-bold text-sm sm:text-base shadow-temple-md shadow-temple-red-600/25 active:scale-[0.98] transition-all disabled:opacity-40 disabled:cursor-not-allowed flex items-center justify-center gap-2"
               >
-                <Sparkles size={18} />
+                <CheckCircle2 size={18} />
                 <span className="font-chinese font-bold">呈交答案 · Submit Answer</span>
               </button>
             ) : (

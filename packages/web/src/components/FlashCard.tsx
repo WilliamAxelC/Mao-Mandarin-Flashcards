@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Card } from '@mao/shared';
 import { AudioButton } from './AudioButton';
+import { HanziTooltip, HanziText } from './HanziTooltip';
 import { useApp } from '../context/AppContext';
 import { getPinyinTone, getToneColorClass, splitPinyinSyllables } from '../lib/utils';
 import {
@@ -9,7 +10,6 @@ import {
   BookOpen,
   ChevronDown,
   ChevronUp,
-  Sparkles,
   RotateCw,
   ZoomIn,
   ZoomOut,
@@ -47,9 +47,9 @@ export const FlashCard: React.FC<FlashCardProps> = ({
   const secondaryLangLabel = targetLang === 'id' ? 'EN' : 'ID';
 
   const hanziSizeClasses = {
-    normal: 'text-5xl sm:text-6xl',
-    large: 'text-6xl sm:text-7xl',
-    xlarge: 'text-7xl sm:text-8xl',
+    normal: 'text-6xl sm:text-7xl',
+    large: 'text-7xl sm:text-8xl',
+    xlarge: 'text-8xl sm:text-9xl',
   };
 
   const isCNFront = direction === 'cn_to_target';
@@ -83,7 +83,7 @@ export const FlashCard: React.FC<FlashCardProps> = ({
             onFlip();
           }
         }}
-        className={`relative w-full min-h-[350px] sm:min-h-[420px] md:min-h-[460px] rounded-3xl transition-transform duration-500 transform-style-3d cursor-pointer focus-visible:ring-4 focus-visible:ring-temple-red-500/50 focus-visible:outline-none ${
+        className={`relative w-full min-h-[360px] sm:min-h-[430px] md:min-h-[470px] rounded-3xl transition-transform duration-500 transform-style-3d cursor-pointer focus-visible:ring-4 focus-visible:ring-temple-red-500/50 focus-visible:outline-none ${
           isFlipped ? 'rotate-y-180' : ''
         }`}
       >
@@ -146,7 +146,7 @@ export const FlashCard: React.FC<FlashCardProps> = ({
           <div className="flex flex-col items-center justify-center my-auto py-6 sm:py-8 text-center">
             {isCNFront ? (
               // CN Front
-              <div className="space-y-3 sm:space-y-4">
+              <div className="space-y-3 sm:space-y-4" onClick={(e) => e.stopPropagation()}>
                 <div
                   className={`font-chinese font-black text-temple-paper-950 dark:text-temple-night-50 tracking-wider transition-all duration-200 ${
                     hanziSizeClasses[fontSizeLevel]
@@ -209,10 +209,18 @@ export const FlashCard: React.FC<FlashCardProps> = ({
           {/* Back Top Header */}
           <div className="flex items-start justify-between pb-3 border-b border-temple-paper-200 dark:border-temple-night-800">
             <div className="flex items-baseline gap-3">
-              <span className="font-chinese text-3xl sm:text-5xl font-black text-temple-paper-950 dark:text-temple-night-50">
-                {card.character}
-              </span>
-              <div className="text-base sm:text-xl font-semibold">
+              <HanziTooltip
+                text={card.character}
+                pinyin={card.pinyin}
+                meaning_en={card.meaning_en}
+                meaning_id={card.meaning_id}
+                hsk_level={card.hsk_level}
+              >
+                <span className="font-chinese text-4xl sm:text-6xl font-black text-temple-paper-950 dark:text-temple-night-50">
+                  {card.character}
+                </span>
+              </HanziTooltip>
+              <div className="text-lg sm:text-2xl font-semibold">
                 {renderColoredPinyin(card.pinyin)}
               </div>
             </div>
@@ -243,7 +251,7 @@ export const FlashCard: React.FC<FlashCardProps> = ({
           {card.example_sentences && card.example_sentences.length > 0 && (
             <div className="space-y-2 my-2">
               <div className="text-xs font-bold uppercase tracking-wider text-temple-paper-500 dark:text-temple-night-400 flex items-center gap-1.5 font-chinese">
-                <Sparkles size={12} className="text-temple-gold-500" />
+                <BookOpen size={13} className="text-temple-gold-500" />
                 <span>例句 · Example Sentences ({card.example_sentences.length})</span>
               </div>
               <div className="space-y-2 max-h-40 sm:max-h-48 overflow-y-auto pr-1">
@@ -253,8 +261,8 @@ export const FlashCard: React.FC<FlashCardProps> = ({
                     className="p-2.5 sm:p-3 rounded-xl bg-temple-paper-50/80 dark:bg-temple-night-800/80 border border-temple-paper-200 dark:border-temple-night-700 text-sm space-y-1 group"
                   >
                     <div className="flex items-start justify-between gap-2">
-                      <div className="font-chinese text-sm sm:text-base font-semibold text-temple-paper-900 dark:text-temple-night-100">
-                        {ex.cn}
+                      <div className="font-chinese text-base sm:text-lg font-semibold text-temple-paper-900 dark:text-temple-night-100">
+                        <HanziText text={ex.cn} />
                       </div>
                       <AudioButton text={ex.cn} size="sm" variant="ghost" className="opacity-80 group-hover:opacity-100" />
                     </div>

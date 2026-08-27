@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { TargetLanguage, TTSProvider } from '@mao/shared';
+import { HanziSize, TargetLanguage, TTSProvider } from '@mao/shared';
 import { useApp } from '../context/AppContext';
 import { api } from '../lib/api';
 import { MaoMascot } from '../components/MaoMascot';
@@ -15,7 +15,6 @@ import {
   Loader2,
   Eye,
   EyeOff,
-  Sparkles,
   Save,
   RotateCcw,
   Smartphone,
@@ -23,6 +22,8 @@ import {
   WifiOff,
   Trash2,
   RefreshCw,
+  Type,
+  Zap,
 } from 'lucide-react';
 
 export const Settings: React.FC = () => {
@@ -35,6 +36,7 @@ export const Settings: React.FC = () => {
   const [autoPlayAudio, setAutoPlayAudio] = useState<boolean>(settings.autoPlayAudio);
   const [dailyNewLimit, setDailyNewLimit] = useState<number>(settings.dailyNewLimit);
   const [dailyReviewLimit, setDailyReviewLimit] = useState<number>(settings.dailyReviewLimit);
+  const [hanziSize, setHanziSize] = useState<HanziSize>(settings.hanziSize || 'large');
 
   // LLM Config state
   const [llmProvider, setLlmProvider] = useState(settings.llmConfig.provider);
@@ -112,6 +114,7 @@ export const Settings: React.FC = () => {
       autoPlayAudio,
       dailyNewLimit,
       dailyReviewLimit,
+      hanziSize,
       llmConfig: {
         provider: llmProvider,
         baseUrl,
@@ -401,6 +404,60 @@ export const Settings: React.FC = () => {
               </span>
             </button>
           </div>
+
+          {/* Hanzi Font Size Scale Control */}
+          <div className="pt-3 border-t border-temple-paper-200 dark:border-temple-night-800 space-y-2">
+            <div className="flex items-center justify-between">
+              <label className="text-xs font-semibold text-temple-paper-700 dark:text-temple-night-300 flex items-center gap-1.5 font-chinese">
+                <Type size={14} className="text-temple-gold-500" />
+                <span>Mandarin Hanzi Font Size · 汉字字号调节</span>
+              </label>
+              <span className="text-[11px] font-mono text-temple-gold-700 dark:text-temple-gold-400 font-bold">
+                {hanziSize === 'standard' ? 'Standard (100%)' : hanziSize === 'huge' ? 'Extra Large (135%)' : 'Large (115% - Recommended)'}
+              </span>
+            </div>
+
+            <div className="grid grid-cols-3 gap-2">
+              <button
+                type="button"
+                onClick={() => setHanziSize('standard')}
+                className={`py-2.5 px-3 rounded-xl text-xs font-semibold border-2 transition-all flex flex-col items-center gap-0.5 ${
+                  hanziSize === 'standard'
+                    ? 'border-temple-red-500 bg-temple-red-500/10 text-temple-red-700 dark:text-temple-red-300 font-bold'
+                    : 'border-temple-paper-200 dark:border-temple-night-700 hover:border-temple-gold-400'
+                }`}
+              >
+                <span className="font-chinese text-base">标准 (100%)</span>
+                <span className="text-[10px] opacity-75">Standard</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setHanziSize('large')}
+                className={`py-2.5 px-3 rounded-xl text-xs font-semibold border-2 transition-all flex flex-col items-center gap-0.5 ${
+                  hanziSize === 'large'
+                    ? 'border-temple-red-500 bg-temple-red-500/10 text-temple-red-700 dark:text-temple-red-300 font-bold'
+                    : 'border-temple-paper-200 dark:border-temple-night-700 hover:border-temple-gold-400'
+                }`}
+              >
+                <span className="font-chinese text-lg font-bold">大号 (115%)</span>
+                <span className="text-[10px] opacity-75">Large (Default)</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setHanziSize('huge')}
+                className={`py-2.5 px-3 rounded-xl text-xs font-semibold border-2 transition-all flex flex-col items-center gap-0.5 ${
+                  hanziSize === 'huge'
+                    ? 'border-temple-red-500 bg-temple-red-500/10 text-temple-red-700 dark:text-temple-red-300 font-bold'
+                    : 'border-temple-paper-200 dark:border-temple-night-700 hover:border-temple-gold-400'
+                }`}
+              >
+                <span className="font-chinese text-xl font-black">特大 (135%)</span>
+                <span className="text-[10px] opacity-75">Extra Large</span>
+              </button>
+            </div>
+          </div>
         </div>
 
         {/* 3. Study & Spaced Repetition Limits */}
@@ -556,7 +613,7 @@ export const Settings: React.FC = () => {
               {testingConnection ? (
                 <Loader2 size={14} className="animate-spin text-temple-gold-500" />
               ) : (
-                <Sparkles size={14} className="text-temple-gold-500" />
+                <Zap size={14} className="text-temple-gold-500" />
               )}
               <span>{testingConnection ? 'Testing Connection...' : 'Test Connection · 测试连接'}</span>
             </button>
@@ -581,7 +638,7 @@ export const Settings: React.FC = () => {
         {/* Bottom Prominent Save Banner for Mobile & Desktop */}
         <div className="p-4 sm:p-5 rounded-3xl bg-temple-paper-100/90 dark:bg-temple-night-900/90 border-2 border-temple-gold-500/30 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-lg">
           <div className="flex items-center gap-2 text-xs font-semibold text-temple-paper-700 dark:text-temple-night-300">
-            <Sparkles size={14} className="text-temple-gold-500" />
+            <CheckCircle2 size={14} className="text-temple-gold-500" />
             <span>Ready to apply sanctuary configuration adjustments?</span>
           </div>
           <button

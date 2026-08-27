@@ -65,23 +65,23 @@ export interface ChatMessageParam {
 }
 
 /**
- * Stream chat completions from LLM provider (OpenAI, Mistral, Ollama, or Fallback Mock)
+ * Stream chat completions from LLM provider (OpenAI, Mistral, OpenRouter, DeepSeek, Ollama, etc.)
  */
 export async function* streamChatCompletions(
   messages: ChatMessageParam[],
   config?: LLMConfig | null,
   signal?: AbortSignal
 ): AsyncGenerator<string, void, unknown> {
-  const provider = config?.provider || (process.env.OPENAI_API_KEY ? 'openai' : 'mock');
-  const apiKey = config?.apiKey || process.env.OPENAI_API_KEY || process.env.MISTRAL_API_KEY;
-  const baseUrl = config?.baseUrl || (
+  const provider = config?.provider || 'openai';
+  const apiKey = (config?.apiKey?.trim()) || process.env.OPENAI_API_KEY || process.env.MISTRAL_API_KEY || '';
+  const baseUrl = (config?.baseUrl?.trim()) || (
     provider === 'mistral'
       ? 'https://api.mistral.ai/v1'
       : provider === 'ollama'
       ? 'http://localhost:11434/v1'
       : 'https://api.openai.com/v1'
   );
-  const model = config?.model || (
+  const model = (config?.model?.trim()) || (
     provider === 'mistral'
       ? 'mistral-small-latest'
       : provider === 'ollama'
@@ -89,11 +89,11 @@ export async function* streamChatCompletions(
       : 'gpt-4o-mini'
   );
 
-  // If no external key or mock requested, yield simulated intelligent tutor response
-  if (provider === 'mock' || (!apiKey && provider !== 'ollama')) {
-    const lastUserMessage = [...messages].reverse().find((m) => m.role === 'user')?.content || '';
-    yield* simulateTutorResponse(lastUserMessage);
-    return;
+  // Require API key for cloud providers
+  if (!apiKey && provider !== 'ollama') {
+    throw new Error(
+      'LLM API Key is required. Please go to Settings (设置) → Custom AI Tutor Configuration to configure your OpenAI, Mistral, DeepSeek, or OpenRouter API key.'
+    );
   }
 
   // Validate URL to prevent SSRF
@@ -123,12 +123,31 @@ export async function* streamChatCompletions(
   });
 
   if (!response.ok) {
-    const errText = await response.text();
-    throw new Error(`LLM request failed (${response.status}): ${errText}`);
+    let errorDetail = response.statusText;
+    try {
+      const errJson: any = await response.json();
+      errorDetail = errJson?.error?.message || errJson?.message || JSON.stringify(errJson);
+    } catch {
+      try {
+        errorDetail = await response.text();
+      } catch {
+        // ignore
+      }
+    }
+
+    if (response.status === 401) {
+      throw new Error(`Invalid API key (HTTP 401 Unauthorized): ${errorDetail}`);
+    } else if (response.status === 404) {
+      throw new Error(`Model "${model}" not found (HTTP 404): ${errorDetail}`);
+    } else if (response.status === 429) {
+      throw new Error(`Rate limit or quota exceeded (HTTP 429): ${errorDetail}`);
+    } else {
+      throw new Error(`LLM request failed (HTTP ${response.status}): ${errorDetail}`);
+    }
   }
 
   if (!response.body) {
-    throw new Error('No response body received from LLM provider.');
+    throw new Error('No response stream received from LLM provider.');
   }
 
   const reader = response.body.getReader();
@@ -161,53 +180,13 @@ export async function* streamChatCompletions(
               yield delta;
             }
           } catch {
-            // Ignore parse errors on incomplete frames
+            // Ignore parse errors on incomplete chunk splits
           }
         }
       }
     }
   } finally {
     reader.releaseLock();
-  }
-}
-
-/**
- * Intelligent simulated tutor response when offline or no API key is provided
- */
-async function* simulateTutorResponse(prompt: string): AsyncGenerator<string, void, unknown> {
-  const p = prompt.toLowerCase();
-  let responseText = '';
-
-  if (p.includes('你好') || p.includes('hello') || p.includes('hi') || p.includes('halo')) {
-    responseText =
-      `**你好！(Nǐ hǎo!) I am your Mao Mandarin AI tutor! 🐱**\n\n` +
-      `How can I help you practice your Mandarin today? We can practice conversations, explore grammar points, review flashcard vocabulary, or test your tone pronunciation!`;
-  } else if (p.includes('grammar') || p.includes('tata bahasa') || p.includes('虽然') || p.includes('是')) {
-    responseText =
-      `**Great grammar question! 📚**\n\n` +
-      `In Mandarin, one essential structure is **虽然...但是... (suīrán... dànshì...)** meaning "although... but...":\n` +
-      `- **Sentence**: 虽然学汉语很难，但是很有意思。\n` +
-      `- **Pinyin**: Suīrán xué Hànyǔ hěn nán, dànshì hěn yǒuyìsi.\n` +
-      `- **English**: Although learning Chinese is difficult, it is very interesting.\n` +
-      `- **Indonesian**: Meskipun belajar bahasa Mandarin sulit, tetapi sangat menarik.\n\n` +
-      `Would you like to try making a sentence with this pattern?`;
-  } else {
-    responseText =
-      `**很好！(Hěn hǎo! - Very good!) 🐾**\n\n` +
-      `You mentioned: "${prompt}".\n\n` +
-      `Here is how we can say that in natural Mandarin:\n` +
-      `- **Chinese**: 我们可以一起练习这个词汇和语法！\n` +
-      `- **Pinyin**: Wǒmen kěyǐ yìqǐ liànxí zhè ge cíhuì hé yǔfǎ!\n` +
-      `- **English**: We can practice this vocabulary and grammar together!\n` +
-      `- **Indonesian**: Kita bisa berlatih kosakata dan tata bahasa ini bersama!\n\n` +
-      `Keep up the fantastic effort! 加油 (Jiāyóu)! 🚀`;
-  }
-
-  // Stream word by word with brief delays
-  const words = responseText.split(' ');
-  for (let i = 0; i < words.length; i++) {
-    yield (i === 0 ? '' : ' ') + words[i];
-    await new Promise((resolve) => setTimeout(resolve, 20));
   }
 }
 
@@ -306,20 +285,35 @@ export async function generateContextualSentence(
 }
 
 /**
- * Test connectivity and latency of an external LLM endpoint
+ * Test connectivity, authentication, and latency of an external LLM endpoint
  */
 export async function testLLMConnectionService(
   config: LLMConfig
 ): Promise<{ success: boolean; latencyMs: number; message: string }> {
   const start = performance.now();
   const provider = config.provider || 'openai';
-  const baseUrl = config.baseUrl?.trim() || '';
+  const baseUrl = config.baseUrl?.trim() || (
+    provider === 'mistral'
+      ? 'https://api.mistral.ai/v1'
+      : provider === 'ollama'
+      ? 'http://localhost:11434/v1'
+      : 'https://api.openai.com/v1'
+  );
+  const apiKey = config.apiKey?.trim() || '';
+  const model = config.model?.trim() || (
+    provider === 'mistral'
+      ? 'mistral-small-latest'
+      : provider === 'ollama'
+      ? 'llama3'
+      : 'gpt-4o-mini'
+  );
 
-  if ((provider as string) === 'mock') {
+  // Require API key for all cloud providers
+  if (!apiKey && provider !== 'ollama') {
     return {
-      success: true,
-      latencyMs: 45,
-      message: 'Simulated LLM connection successful! 🐱',
+      success: false,
+      latencyMs: 0,
+      message: `API Key is required to test ${provider.toUpperCase()} connection. Please enter your API key.`,
     };
   }
 
@@ -337,42 +331,87 @@ export async function testLLMConnectionService(
   }
 
   try {
-    const endpoint = `${baseUrl.replace(/\/+$/, '')}/models`;
-    const headers: Record<string, string> = {};
-    if (config.apiKey) {
-      headers['Authorization'] = `Bearer ${config.apiKey}`;
+    const endpoint = `${baseUrl.replace(/\/+$/, '')}/chat/completions`;
+    const headers: Record<string, string> = {
+      'Content-Type': 'application/json',
+    };
+
+    if (apiKey) {
+      headers['Authorization'] = `Bearer ${apiKey}`;
     }
 
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 8000);
+    const timeout = setTimeout(() => controller.abort(), 9000);
 
+    // Send a lightweight 1-token test prompt to verify credentials and model access
     const res = await fetch(endpoint, {
-      method: 'GET',
+      method: 'POST',
       headers,
+      body: JSON.stringify({
+        model,
+        messages: [{ role: 'user', content: 'hi' }],
+        max_tokens: 1,
+      }),
       signal: controller.signal,
     });
     clearTimeout(timeout);
 
     const latencyMs = Math.round(performance.now() - start);
+
     if (res.ok) {
       return {
         success: true,
         latencyMs,
-        message: `Successfully connected to ${config.model || 'model'} via ${provider} (${latencyMs}ms)!`,
+        message: `Authenticated successfully with ${model} via ${provider} (${latencyMs}ms)!`,
       };
     } else {
-      return {
-        success: res.status < 500,
-        latencyMs,
-        message: `HTTP ${res.status}: ${res.statusText || 'Response received from server'}`,
-      };
+      let errorDetail = res.statusText || 'Error';
+      try {
+        const errJson: any = await res.json();
+        errorDetail = errJson?.error?.message || errJson?.message || JSON.stringify(errJson);
+      } catch {
+        try {
+          errorDetail = await res.text();
+        } catch {
+          // ignore
+        }
+      }
+
+      if (res.status === 401) {
+        return {
+          success: false,
+          latencyMs,
+          message: `Invalid API Key (HTTP 401 Unauthorized): ${errorDetail}`,
+        };
+      } else if (res.status === 404) {
+        return {
+          success: false,
+          latencyMs,
+          message: `Model "${model}" not found or endpoint invalid (HTTP 404): ${errorDetail}`,
+        };
+      } else if (res.status === 429) {
+        return {
+          success: false,
+          latencyMs,
+          message: `Rate limit or quota exceeded (HTTP 429): ${errorDetail}`,
+        };
+      } else {
+        return {
+          success: false,
+          latencyMs,
+          message: `HTTP ${res.status}: ${errorDetail}`,
+        };
+      }
     }
   } catch (err: any) {
     const latencyMs = Math.round(performance.now() - start);
     return {
       success: false,
       latencyMs,
-      message: err.name === 'AbortError' ? 'Connection timed out after 8s' : err.message || 'Connection failed',
+      message:
+        err.name === 'AbortError'
+          ? 'Connection timed out after 9s. Please verify your Base URL.'
+          : err.message || 'Connection failed',
     };
   }
 }

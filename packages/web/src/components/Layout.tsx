@@ -3,7 +3,6 @@ import { Navbar, NavTab } from './Navbar';
 import { AuthModal } from './AuthModal';
 import { TempleAtmosphere } from './TempleAtmosphere';
 import { InstallPrompt } from './InstallPrompt';
-import { Sparkles } from 'lucide-react';
 
 interface LayoutProps {
   activeTab: NavTab;
@@ -48,7 +47,7 @@ export const Layout: React.FC<LayoutProps> = ({
 
           <div className="flex items-center gap-1.5 font-medium">
             <span>温故而知新</span>
-            <Sparkles size={12} className="text-temple-gold-500" />
+            <span className="text-temple-gold-600 font-bold">·</span>
             <span>Mastering Chinese character by character</span>
           </div>
         </div>

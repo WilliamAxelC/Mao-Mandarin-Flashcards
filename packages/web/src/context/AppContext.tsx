@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useEffect, useState, useCallback } from 'react';
-import { LLMConfig, TargetLanguage, TTSProvider, User } from '@mao/shared';
+import { HanziSize, LLMConfig, TargetLanguage, TTSProvider, User } from '@mao/shared';
 import { api, setAuthToken } from '../lib/api';
 
 export interface AppSettings {
@@ -10,6 +10,7 @@ export interface AppSettings {
   autoPlayAudio: boolean;
   showPinyinDefault: boolean;
   voiceSpeed: number;
+  hanziSize: HanziSize;
   llmConfig: LLMConfig;
 }
 
@@ -21,6 +22,7 @@ const DEFAULT_SETTINGS: AppSettings = {
   autoPlayAudio: false,
   showPinyinDefault: true,
   voiceSpeed: 1.0,
+  hanziSize: 'large', // Default larger & clearer for reading
   llmConfig: {
     provider: 'openai',
     baseUrl: 'https://api.openai.com/v1',
@@ -42,6 +44,7 @@ interface AppContextType {
   updateSettings: (newSettings: Partial<AppSettings>) => void;
   showPinyin: boolean;
   togglePinyin: () => void;
+  cycleHanziSize: () => void;
   user: User | null;
   isAuthModalOpen: boolean;
   openAuthModal: () => void;
@@ -186,6 +189,12 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     localStorage.setItem(STORAGE_THEME_KEY, theme);
   }, [theme]);
 
+  // Sync Hanzi font size scaling with DOM attribute
+  useEffect(() => {
+    const root = document.documentElement;
+    root.setAttribute('data-hanzi-size', settings.hanziSize || 'large');
+  }, [settings.hanziSize]);
+
   // Keyboard shortcut listener for 'P' (Pinyin Toggle)
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -212,6 +221,21 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       showToast(next ? 'Pinyin Display: Enabled (拼)' : 'Pinyin Display: Concealed (汉)', 'info');
       return next;
     });
+  };
+
+  const cycleHanziSize = () => {
+    const sizes: HanziSize[] = ['standard', 'large', 'huge'];
+    const current = settings.hanziSize || 'large';
+    const nextIdx = (sizes.indexOf(current) + 1) % sizes.length;
+    const nextSize = sizes[nextIdx];
+    updateSettings({ hanziSize: nextSize });
+
+    const labels: Record<HanziSize, string> = {
+      standard: 'Character Size: Standard (标准 100%)',
+      large: 'Character Size: Large (大号 115%)',
+      huge: 'Character Size: Extra Large (特大 135%)',
+    };
+    showToast(labels[nextSize], 'info');
   };
 
   const updateSettings = (partial: Partial<AppSettings>) => {
@@ -356,6 +380,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         updateSettings,
         showPinyin,
         togglePinyin,
+        cycleHanziSize,
         user,
         isAuthModalOpen,
         openAuthModal,

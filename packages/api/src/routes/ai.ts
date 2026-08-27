@@ -203,9 +203,9 @@ export const aiRoutes = new Elysia({ prefix: '/api/ai' })
         llmMessages.push({ role: 'user', content: message });
       }
 
-      // 5. Decrypt custom LLM config if user has one
-      let llmConfig: LLMConfig | null = null;
-      if (user?.has_custom_llm) {
+      // 5. Decrypt custom LLM config if user has one or use client-provided config
+      let llmConfig: LLMConfig | null = (body.llm_config as LLMConfig) || null;
+      if (!llmConfig && user?.has_custom_llm) {
         try {
           const [dbUser] = await db
             .select({ encrypted_llm_config: users.encrypted_llm_config })
@@ -277,6 +277,16 @@ export const aiRoutes = new Elysia({ prefix: '/api/ai' })
         message: t.String(),
         session_id: t.Optional(t.String()),
         card_id: t.Optional(t.Number()),
+        llm_config: t.Optional(
+          t.Nullable(
+            t.Object({
+              provider: t.String(),
+              baseUrl: t.String(),
+              apiKey: t.Optional(t.String()),
+              model: t.String(),
+            })
+          )
+        ),
       }),
     }
   )

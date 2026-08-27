@@ -9,6 +9,17 @@
     --color-tone-3: #2D7053; /* Celadon Jade / 上声 第三声 */
     --color-tone-4: #3B5998; /* Ink Indigo Azure / 去声 第四声 */
     --color-tone-5: #73695A; /* Calligraphy Charcoal / 轻声 第五声 */
+    --hanzi-scale: 1.15; /* Default larger & easier to read */
+  }
+
+  [data-hanzi-size="standard"] {
+    --hanzi-scale: 1.0;
+  }
+  [data-hanzi-size="large"] {
+    --hanzi-scale: 1.15;
+  }
+  [data-hanzi-size="huge"] {
+    --hanzi-scale: 1.35;
   }
 
   body {

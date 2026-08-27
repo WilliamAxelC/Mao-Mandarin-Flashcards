@@ -3,10 +3,11 @@ import { Card, HSK_LEVELS, HSKLevel } from '@mao/shared';
 import { api } from '../lib/api';
 import { MaoMascot } from '../components/MaoMascot';
 import { AudioButton } from '../components/AudioButton';
+import { HanziTooltip } from '../components/HanziTooltip';
 import { useApp } from '../context/AppContext';
 import {
   Send,
-  Sparkles,
+  Flame,
   Bot,
   User as UserIcon,
   Trash2,
@@ -49,91 +50,15 @@ const QUICK_PROMPTS = [
     prompt: 'What is the exact distinction between 会 (huì), 能 (néng), and 可以 (kěyǐ) with practical examples?',
   },
   {
-    icon: Sparkles,
+    icon: Flame,
     title: 'Character Radical Mnemonic',
     prompt: 'Break this character into its radical components (部首) and provide an unforgettable visual mnemonic story.',
   },
 ];
 
-// Interactive Hanzi Hover Tokenizer Component
-const HanziHoverToken: React.FC<{
-  text: string;
-  targetLang: 'en' | 'id';
-}> = ({ text, targetLang }) => {
-  const [isHovered, setIsHovered] = useState(false);
-  const [hoverData, setHoverData] = useState<{ pinyin: string; meaning: string } | null>(null);
-
-  const handleMouseEnter = async () => {
-    setIsHovered(true);
-    if (!hoverData) {
-      try {
-        const cardsList = await api.getCards({ search: text });
-        if (cardsList.length > 0) {
-          const c = cardsList[0];
-          setHoverData({
-            pinyin: c.pinyin,
-            meaning: targetLang === 'id' ? c.meaning_id : c.meaning_en,
-          });
-        } else {
-          setHoverData({
-            pinyin: 'Hànyǔ cíhuì',
-            meaning: 'Chinese phrase / character',
-          });
-        }
-      } catch {
-        setHoverData({
-          pinyin: 'Hànyǔ',
-          meaning: 'Chinese expression',
-        });
-      }
-    }
-  };
-
-  return (
-    <span
-      className="relative inline-block group font-chinese font-bold text-temple-red-700 dark:text-temple-red-400 underline decoration-temple-gold-500/50 underline-offset-4 decoration-dashed hover:decoration-solid hover:bg-temple-gold-500/10 rounded px-0.5 cursor-pointer transition-colors"
-      onMouseEnter={handleMouseEnter}
-      onClick={handleMouseEnter}
-      onMouseLeave={() => setIsHovered(false)}
-    >
-      {text}
-
-      {/* Floating Hover Tooltip Popup */}
-      {isHovered && (
-        <span
-          className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 p-2.5 rounded-2xl bg-temple-paper-50 dark:bg-temple-night-900 border-2 border-temple-gold-500/40 dark:border-temple-gold-500/30 shadow-xl z-50 pointer-events-auto text-left font-sans text-xs space-y-1 animate-fadeIn"
-          onClick={(e) => e.stopPropagation()}
-        >
-          <span className="flex items-center justify-between gap-1 pb-1 border-b border-temple-paper-200 dark:border-temple-night-800">
-            <span className="font-chinese font-black text-base text-temple-paper-950 dark:text-temple-night-50">
-              {text}
-            </span>
-            <AudioButton text={text} size="sm" variant="subtle" />
-          </span>
-
-          {hoverData && (
-            <>
-              <span className="block text-[11px] font-semibold text-temple-gold-700 dark:text-temple-gold-400">
-                {hoverData.pinyin}
-              </span>
-              <span className="block text-[10px] text-temple-paper-600 dark:text-temple-night-300 line-clamp-2">
-                {hoverData.meaning}
-              </span>
-            </>
-          )}
-
-          {/* Tooltip Arrow */}
-          <span className="absolute top-full left-1/2 -translate-x-1/2 border-4 border-transparent border-t-temple-gold-500/40" />
-        </span>
-      )}
-    </span>
-  );
-};
-
 // Markdown & Chinese Hanzi Tokenizer Parser
-const MarkdownWithHanziHover: React.FC<{ content: string; targetLang: 'en' | 'id' }> = ({
+const MarkdownWithHanziHover: React.FC<{ content: string; targetLang?: 'en' | 'id' }> = ({
   content,
-  targetLang,
 }) => {
   // Strip any raw markdown headings to enforce no-heading policy
   const cleanContent = content.replace(/^#{1,6}\s+(.*)$/gm, '**$1**');
@@ -141,7 +66,7 @@ const MarkdownWithHanziHover: React.FC<{ content: string; targetLang: 'en' | 'id
   const lines = cleanContent.split('\n');
 
   return (
-    <div className="space-y-2 leading-relaxed text-xs sm:text-sm">
+    <div className="space-y-2 leading-relaxed text-sm sm:text-base">
       {lines.map((line, lineIdx) => {
         if (!line.trim()) return <div key={lineIdx} className="h-1.5" />;
 
@@ -156,15 +81,17 @@ const MarkdownWithHanziHover: React.FC<{ content: string; targetLang: 'en' | 'id
         const renderedLine = parts.map((part, partIdx) => {
           if (/^[\u4e00-\u9fa5]{1,6}$/.test(part)) {
             return (
-              <HanziHoverToken
+              <HanziTooltip
                 key={partIdx}
                 text={part}
-                targetLang={targetLang}
-              />
+                className="text-temple-red-700 dark:text-temple-red-400 font-bold"
+              >
+                {part}
+              </HanziTooltip>
             );
           }
 
-          // Render bold and italic inline segments
+          // Render inline text segments
           return <span key={partIdx}>{part}</span>;
         });
 
@@ -264,11 +191,23 @@ export const AIChatTutor: React.FC<AIChatTutorProps> = ({
             )
           );
         },
-        abortController.signal
+        abortController.signal,
+        settings.llmConfig
       );
     } catch (err: any) {
       if (err.name !== 'AbortError') {
-        showToast('Failed to complete AI response', 'error');
+        const errorMsg = err.message || 'Failed to complete AI response';
+        setMessages(prev =>
+          prev.map(m =>
+            m.id === assistantMsgId
+              ? {
+                  ...m,
+                  content: `⚠️ **AI Tutor Notice:**\n\n${errorMsg}\n\n*Tip: Go to **Settings (设置)** → **Custom AI Tutor Configuration** to configure your API key.*`,
+                }
+              : m
+          )
+        );
+        showToast(errorMsg, 'error');
       }
     } finally {
       setIsStreaming(false);

@@ -4,7 +4,7 @@ import {
   Share2,
   PlusSquare,
   X,
-  Sparkles,
+  CheckCircle2,
   WifiOff,
   RefreshCw,
   Smartphone,
@@ -256,7 +256,7 @@ export const PWAInstallButton: React.FC<{ className?: string }> = ({ className =
   if (isInstalled) {
     return (
       <div className={`inline-flex items-center gap-1.5 min-h-[36px] px-3 py-1.5 rounded-xl bg-temple-jade-50 dark:bg-temple-jade-950/50 text-temple-jade-600 dark:text-temple-jade-400 border border-temple-jade-300 dark:border-temple-jade-800/60 text-xs font-medium ${className}`}>
-        <Sparkles size={13} />
+        <CheckCircle2 size={13} />
         <span>Installed App Mode</span>
       </div>
     );
