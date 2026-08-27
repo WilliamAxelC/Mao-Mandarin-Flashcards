@@ -416,3 +416,147 @@ export async function testLLMConnectionService(
   }
 }
 
+/**
+ * Query the provider's /models endpoint to dynamically list available models
+ */
+export async function fetchAvailableLLMModelsService(
+  config: LLMConfig
+): Promise<{ success: boolean; models: string[]; message?: string }> {
+  const provider = config.provider || 'openai';
+  const baseUrl = config.baseUrl?.trim() || (
+    provider === 'mistral'
+      ? 'https://api.mistral.ai/v1'
+      : provider === 'ollama'
+      ? 'http://localhost:11434/v1'
+      : 'https://api.openai.com/v1'
+  );
+  const apiKey = config.apiKey?.trim() || '';
+
+  // Curated fallback/preset model lists by provider
+  const PRESET_MODELS: Record<string, string[]> = {
+    openai: [
+      'gpt-4o-mini',
+      'gpt-4o',
+      'o3-mini',
+      'o1',
+      'o1-mini',
+      'gpt-4-turbo',
+      'gpt-3.5-turbo',
+    ],
+    mistral: [
+      'mistral-small-latest',
+      'mistral-large-latest',
+      'codestral-latest',
+      'pixtral-large-latest',
+      'open-mistral-nemo',
+      'open-mixtral-8x22b',
+    ],
+    ollama: [
+      'qwen2.5:7b',
+      'qwen2.5:14b',
+      'qwen2.5:32b',
+      'llama3.3:70b',
+      'llama3.2:3b',
+      'llama3.1:8b',
+      'deepseek-r1:7b',
+      'deepseek-r1:14b',
+      'gemma2:9b',
+      'mistral:7b',
+    ],
+    custom: [
+      'gpt-4o-mini',
+      'deepseek-chat',
+      'deepseek-reasoner',
+      'claude-3-5-sonnet',
+      'gemini-2.0-flash',
+      'llama-3.3-70b-versatile',
+      'qwen-2.5-72b-instruct',
+    ],
+  };
+
+  if (!validateUrlForSSRF(baseUrl, provider === 'ollama')) {
+    return {
+      success: false,
+      models: PRESET_MODELS[provider] || PRESET_MODELS.openai,
+      message: 'Base URL blocked by SSRF policy.',
+    };
+  }
+
+  // If no API key is provided and not Ollama, return default preset models
+  if (!apiKey && provider !== 'ollama') {
+    return {
+      success: true,
+      models: PRESET_MODELS[provider] || PRESET_MODELS.openai,
+      message: 'Default provider presets loaded. Enter API key to query live models.',
+    };
+  }
+
+  try {
+    const cleanUrl = baseUrl.replace(/\/+$/, '');
+    const endpoint = cleanUrl.endsWith('/models') ? cleanUrl : `${cleanUrl}/models`;
+    const headers: Record<string, string> = {
+      'Content-Type': 'application/json',
+    };
+    if (apiKey) {
+      headers['Authorization'] = `Bearer ${apiKey}`;
+    }
+
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 7000);
+
+    const res = await fetch(endpoint, {
+      method: 'GET',
+      headers,
+      signal: controller.signal,
+    });
+    clearTimeout(timeout);
+
+    if (res.ok) {
+      const data: any = await res.json();
+      let extracted: string[] = [];
+
+      if (Array.isArray(data.data)) {
+        extracted = data.data.map((m: any) => m.id || m.name).filter(Boolean);
+      } else if (Array.isArray(data.models)) {
+        extracted = data.models.map((m: any) => m.name || m.id || m.model).filter(Boolean);
+      } else if (Array.isArray(data)) {
+        extracted = data.map((m: any) => (typeof m === 'string' ? m : m.id || m.name)).filter(Boolean);
+      }
+
+      if (extracted.length > 0) {
+        // Filter out non-chat models like embedding/whisper/tts if from OpenAI
+        if (provider === 'openai') {
+          const chatOnly = extracted.filter(
+            (id) =>
+              (id.startsWith('gpt-') || id.startsWith('o1') || id.startsWith('o3') || id.startsWith('chatgpt-')) &&
+              !id.includes('realtime') &&
+              !id.includes('audio') &&
+              !id.includes('transcribe') &&
+              !id.includes('tts') &&
+              !id.includes('moderation') &&
+              !id.includes('embedding')
+          );
+          if (chatOnly.length > 0) extracted = chatOnly;
+        }
+
+        // Sort models logically
+        extracted = Array.from(new Set(extracted)).sort((a, b) => a.localeCompare(b));
+
+        return {
+          success: true,
+          models: extracted,
+          message: `Discovered ${extracted.length} available models from ${provider.toUpperCase()}.`,
+        };
+      }
+    }
+  } catch {
+    // If live querying fails, return preset models
+  }
+
+  return {
+    success: true,
+    models: PRESET_MODELS[provider] || PRESET_MODELS.openai,
+    message: 'Loaded default provider models.',
+  };
+}
+

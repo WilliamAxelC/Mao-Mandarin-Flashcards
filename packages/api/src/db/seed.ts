@@ -65,12 +65,21 @@ export async function runSeed() {
         });
         totalInserted++;
       } else {
+        await db
+          .update(cards)
+          .set({
+            meaning_en: item.meaning_en,
+            meaning_id: item.meaning_id,
+            category: item.category || 'General',
+            pinyin: item.pinyin,
+          })
+          .where(eq(cards.id, existing[0].id));
         totalSkipped++;
       }
     }
   }
 
-  console.log(`Cards seed finished: ${totalInserted} inserted, ${totalSkipped} existing/skipped.`);
+  console.log(`Cards seed finished: ${totalInserted} inserted, ${totalSkipped} existing/synced.`);
 
   // Create default guest user
   const defaultGuestEmail = 'guest@mao.local';

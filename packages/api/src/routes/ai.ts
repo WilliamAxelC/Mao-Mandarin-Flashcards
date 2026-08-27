@@ -13,6 +13,7 @@ import {
   streamChatCompletions,
   generateQuizQuestions,
   generateContextualSentence,
+  fetchAvailableLLMModelsService,
   type ChatMessageParam,
 } from '../services/llm';
 import { decryptData } from '../services/crypto';
@@ -436,6 +437,47 @@ export const aiRoutes = new Elysia({ prefix: '/api/ai' })
       body: t.Object({
         card_id: t.Number(),
         hsk_level: t.Optional(t.Number()),
+      }),
+    }
+  )
+  .post(
+    '/models',
+    async ({ user, body }) => {
+      const config: LLMConfig = {
+        provider: (body.provider as any) || 'openai',
+        baseUrl: body.baseUrl || '',
+        apiKey: body.apiKey || '',
+        model: body.model || 'gpt-4o-mini',
+      };
+
+      // If no API key supplied in body, check user's saved DB config
+      if (!config.apiKey && user?.has_custom_llm) {
+        try {
+          const [dbUser] = await db
+            .select({ encrypted_llm_config: users.encrypted_llm_config })
+            .from(users)
+            .where(eq(users.id, user.id))
+            .limit(1);
+
+          if (dbUser?.encrypted_llm_config) {
+            const saved = decryptData<LLMConfig>(dbUser.encrypted_llm_config);
+            if (saved?.apiKey) config.apiKey = saved.apiKey;
+            if (!config.baseUrl && saved?.baseUrl) config.baseUrl = saved.baseUrl;
+          }
+        } catch {
+          // ignore
+        }
+      }
+
+      const result = await fetchAvailableLLMModelsService(config);
+      return result;
+    },
+    {
+      body: t.Object({
+        provider: t.Optional(t.String()),
+        baseUrl: t.Optional(t.String()),
+        apiKey: t.Optional(t.String()),
+        model: t.Optional(t.String()),
       }),
     }
   );

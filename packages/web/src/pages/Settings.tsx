@@ -38,12 +38,59 @@ export const Settings: React.FC = () => {
   const [dailyReviewLimit, setDailyReviewLimit] = useState<number>(settings.dailyReviewLimit);
   const [hanziSize, setHanziSize] = useState<HanziSize>(settings.hanziSize || 'large');
 
+  // Curated fallback/preset model lists by provider
+  const DEFAULT_PRESET_MODELS: Record<string, string[]> = {
+    openai: [
+      'gpt-4o-mini',
+      'gpt-4o',
+      'o3-mini',
+      'o1',
+      'o1-mini',
+      'gpt-4-turbo',
+      'gpt-3.5-turbo',
+    ],
+    mistral: [
+      'mistral-small-latest',
+      'mistral-large-latest',
+      'codestral-latest',
+      'pixtral-large-latest',
+      'open-mistral-nemo',
+      'open-mixtral-8x22b',
+    ],
+    ollama: [
+      'qwen2.5:7b',
+      'qwen2.5:14b',
+      'qwen2.5:32b',
+      'llama3.3:70b',
+      'llama3.2:3b',
+      'llama3.1:8b',
+      'deepseek-r1:7b',
+      'deepseek-r1:14b',
+      'gemma2:9b',
+      'mistral:7b',
+    ],
+    custom: [
+      'gpt-4o-mini',
+      'deepseek-chat',
+      'deepseek-reasoner',
+      'claude-3-5-sonnet',
+      'gemini-2.0-flash',
+      'llama-3.3-70b-versatile',
+      'qwen-2.5-72b-instruct',
+    ],
+  };
+
   // LLM Config state
   const [llmProvider, setLlmProvider] = useState(settings.llmConfig.provider);
   const [baseUrl, setBaseUrl] = useState(settings.llmConfig.baseUrl);
   const [apiKey, setApiKey] = useState(settings.llmConfig.apiKey || '');
   const [model, setModel] = useState(settings.llmConfig.model);
   const [showApiKey, setShowApiKey] = useState(false);
+  const [availableModels, setAvailableModels] = useState<string[]>(() => {
+    return DEFAULT_PRESET_MODELS[settings.llmConfig.provider] || DEFAULT_PRESET_MODELS.openai;
+  });
+  const [fetchingModels, setFetchingModels] = useState(false);
+  const [isCustomModel, setIsCustomModel] = useState(false);
 
   // Test Connection state
   const [testingConnection, setTestingConnection] = useState(false);
@@ -123,6 +170,29 @@ export const Settings: React.FC = () => {
       },
     });
     showToast('Temple preferences preserved in sanctum! 🏮', 'success');
+  };
+
+  const handleFetchModels = async () => {
+    setFetchingModels(true);
+    try {
+      const res = await api.getAvailableModels({
+        provider: llmProvider,
+        baseUrl,
+        apiKey,
+        model,
+      });
+      if (res.models && res.models.length > 0) {
+        setAvailableModels(res.models);
+        if (!res.models.includes(model) && !isCustomModel) {
+          setModel(res.models[0]);
+        }
+        showToast(res.message || `Discovered ${res.models.length} available models! 🤖`, 'success');
+      }
+    } catch {
+      showToast('Could not query models endpoint', 'error');
+    } finally {
+      setFetchingModels(false);
+    }
   };
 
   const handleTestLLM = async () => {
@@ -553,6 +623,9 @@ export const Settings: React.FC = () => {
                 onChange={(e) => {
                   const prov = e.target.value as any;
                   setLlmProvider(prov);
+                  const presets = DEFAULT_PRESET_MODELS[prov] || DEFAULT_PRESET_MODELS.openai;
+                  setAvailableModels(presets);
+                  setIsCustomModel(false);
                   if (prov === 'openai') {
                     setBaseUrl('https://api.openai.com/v1');
                     setModel('gpt-4o-mini');
@@ -562,29 +635,70 @@ export const Settings: React.FC = () => {
                   } else if (prov === 'ollama') {
                     setBaseUrl('http://localhost:11434/v1');
                     setModel('qwen2.5:7b');
+                  } else {
+                    setModel(presets[0]);
                   }
                 }}
                 className="w-full min-h-[44px] px-3 py-2.5 rounded-xl bg-temple-paper-50 dark:bg-temple-night-800 text-temple-paper-900 dark:text-temple-night-100 text-xs font-medium border border-temple-paper-200 dark:border-temple-night-700 outline-none focus:ring-2 focus:ring-temple-red-500"
               >
-                <option value="openai">OpenAI (GPT-4o, GPT-4o-mini)</option>
-                <option value="mistral">Mistral AI (Mistral Small / Large)</option>
-                <option value="ollama">Ollama (Local Qwen / Llama)</option>
-                <option value="custom">Custom OpenAI-Compatible API</option>
+                <option value="openai">OpenAI (GPT-4o, GPT-4o-mini, o1, o3)</option>
+                <option value="mistral">Mistral AI (Mistral Small / Large / Codestral)</option>
+                <option value="ollama">Ollama (Local Qwen / Llama / DeepSeek)</option>
+                <option value="custom">Custom OpenAI-Compatible / OpenRouter</option>
               </select>
             </div>
 
-            {/* Model Name */}
+            {/* Model Selection Dropdown with Live Query */}
             <div className="space-y-1.5">
-              <label className="text-xs font-semibold text-temple-paper-600 dark:text-temple-night-300">
-                Model Name
-              </label>
-              <input
-                type="text"
-                value={model}
-                onChange={(e) => setModel(e.target.value)}
-                placeholder="e.g. gpt-4o-mini or qwen2.5"
-                className="w-full min-h-[44px] px-3 py-2.5 rounded-xl bg-temple-paper-50 dark:bg-temple-night-800 text-temple-paper-900 dark:text-temple-night-100 text-xs font-medium border border-temple-paper-200 dark:border-temple-night-700 outline-none focus:ring-2 focus:ring-temple-red-500"
-              />
+              <div className="flex items-center justify-between">
+                <label className="text-xs font-semibold text-temple-paper-600 dark:text-temple-night-300">
+                  Model Selector · 模型选择
+                </label>
+                <button
+                  type="button"
+                  onClick={handleFetchModels}
+                  disabled={fetchingModels}
+                  className="text-[11px] font-bold text-temple-gold-600 dark:text-temple-gold-400 hover:underline flex items-center gap-1 disabled:opacity-50"
+                  title="Query endpoint /models to get latest available models"
+                >
+                  <RefreshCw size={11} className={fetchingModels ? 'animate-spin' : ''} />
+                  <span>{fetchingModels ? 'Querying...' : 'Fetch Live Models (在线获取)'}</span>
+                </button>
+              </div>
+
+              <div className="space-y-2">
+                <select
+                  value={isCustomModel || !availableModels.includes(model) ? '__custom__' : model}
+                  onChange={(e) => {
+                    if (e.target.value === '__custom__') {
+                      setIsCustomModel(true);
+                    } else {
+                      setIsCustomModel(false);
+                      setModel(e.target.value);
+                    }
+                  }}
+                  className="w-full min-h-[44px] px-3 py-2.5 rounded-xl bg-temple-paper-50 dark:bg-temple-night-800 text-temple-paper-900 dark:text-temple-night-100 text-xs font-medium border border-temple-paper-200 dark:border-temple-night-700 outline-none focus:ring-2 focus:ring-temple-red-500"
+                >
+                  <optgroup label={`Available ${llmProvider.toUpperCase()} Models (${availableModels.length})`}>
+                    {availableModels.map((m) => (
+                      <option key={m} value={m}>
+                        {m}
+                      </option>
+                    ))}
+                  </optgroup>
+                  <option value="__custom__">Custom Model Name (自定义模型)...</option>
+                </select>
+
+                {(isCustomModel || !availableModels.includes(model)) && (
+                  <input
+                    type="text"
+                    value={model}
+                    onChange={(e) => setModel(e.target.value)}
+                    placeholder="Enter custom model identifier (e.g. ft:gpt-4o-mini:...)"
+                    className="w-full min-h-[40px] px-3 py-2 rounded-xl bg-temple-paper-50 dark:bg-temple-night-800 text-temple-paper-900 dark:text-temple-night-100 text-xs font-medium border border-temple-gold-500/40 dark:border-temple-gold-500/30 outline-none focus:ring-2 focus:ring-temple-red-500 font-mono"
+                  />
+                )}
+              </div>
             </div>
 
             {/* Base URL */}

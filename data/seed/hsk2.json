@@ -113,8 +113,8 @@
     "character": "次",
     "pinyin": "cì",
     "pinyin_clean": "ci",
-    "meaning_en": "time; occurrence (measure word)",
-    "meaning_id": "kali (frekuensi)",
+    "meaning_en": "measure word for frequency, occurrences, times (e.g. 去过一次 been there once, 第二次 second time)",
+    "meaning_id": "kata bantu bilangan untuk kali, frekuensi, kejadian (mis. 去过一次 pernah ke sana sekali, 第二次 kedua kalinya)",
     "category": "Measure Word",
     "hsk_level": 2,
     "example_sentences": [
@@ -131,9 +131,9 @@
     "character": "件",
     "pinyin": "jiàn",
     "pinyin_clean": "jian",
-    "meaning_en": "piece",
-    "meaning_id": "piece",
-    "category": "General",
+    "meaning_en": "measure word for clothing/upper garments (shirts, coats), matters, affairs, luggage, and gifts",
+    "meaning_id": "kata bantu bilangan untuk pakaian (baju, jaket), perkara/urusan, koper/bagasi, dan hadiah",
+    "category": "Measure Word",
     "hsk_level": 2,
     "example_sentences": [],
     "grammar_notes": []

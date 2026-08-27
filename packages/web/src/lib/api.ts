@@ -576,6 +576,23 @@ export const api = {
     }
   },
 
+  async getAvailableModels(config: LLMConfig): Promise<{ success: boolean; models: string[]; message?: string }> {
+    try {
+      const res = await authFetch(`${BASE_URL}/ai/models`, {
+        method: 'POST',
+        body: JSON.stringify(config),
+      });
+      if (!res.ok) throw new Error('Failed to fetch models');
+      return await res.json();
+    } catch (err: any) {
+      return {
+        success: false,
+        models: ['gpt-4o-mini', 'gpt-4o', 'o3-mini'],
+        message: err.message || 'Could not query models',
+      };
+    }
+  },
+
   async getTTSAudioUrl(text: string, voice: string = 'zh-CN-XiaoxiaoNeural'): Promise<string> {
     return `${BASE_URL}/tts?text=${encodeURIComponent(text)}&voice=${encodeURIComponent(voice)}`;
   },
