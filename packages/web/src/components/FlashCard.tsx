@@ -11,6 +11,8 @@ import {
   ChevronDown,
   ChevronUp,
   RotateCw,
+  Copy,
+  Check,
 } from 'lucide-react';
 
 interface FlashCardProps {
@@ -26,15 +28,38 @@ export const FlashCard: React.FC<FlashCardProps> = ({
   isFlipped,
   onFlip,
 }) => {
-  const { settings, showPinyin: globalShowPinyin } = useApp();
+  const { settings, showPinyin: globalShowPinyin, showToast } = useApp();
   const [localPinyinOverride, setLocalPinyinOverride] = useState<boolean | null>(null);
   const [showGrammarDrawer, setShowGrammarDrawer] = useState<boolean>(false);
+  const [copied, setCopied] = useState(false);
 
   // Reset local card drawer and override state when card changes
   useEffect(() => {
     setShowGrammarDrawer(false);
     setLocalPinyinOverride(null);
+    setCopied(false);
   }, [card.id]);
+
+  const handleCopy = async (e: React.MouseEvent, text: string) => {
+    e.stopPropagation();
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopied(true);
+      showToast(`Copied "${text}" to clipboard! 📋`, 'info');
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      showToast('Could not copy to clipboard', 'error');
+    }
+  };
+
+  const handleCardClick = (_e: React.MouseEvent) => {
+    // If the user selected text with cursor, avoid flipping the card
+    const selection = window.getSelection();
+    if (selection && selection.toString().trim().length > 0) {
+      return;
+    }
+    onFlip();
+  };
 
   const showPinyin = localPinyinOverride !== null ? localPinyinOverride : globalShowPinyin;
 
@@ -59,7 +84,7 @@ export const FlashCard: React.FC<FlashCardProps> = ({
       const tone = getPinyinTone(syl);
       const colorClass = getToneColorClass(tone);
       return (
-        <span key={i} className={`font-semibold mx-0.5 ${colorClass}`}>
+        <span key={i} className={`font-semibold mx-0.5 select-text ${colorClass}`}>
           {syl}
         </span>
       );
@@ -67,14 +92,14 @@ export const FlashCard: React.FC<FlashCardProps> = ({
   };
 
   return (
-    <div className="w-full max-w-xl mx-auto perspective-1000 select-none">
+    <div className="w-full max-w-xl mx-auto perspective-1000">
       {/* 3D Rotating Wrapper */}
       <div
         role="button"
         tabIndex={0}
         aria-pressed={isFlipped}
         aria-label="Mandarin Flashcard. Press Space or click to flip and reveal answer."
-        onClick={onFlip}
+        onClick={handleCardClick}
         onKeyDown={(e) => {
           if (e.key === ' ' || e.key === 'Enter') {
             e.preventDefault();
@@ -110,11 +135,24 @@ export const FlashCard: React.FC<FlashCardProps> = ({
                 <button
                   type="button"
                   onClick={() => setLocalPinyinOverride(prev => (prev === null ? !globalShowPinyin : !prev))}
-                  className="min-w-[38px] min-h-[38px] flex items-center justify-center text-temple-paper-600 hover:text-temple-gold-600 dark:text-temple-night-400 dark:hover:text-temple-gold-400 rounded-xl hover:bg-temple-paper-200/50 dark:hover:bg-temple-night-800 transition-colors focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none"
+                  className="min-w-[38px] min-h-[38px] flex items-center justify-center text-temple-paper-600 hover:text-temple-gold-600 dark:text-temple-night-400 dark:hover:text-temple-gold-400 rounded-xl hover:bg-temple-paper-200/50 dark:hover:bg-temple-night-800 transition-colors focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none active:scale-95"
                   title={showPinyin ? 'Hide Pinyin (Press P)' : 'Reveal Pinyin (Press P)'}
                   aria-label={showPinyin ? 'Hide Pinyin for this card' : 'Reveal Pinyin for this card'}
                 >
                   {showPinyin ? <Eye size={16} /> : <EyeOff size={16} />}
+                </button>
+              )}
+
+              {/* Copy character button */}
+              {isCNFront && (
+                <button
+                  type="button"
+                  onClick={(e) => handleCopy(e, card.character)}
+                  className="min-w-[38px] min-h-[38px] flex items-center justify-center text-temple-paper-600 hover:text-temple-gold-600 dark:text-temple-night-400 dark:hover:text-temple-gold-400 rounded-xl hover:bg-temple-paper-200/50 dark:hover:bg-temple-night-800 transition-colors focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none active:scale-95"
+                  title={`Copy "${card.character}" to clipboard`}
+                  aria-label={`Copy "${card.character}" to clipboard`}
+                >
+                  {copied ? <Check size={16} className="text-temple-jade-500" /> : <Copy size={16} />}
                 </button>
               )}
 
@@ -129,7 +167,7 @@ export const FlashCard: React.FC<FlashCardProps> = ({
               // CN Front
               <div className="space-y-3 sm:space-y-4" onClick={(e) => e.stopPropagation()}>
                 <div
-                  className={`font-chinese font-black text-temple-paper-950 dark:text-temple-night-50 tracking-wider transition-all duration-200 ${
+                  className={`font-chinese font-black text-temple-paper-950 dark:text-temple-night-50 tracking-wider transition-all duration-200 select-text cursor-text ${
                     hanziSizeClasses[activeHanziSize]
                   }`}
                 >
@@ -137,7 +175,7 @@ export const FlashCard: React.FC<FlashCardProps> = ({
                 </div>
 
                 {showPinyin ? (
-                  <div className="text-xl sm:text-2xl font-medium tracking-wide">
+                  <div className="text-xl sm:text-2xl font-medium tracking-wide select-text cursor-text">
                     {renderColoredPinyin(card.pinyin)}
                   </div>
                 ) : (
@@ -158,11 +196,11 @@ export const FlashCard: React.FC<FlashCardProps> = ({
                 <span className="text-xs uppercase tracking-widest font-bold text-temple-red-600 dark:text-temple-red-400 font-chinese">
                   Recall Chinese character · 默写汉字
                 </span>
-                <div className="text-2xl sm:text-4xl font-bold text-temple-paper-900 dark:text-temple-night-50">
+                <div className="text-2xl sm:text-4xl font-bold text-temple-paper-900 dark:text-temple-night-50 select-text cursor-text">
                   {primaryMeaning}
                 </div>
                 {secondaryMeaning && (
-                  <div className="text-xs sm:text-sm text-temple-paper-600 dark:text-temple-night-400">
+                  <div className="text-xs sm:text-sm text-temple-paper-600 dark:text-temple-night-400 select-text cursor-text">
                     <span className="font-semibold">{secondaryLangLabel}:</span> {secondaryMeaning}
                   </div>
                 )}
@@ -197,22 +235,31 @@ export const FlashCard: React.FC<FlashCardProps> = ({
                 meaning_id={card.meaning_id}
                 hsk_level={card.hsk_level}
               >
-                <span className="font-chinese text-4xl sm:text-6xl font-black text-temple-paper-950 dark:text-temple-night-50">
+                <span className="font-chinese text-4xl sm:text-6xl font-black text-temple-paper-950 dark:text-temple-night-50 select-text cursor-text">
                   {card.character}
                 </span>
               </HanziTooltip>
-              <div className="text-lg sm:text-2xl font-semibold">
+              <div className="text-lg sm:text-2xl font-semibold select-text cursor-text">
                 {renderColoredPinyin(card.pinyin)}
               </div>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-1.5">
+              <button
+                type="button"
+                onClick={(e) => handleCopy(e, card.character)}
+                className="min-w-[38px] min-h-[38px] flex items-center justify-center text-temple-paper-600 hover:text-temple-gold-600 dark:text-temple-night-400 dark:hover:text-temple-gold-400 rounded-xl hover:bg-temple-paper-200/50 dark:hover:bg-temple-night-800 transition-colors focus-visible:ring-2 focus-visible:ring-temple-red-500 focus-visible:outline-none active:scale-95"
+                title={`Copy "${card.character}" to clipboard`}
+                aria-label={`Copy "${card.character}" to clipboard`}
+              >
+                {copied ? <Check size={16} className="text-temple-jade-500" /> : <Copy size={16} />}
+              </button>
               <AudioButton text={card.character} size="md" variant="primary" />
             </div>
           </div>
 
           {/* Meanings */}
-          <div className="my-3 space-y-2">
+          <div className="my-3 space-y-2 select-text cursor-text">
             <div className="bg-temple-paper-50 dark:bg-temple-night-800 rounded-2xl p-3.5 sm:p-4 border border-temple-gold-500/30 dark:border-temple-gold-500/20 shadow-sm">
               <div className="text-xs font-bold uppercase tracking-wider text-temple-gold-700 dark:text-temple-gold-400 mb-1">
                 {targetLang === 'id' ? 'Arti (Bahasa Indonesia)' : 'Meaning (English)'}
@@ -230,7 +277,7 @@ export const FlashCard: React.FC<FlashCardProps> = ({
 
           {/* Example Sentences */}
           {card.example_sentences && card.example_sentences.length > 0 && (
-            <div className="space-y-2 my-2">
+            <div className="space-y-2 my-2 select-text cursor-text">
               <div className="text-xs font-bold uppercase tracking-wider text-temple-paper-500 dark:text-temple-night-400 flex items-center gap-1.5 font-chinese">
                 <BookOpen size={13} className="text-temple-gold-500" />
                 <span>例句 · Example Sentences ({card.example_sentences.length})</span>
@@ -239,7 +286,7 @@ export const FlashCard: React.FC<FlashCardProps> = ({
                 {card.example_sentences.map((ex, i) => (
                   <div
                     key={i}
-                    className="p-2.5 sm:p-3 rounded-xl bg-temple-paper-50/80 dark:bg-temple-night-800/80 border border-temple-paper-200 dark:border-temple-night-700 text-sm space-y-1 group"
+                    className="p-2.5 sm:p-3 rounded-xl bg-temple-paper-50/80 dark:bg-temple-night-800/80 border border-temple-paper-200 dark:border-temple-night-700 text-sm space-y-1 group select-text cursor-text"
                   >
                     <div className="flex items-start justify-between gap-2">
                       <div className="font-chinese text-base sm:text-lg font-semibold text-temple-paper-900 dark:text-temple-night-100">

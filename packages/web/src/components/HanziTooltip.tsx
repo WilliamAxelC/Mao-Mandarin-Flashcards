@@ -4,6 +4,7 @@ import { AudioButton } from './AudioButton';
 import { api } from '../lib/api';
 import { getPinyinTone, getToneColorClass, splitPinyinSyllables } from '../lib/utils';
 import { HSKLevel } from '@mao/shared';
+import { Copy } from 'lucide-react';
 
 export interface HanziTooltipProps {
   text: string;
@@ -34,7 +35,7 @@ export const HanziTooltip: React.FC<HanziTooltipProps> = ({
   disableTooltip = false,
   inline = true,
 }) => {
-  const { settings } = useApp();
+  const { settings, showToast } = useApp();
   const [isOpen, setIsOpen] = useState(false);
   const [loading, setLoading] = useState(false);
   const [data, setData] = useState<{
@@ -182,7 +183,7 @@ export const HanziTooltip: React.FC<HanziTooltipProps> = ({
 
   // Dynamic bubble styles
   let bubbleClasses =
-    'absolute z-[100] w-56 sm:w-64 p-3 rounded-2xl bg-temple-paper-50 dark:bg-temple-night-900 border-2 border-temple-gold-500/50 dark:border-temple-gold-500/40 shadow-2xl text-left font-sans text-xs space-y-1.5 animate-fadeIn pointer-events-auto select-none ';
+    'absolute z-[100] w-56 sm:w-64 p-3 rounded-2xl bg-temple-paper-50 dark:bg-temple-night-900 border-2 border-temple-gold-500/50 dark:border-temple-gold-500/40 shadow-2xl text-left font-sans text-xs space-y-1.5 animate-fadeIn pointer-events-auto select-text ';
 
   if (position.vertical === 'top') {
     bubbleClasses += 'bottom-full mb-2.5 ';
@@ -218,7 +219,7 @@ export const HanziTooltip: React.FC<HanziTooltipProps> = ({
         inline ? 'inline-block' : 'block'
       } group cursor-pointer rounded transition-all ${className}`}
     >
-      <span className="font-chinese transition-colors hover:text-temple-red-600 dark:hover:text-temple-red-400 group-hover:underline group-hover:decoration-temple-gold-500/60 group-hover:decoration-2 group-hover:underline-offset-4">
+      <span className="font-chinese select-text cursor-text transition-colors hover:text-temple-red-600 dark:hover:text-temple-red-400 group-hover:underline group-hover:decoration-temple-gold-500/60 group-hover:decoration-2 group-hover:underline-offset-4">
         {children || text}
       </span>
 
@@ -232,7 +233,7 @@ export const HanziTooltip: React.FC<HanziTooltipProps> = ({
         >
           <div className="flex items-center justify-between gap-2 pb-1.5 border-b border-temple-paper-200 dark:border-temple-night-800">
             <div className="flex items-baseline gap-2">
-              <span className="font-chinese font-black text-xl sm:text-2xl text-temple-paper-950 dark:text-temple-night-50">
+              <span className="font-chinese font-black text-xl sm:text-2xl text-temple-paper-950 dark:text-temple-night-50 select-text">
                 {text}
               </span>
               {data?.hsk_level && (
@@ -242,7 +243,20 @@ export const HanziTooltip: React.FC<HanziTooltipProps> = ({
               )}
             </div>
 
-            <div className="shrink-0">
+            <div className="flex items-center gap-1 shrink-0">
+              <button
+                type="button"
+                onClick={async (e) => {
+                  e.stopPropagation();
+                  await navigator.clipboard.writeText(text);
+                  showToast(`Copied "${text}" to clipboard! 📋`, 'info');
+                }}
+                className="p-1.5 rounded-lg text-temple-paper-500 hover:text-temple-gold-600 hover:bg-temple-paper-200 dark:hover:bg-temple-night-700 transition-colors active:scale-95"
+                title={`Copy "${text}" to clipboard`}
+                aria-label={`Copy "${text}" to clipboard`}
+              >
+                <Copy size={13} />
+              </button>
               <AudioButton text={text} size="sm" variant="subtle" />
             </div>
           </div>
